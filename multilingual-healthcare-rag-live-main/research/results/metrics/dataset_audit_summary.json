@@ -1,0 +1,58 @@
+{
+  "raw_corpus_total": 8694,
+  "source_composition": {
+    "HealthVer": 5000,
+    "MEDIQ": 2000,
+    "Hinglish": 944,
+    "HealthFC": 750
+  },
+  "quarantined_mediq_count": 2000,
+  "verified_corpus_count": 6694,
+  "unique_topics_raw": 3703,
+  "unique_topics_verified": 1773,
+  "exact_duplicate_evidence_texts": 4,
+  "missing_values_raw": {
+    "id": 0,
+    "claim_topic": 0,
+    "evidence_text": 0,
+    "stance": 0,
+    "source": 0,
+    "source_tier": 0,
+    "author_credentials": 0,
+    "url": 0,
+    "authors": 0,
+    "clinical_explanation": 9,
+    "full_abstract": 0,
+    "article_title": 0,
+    "date": 0,
+    "language": 0
+  },
+  "stance_distribution_verified": {
+    "uncertain": 3300,
+    "supports": 2107,
+    "refutes": 1287
+  },
+  "language_distribution_verified": {
+    "en": 5750,
+    "hinglish": 886,
+    "hi": 58
+  },
+  "legacy35_vs_legacy300_overlap": 35,
+  "leakage_legacy300_vs_verified_corpus": {
+    "exact_claim_overlap": 0,
+    "exact_evidence_overlap": 0,
+    "near_duplicates_jaccard_085": 0
+  },
+  "grouped_split_counts": {
+    "validation": 151,
+    "test": 149
+  },
+  "grouped_split_languages": {
+    "test_English": 48,
+    "test_Hindi": 53,
+    "test_Hinglish": 48,
+    "validation_English": 52,
+    "validation_Hindi": 47,
+    "validation_Hinglish": 52
+  }
+}

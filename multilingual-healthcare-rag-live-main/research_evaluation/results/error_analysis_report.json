@@ -1,0 +1,62 @@
+[
+  {
+    "Category ID": "ERR-01",
+    "Error Taxonomy Category": "Semantic Entailment & Causality Confusion",
+    "Representative Claim": "Eating blueberries prevents hypertension completely",
+    "Language": "English",
+    "Predicted Verdict": "Supported",
+    "Ground Truth Verdict": "Uncertain / Insufficient Evidence",
+    "Observed Root Cause": "Evidence reports antioxidant polyphenol association with vascular health; model conflates observational correlation with clinical prevention.",
+    "Mitigation Strategy": "Introduce causal graph extraction or contrastive NLI loss penalizing absolute causal assertions."
+  },
+  {
+    "Category ID": "ERR-02",
+    "Error Taxonomy Category": "Phonetic & Morphological OOV in Hinglish",
+    "Representative Claim": "Adrak ki chai se asthma jadd se khtm ho jata h",
+    "Language": "Hinglish",
+    "Predicted Verdict": "No Relevant Evidence",
+    "Ground Truth Verdict": "Refuted",
+    "Observed Root Cause": "Phonetic abbreviations ('jadd', 'khtm', 'h') diverge from standard Hindi transliteration, causing lower vector similarity.",
+    "Mitigation Strategy": "Expand character-level phonetic fuzzy matching (Soundex / Metaphone) and contextual token normalization."
+  },
+  {
+    "Category ID": "ERR-03",
+    "Error Taxonomy Category": "Nuanced Negation & Conditional Contraindications",
+    "Representative Claim": "Aspirin is safe for children recovering from viral fever",
+    "Language": "English",
+    "Predicted Verdict": "Supported",
+    "Ground Truth Verdict": "Refuted (Reye Syndrome Risk)",
+    "Observed Root Cause": "Aspirin is broadly supported as an antipyretic/analgesic, but strictly contraindicated in pediatric viral illness; generic retrieval failed on demographic restriction.",
+    "Mitigation Strategy": "Implement structured clinical entity recognition extracting patient age, trimester, and contraindication constraints."
+  },
+  {
+    "Category ID": "ERR-04",
+    "Error Taxonomy Category": "Conflicting Scientific Evidence in Corpus",
+    "Representative Claim": "Vitamin C supplements reduce duration of the common cold",
+    "Language": "English",
+    "Predicted Verdict": "Supported",
+    "Ground Truth Verdict": "Uncertain / Insufficient Evidence",
+    "Observed Root Cause": "Corpus contains both Cochrane meta-analyses showing slight reduction in extreme marathoners and general population trials showing no preventive benefit.",
+    "Mitigation Strategy": "Enforce weighted consensus ranking prioritizing meta-analyses and systematic reviews over individual observational cohorts."
+  },
+  {
+    "Category ID": "ERR-05",
+    "Error Taxonomy Category": "Rare Disease & Emerging Pathogen Coverage Gap",
+    "Representative Claim": "Nipah virus is cured by monoclonal antibody m102.4",
+    "Language": "English",
+    "Predicted Verdict": "No Relevant Evidence",
+    "Ground Truth Verdict": "Uncertain (Investigational / Compassionate Use)",
+    "Observed Root Cause": "Curated offline corpus lacks indexed literature on compassionate-use monoclonal trials for rare viral henipaviruses.",
+    "Mitigation Strategy": "Deploy automatic cascade to Live Mode 2 (PubMed/ClinicalTrials API) upon offline similarity falling below 0.22."
+  },
+  {
+    "Category ID": "ERR-06",
+    "Error Taxonomy Category": "Borderline Wellness vs. Medical Intent Ambiguity",
+    "Representative Claim": "Taking 10,000 steps daily prevents chronic kidney disease",
+    "Language": "English",
+    "Predicted Verdict": "Non-Health",
+    "Ground Truth Verdict": "Uncertain",
+    "Observed Root Cause": "Keyword classifier filtered fitness/lifestyle query before semantic retrieval.",
+    "Mitigation Strategy": "Replace lexical rule filter with bi-encoder zero-shot clinical intent classifier."
+  }
+]

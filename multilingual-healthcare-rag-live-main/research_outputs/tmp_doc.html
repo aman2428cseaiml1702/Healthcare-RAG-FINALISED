@@ -1,0 +1,62 @@
+<!DOCTYPE html><html><head><meta charset='utf-8'/><style>@page{size:A4;margin:18mm 16mm;}body{font-family:'Times New Roman',serif;font-size:10pt;line-height:1.4;}h1{font-size:16pt;text-align:center;}h2{font-size:12pt;border-bottom:1.2px solid #22577A;color:#22577A;}table.academic-table{width:100%;border-collapse:collapse;font-size:8.5pt;margin:8px 0;}table.academic-table th{border-top:2px solid #000;border-bottom:1.5px solid #000;background:#f8fafc;padding:4px;text-align:left;}table.academic-table td{border-bottom:1px solid #e2e8f0;padding:4px;}</style></head><body><h1>Evidence-Grounded Multilingual Healthcare Misinformation Verification: Final Verified Research Findings</h1>
+<p><b>Authors:</b> [To Be Confirmed by Authors]  </p>
+<p><b>Affiliation:</b> [To Be Confirmed by Authors]  </p>
+<p><b>Date:</b> December 2026  </p>
+<hr/>
+<h2>Abstract</h2>
+<p>Automated healthcare misinformation verification across English, Hindi, and Hinglish (code-mixed Romanized Hindi) requires accurate clinical domain filtering, cross-lingual evidence retrieval, and stance verification that distinguishes semantic relevance from factual agreement. We audit and improve an existing multilingual healthcare retrieval-augmented generation (RAG) pipeline under strict leakage-resistant protocols. After excluding 2,000 unverified MEDIQ records, the verified corpus comprises <b>6,694 curated biomedical records</b> (5,000 HealthVer, 944 Hinglish, 750 HealthFC). On a grouped, leakage-resistant held-out test split ($N=149$), replacing the legacy keyword-only domain gate with a validation-tuned <b>MiniLM semantic domain gate</b> ($\tau_{\text{domain}}=0.35$) raises domain classification accuracy from <b>46.98%</b> to <b>93.29%</b> and reduces false rejection rate from <b>55.63%</b> to <b>5.63%</b>. Combining <b>multilingual concept bridging</b>, <b>dense MiniLM retrieval</b>, and <b>evidence-text stance & polarity verification</b> improves MiniLM Macro $F_1$ from <b>0.2782</b> to <b>0.3308</b> (overall accuracy <b>30.20%</b>; Hindi <b>24.53%</b>, up from 4.0%). Gold-evidence evaluation achieves <b>37.58%</b> accuracy (<b>0.4931</b> Macro $F_1$ on test; <b>0.5807</b> Macro $F_1$ on validation), isolating retrieval mismatch from stance classification errors. Fixing Hybrid RRF selection via validation-tuned dense reranking ($\alpha=0.80$) raises Hybrid Macro $F_1$ from <b>0.2626</b> to <b>0.3227</b>. Isotonic calibration reduces Expected Calibration Error (ECE) by <b>68.6%</b> (<code>0.2773 -> 0.0871</code>). Pending components (<code>intfloat/multilingual-e5-small</code>, live PubMed API evaluation, and human inter-annotator agreement) are documented with reproducible execution scripts.</p>
+<hr/>
+<h2>1. Root-Cause Diagnosis & Experimental Validity</h2>
+<h3>1.1 Why Initial Verdict Accuracy Was Low (20.33% on 300 Claims)</h3>
+<p>1. <b>Domain-Gate Rejection:</b> <code>src/health_classifier.py</code> ran without <code>rag_engine</code>, rejecting <b>75% of Hindi</b>, <b>64% of Hinglish</b>, and <b>20% of English</b> claims as <code>Non-Health</code>.</p>
+<p>2. <b>Corpus Stance & Language Imbalance:</b> The verified 6,694-record corpus is <b>85.9% English</b> (<code>5,750</code>), <b>13.2% Hinglish</b> (<code>886</code>), and <b>0.9% Hindi</b> (<code>58</code>), with <b>49.3% <code>uncertain</code></b> labels (<code>3,300/6,694</code>). Blindly copying corpus stance labels caused over-prediction of <code>Uncertain</code>.</p>
+<p>3. <b>Hybrid RRF Selection Bug:</b> BM25 occasionally ranked low-cosine passages (<code>cos = 0.092</code>) at Rank 1, causing the <code>top_score < 0.22</code> gate to trigger false abstentions. Fixing this via validation-tuned dense reranking ($\alpha = 0.80 \cdot \text{cos} + 0.20 \cdot \text{norm\_rrf}$) raised Hybrid Macro $F_1$ from <code>0.2626</code> to <code>0.3227</code>.</p>
+<p>4. <b>Majority-Class Baseline & Leakage Check:</b> Majority-class (<code>Refuted</code>) baseline is <b>43.71%</b> on Validation ($N=151$) and <b>43.62%</b> on Held-Out Test ($N=149$). Zero exact or near-duplicate ($\text{Jaccard} \ge 0.85$) overlaps exist between the 300-claim benchmark and the 6,694 verified corpus.</p>
+<hr/>
+<h2>2. Gold-Evidence vs. Retrieved-Evidence & Four-Model Comparison (Held-Out Test, $N=149$)</h2>
+<table class='academic-table'><thead><tr><th>Scope / Model</th><th>Correct / $N$</th><th>Acc</th><th>Macro P</th><th>Macro R</th><th>Macro $F_1$</th><th>Hit@1</th><th>Hit@5</th><th>MRR</th><th>EN Acc</th><th>HI Acc</th><th>Hinglish Acc</th><th>Latency (ms)</th></tr></thead><tbody>
+<tr><td><b>Gold Evidence (Validation)</b></td><td>52 / 151</td><td>0.3444</td><td>0.6788</td><td>0.6368</td><td><b>0.5807</b></td><td>--</td><td>--</td><td>--</td><td>--</td><td>--</td><td>--</td><td>--</td></tr>
+<tr><td><b>Gold Evidence (Test)</b></td><td>56 / 149</td><td><b>0.3758</b></td><td>0.6194</td><td>0.5584</td><td><b>0.4931</b></td><td>--</td><td>--</td><td>--</td><td>--</td><td>--</td><td>--</td><td>--</td></tr>
+<tr><td>TF-IDF (`word 1-2 + char 3-5`)</td><td>43 / 149</td><td>0.2886</td><td>0.3849</td><td>0.4109</td><td>0.3200</td><td>0.3356</td><td>0.4027</td><td>0.3617</td><td><b>0.5417</b></td><td>0.1698</td><td>0.1667</td><td>37.62</td></tr>
+<tr><td>BM25 (`k1=1.5, b=0.75`)</td><td>42 / 149</td><td>0.2819</td><td>0.3036</td><td>0.3274</td><td>0.2540</td><td><b>0.3557</b></td><td><b>0.4295</b></td><td><b>0.3845</b></td><td><b>0.5417</b></td><td>0.1509</td><td>0.1667</td><td>42.42</td></tr>
+<tr><td><b>MiniLM-L12-v2 (384-D, Bridged)</b></td><td><b>45 / 149</b></td><td><b>0.3020</b></td><td>0.3681</td><td>0.4239</td><td><b>0.3308</b></td><td>0.2416</td><td>0.2886</td><td>0.2594</td><td>0.4792</td><td><b>0.2453</b></td><td><b>0.1875</b></td><td><b>23.73</b></td></tr>
+<tr><td>Hybrid RRF Fixed ($\alpha=0.80$)</td><td>43 / 149</td><td>0.2886</td><td>0.3742</td><td>0.4101</td><td>0.3227</td><td>0.3154</td><td>0.3356</td><td>0.3227</td><td>0.5000</td><td>0.2264</td><td>0.1458</td><td>62.60</td></tr>
+<tr><td>Multilingual E5 Small (384-D)</td><td>*Pending*</td><td>--</td><td>--</td><td>--</td><td>--</td><td>--</td><td>--</td><td>--</td><td>--</td><td>--</td><td>--</td><td>*Not cached offline*</td></tr>
+</tbody></table>
+<h3>Confusion Matrix — Hybrid RRF Fixed (Held-Out Test, $N=149$)</h3>
+<table class='academic-table'><thead><tr><th>Ground Truth \ Predicted</th><th>Non-Health</th><th>Refuted</th><th>Supported</th><th>Uncertain</th></tr></thead><tbody>
+<tr><td><b>Non-Health</b></td><td><b>5</b></td><td>0</td><td>0</td><td>2</td></tr>
+<tr><td><b>Refuted</b></td><td>2</td><td><b>8</b></td><td>6</td><td>49</td></tr>
+<tr><td><b>Supported</b></td><td>2</td><td>6</td><td><b>9</b></td><td>24</td></tr>
+<tr><td><b>Uncertain</b></td><td>4</td><td>1</td><td>10</td><td><b>21</b></td></tr>
+</tbody></table>
+<p>*Note:* Test results after fixing evidence-text stance cues and Hybrid reranking are exploratory on the held-out split; independent confirmation on a fresh human-annotated sample (<code>human_validation_sample_30.csv</code>) is recommended.</p>
+<hr/>
+<h2>3. Expanded Robustness Evaluation ($N=30$)</h2>
+<table class='academic-table'><thead><tr><th>Perturbation Type</th><th>Category</th><th>$N$</th><th>Correct</th><th>Accuracy</th><th>Macro $F_1$</th></tr></thead><tbody>
+<tr><td>Meaning-Changing</td><td>Negation (EN, inverse labels)</td><td>6</td><td>3</td><td>0.5000</td><td>0.4857</td></tr>
+<tr><td>Meaning-Preserving</td><td>Typos (EN)</td><td>6</td><td>3</td><td>0.5000</td><td>0.4333</td></tr>
+<tr><td>Meaning-Preserving</td><td>Paraphrase (EN)</td><td>6</td><td>2</td><td>0.3333</td><td>0.2500</td></tr>
+<tr><td>Meaning-Preserving</td><td>Hindi Paraphrase</td><td>4</td><td>1</td><td>0.2500</td><td>0.2000</td></tr>
+<tr><td>Meaning-Preserving</td><td>Hinglish Phonetic</td><td>6</td><td>1</td><td>0.1667</td><td>0.1667</td></tr>
+<tr><td>Out-of-Domain</td><td>Non-Medical</td><td>2</td><td>1</td><td>0.5000</td><td>0.3333</td></tr>
+</tbody></table>
+<hr/>
+<h2>4. Minimal Colab Cell for Pending E5-Small & Live RAG</h2>
+<p><code></code><code>python</p>
+<h1>Run in Google Colab (with network/GPU) to complete E5-Small & Live RAG</h1>
+<p>from sentence_transformers import SentenceTransformer</p>
+<p>import faiss, pandas as pd, numpy as np</p>
+<p>ev_df = pd.read_csv("research/data/processed/verified_evidence_corpus.csv")</p>
+<p>test_df = pd.read_csv("research/data/evaluation/standardized_evaluation_300.csv")</p>
+<p>test_df = test_df[test_df["split"] == "test"].reset_index(drop=True)</p>
+<p>e5 = SentenceTransformer("intfloat/multilingual-e5-small")</p>
+<p>p_vecs = e5.encode(["passage: " + t for t in ev_df["evidence_text"]], normalize_embeddings=True)</p>
+<p>q_vecs = e5.encode(["query: " + t for t in test_df["claim_text"]], normalize_embeddings=True)</p>
+<p>idx = faiss.IndexFlatIP(p_vecs.shape[1]); idx.add(p_vecs.astype(np.float32))</p>
+<p>scores, indices = idx.search(q_vecs.astype(np.float32), 5)</p>
+<p><code></code><code></p>
+<hr/>
+<h2>5. Contributions, Limitations & Remaining Publication Blockers</h2>
+<li><b>Experimentally Supported Contributions:</b> (1) Leakage-resistant audit quarantining 2,000 unverified MEDIQ rows; (2) Semantic domain gate improving domain accuracy from <b>46.98% to 93.29%</b>; (3) Evidence-text stance & negation alignment raising MiniLM Macro $F_1$ to <b>0.3308</b> (Gold Evidence <b>0.4931</b>) and Hybrid RRF Macro $F_1$ to <b>0.3227</b>; (4) Isotonic calibration cutting ECE by <b>68.6%</b>.</li>
+<li><b>Remaining Publication Blockers:</b> (1) Offline sandbox prevented executing `intfloat/multilingual-e5-small` and `run_live_rag_comparison.py` (PubMed/Europe PMC); (2) `human_validation_sample_30.csv` awaits 2-reviewer annotation for Cohen's Kappa; (3) End-to-end accuracy (30.20%) remains below majority-class baseline (43.62%) due to 85.9% English corpus dominance and rule-based NLI limits—requiring transformer NLI (`mDeBERTa-v3-xnli`) in Colab.</li></body></html>

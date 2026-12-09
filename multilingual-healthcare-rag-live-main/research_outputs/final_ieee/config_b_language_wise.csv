@@ -1,0 +1,7 @@
+split,language,n,accuracy,macro_f1
+exploratory_test,English,48,0.5417,0.5661
+exploratory_test,Hindi,53,0.2642,0.2023
+exploratory_test,Hinglish,48,0.2708,0.1971
+corpus_derived_test,English,100,0.42,0.5005
+corpus_derived_test,Hindi,30,0.3333,0.1667
+corpus_derived_test,Hinglish,80,0.3375,0.3039

@@ -1,0 +1,71 @@
+claim_id,claim_text,language,topic_id,ground_truth_label,evidence_text,evidence_source,reviewer_1_verdict,reviewer_2_verdict,evidence_relevance_1to3,clinical_risk,notes
+TEST_001,Smoking causes lung cancer,English,Oncology / Respiratory,Supported,"Cigarette smoking is the leading cause of lung cancer, responsible for 85% of cases.",NCBI PubMed,,,,,
+TEST_002,Vaccines cause autism in children,English,Immunology / Pediatrics,Refuted,Extensive epidemiological studies involving millions of children show no link between MMR vaccine and autism.,CDC / Cochrane,,,,,
+TEST_008,Paracetamol reduces fever,English,Pharmacology,Supported,Paracetamol acts on the hypothalamic heat-regulating center to produce antipyresis.,PubMed Central,,,,,
+TEST_013,5G towers spread coronavirus,English,Misinformation / Telecommunications,Refuted,Viruses cannot travel on radio waves or mobile networks; COVID-19 spreads via respiratory droplets.,WHO / IFCN,,,,,
+TEST_014,Vitamin D deficiency increases infection risk,English,Endocrinology / Immunology,Supported,Vitamin D modulates innate and adaptive immunity; deficiency is associated with increased susceptibility to infections.,BMJ / PubMed,,,,,
+TEST_015,Drinking cow urine cures diabetes,English,Endocrinology / Traditional,Refuted,There is no clinical or scientific evidence that cow urine treats or regulates diabetes mellitus.,IMA / PubMed,,,,,
+TEST_026,India won the cricket match yesterday,English,Sports,Non-Health,Sports journalism query; no medical entity present.,News Portal,,,,,
+TEST_027,Stock market rose 500 points today,English,Finance,Non-Health,Financial markets report; completely unrelated to health.,Financial Times,,,,,
+TEST_028,What is the weather in Mumbai today?,English,Meteorology,Non-Health,Weather forecasting query without clinical relevance.,IMD Weather,,,,,
+TEST_030,NASA launched a new satellite,English,Aerospace,Non-Health,Space exploration news.,NASA Press,,,,,
+TEST_017,कोविड वैक्सीन सुरक्षित है,Hindi,टीकाकरण,Supported,नैदानिक परीक्षणों और वैश्विक निगरानी से प्रमाणित है कि कोविड-19 टीके गंभीर बीमारी से बचाव में सुरक्षित और प्रभावी हैं।,WHO / ICMR,,,,,
+TEST_018,गर्म पानी पीने से कोविड ठीक होता है,Hindi,संक्रामक रोग,Refuted,गर्म पानी पीने से कोरोनावायरस का संक्रमण समाप्त नहीं होता है; वायरस फेफड़ों और श्वसन तंत्र में होता है।,WHO Advisory,,,,,
+TEST_019,मधुमेह में इंसुलिन जरूरी है,Hindi,एंडोक्राइनोलॉजी,Supported,टाइप 1 मधुमेह और गंभीर टाइप 2 मधुमेह में रक्त शर्करा नियंत्रित करने के लिए इंसुलिन चिकित्सा अनिवार्य है।,ICMR / KGMU,,,,,
+TEST_042,बाल की सफेदी के इलाज के लिए किस दिन ओपीडी चलती हैं,Hindi,बाल की सफेदी के इलाज के लिए कि,Refuted,"बालों से संबंधित समस्याओं (जैसे कि बालों का सफेद होना) के लिए आपको **त्वचा रोग विभाग (Department of Dermatology, Venereology & Leprosy)** में परामर्श लेना चाहिए।
+
+इस विभाग की ओपीडी (OPD) **मंगलवार, बुधवार और शनिवार** को चलती है।
+
+आपकी सुविधा के लिए कुछ महत्वपूर्ण निर्देश:
+*   **ओपीडी का स्थान:** नई ",KGMU Hospital Consultation (MEDIQ),,,,,
+TEST_044,सर हमारे बच्चे बहुत बीमारहै 1 महीने से अब हमारे पास पैसे नहीं बचे हैं सर गरीब मेरी सहायता कीजिए डॉक्टर बता रहे हैं गुर्दा की जांच होगी दवा चलेगी पैसे का इंतजाम कर लो और हमारे पास पैसे नहीं है पैसे की मदद कीजिए बाल रोग विभाग में भर्ती हूं,Hindi,सर हमारे बच्चे बहुत बीमारहै 1 ,Refuted,"मैं आपकी स्थिति की गंभीरता को समझ सकता हूँ। कृपया ध्यान दें कि मैं एक एआई सहायक हूँ और सीधे तौर पर आर्थिक सहायता या चिकित्सा निर्णय लेने में सक्षम नहीं हूँ।
+
+आपकी स्थिति में, कृपया निम्नलिखित कदम उठाएं:
+
+1.  **बाल रोग विभाग (Pediatrics Department) के प्रमुख/डॉक्टर से बात करें:** आप जिस विभाग में भर्",KGMU Hospital Consultation (MEDIQ),,,,,
+TEST_047,मुझे ऑनलाइन आपिमेट लेना है,Hindi,मुझे ऑनलाइन आपिमेट लेना है,Uncertain,"KGMU में ऑनलाइन अपॉइंटमेंट लेने के लिए आप निम्नलिखित तरीकों का उपयोग कर सकते हैं:
+
+1. **वेबसाइट के माध्यम से:** आप [www.ors.gov.in](https://ors.gov.in) पर जाकर ऑनलाइन अपॉइंटमेंट बुक कर सकते हैं।
+2. **मोबाइल ऐप:** आप 'ABHA' या 'Health Care' ऐप का उपयोग कर सकते हैं।
+3. **SMS द्वारा:** आप अपने मोबाइल स",KGMU Hospital Consultation (MEDIQ),,,,,
+TEST_048,माइक्रोबायोलॉजी रिपोर्ट,Hindi,माइक्रोबायोलॉजी रिपोर्ट,Supported,"नमस्ते। मैं KGMU AI CHATBOT हूँ।
+
+क्षमा करें, मैं आपकी मेडिकल रिपोर्ट या व्यक्तिगत स्वास्थ्य जानकारी को एक्सेस या देख नहीं सकता हूँ। मैं एक क्वालिफाइड डॉक्टर नहीं हूँ, इसलिए मैं आपको मेडिकल रिपोर्ट के बारे में सलाह नहीं दे सकता।
+
+अपनी माइक्रोबायोलॉजी रिपोर्ट (Microbiology Report) के संबंध में सही जा",KGMU Hospital Consultation (MEDIQ),,,,,
+TEST_050,अपॉइंटमेंट लेने में,Hindi,अपॉइंटमेंट लेने में,Refuted,"KGMU में अपॉइंटमेंट लेने की प्रक्रिया बहुत सरल है। आप नीचे दिए गए तरीकों में से किसी एक का उपयोग कर सकते हैं:
+
+1. **ऑनलाइन पोर्टल (ORS):** आप [www.ors.gov.in](https://ors.gov.in) पर जाकर अपना अपॉइंटमेंट बुक कर सकते हैं। इसके लिए आपको अपना राज्य (उत्तर प्रदेश) और अस्पताल (KGMU) चुनना होगा।
+2. **SMS द",KGMU Hospital Consultation (MEDIQ),,,,,
+TEST_051,ओपीडी अपॉइंटमेंट लेना है,Hindi,ओपीडी अपॉइंटमेंट लेना है,Supported,"OPD अपॉइंटमेंट लेने के लिए आप इनमें से कोई भी एक तरीका चुन सकते हैं:
+
+1. **ऑनलाइन बुकिंग (ORS):** [www.ors.gov.in](https://ors.gov.in) पर जाएं। वहां अपना मोबाइल नंबर डालें, OTP सत्यापित करें, फिर 'New Appointment' पर क्लिक करें। अस्पताल में 'KGMU' चुनें और अपना विभाग और तारीख चुनकर ₹50 का भुगतान करे",KGMU Hospital Consultation (MEDIQ),,,,,
+TEST_052,ऑनलाइन अप्वाइंटमेंट कैसे लें,Hindi,ऑनलाइन अप्वाइंटमेंट कैसे लें,Refuted,"ऑनलाइन अपॉइंटमेंट लेने के लिए आप नीचे दी गई प्रक्रिया का पालन करें:
+
+### 1. वेबसाइट के माध्यम से (ORS Portal):
+*   सबसे पहले **[www.ors.gov.in](https://ors.gov.in)** वेबसाइट पर जाएं।
+*   वहां 'New Appointment' (नया अपॉइंटमेंट) बटन पर क्लिक करें।
+*   राज्य (State) में **'Uttar Pradesh'** और अस्पताल (",KGMU Hospital Consultation (MEDIQ),,,,,
+TEST_022,Vaccines autism cause karte hain,Hinglish,Pediatrics / Immunology,Refuted,Multiple global epidemiological studies confirm vaccines do not cause autism.,CDC / Cochrane,,,,,
+TEST_137,Subah khali pet neem paani peene se khoon saaf hota hai,Hinglish,Hematology / Traditional,Uncertain,Neem exhibits mild antimicrobial action but blood detoxification is biologically performed by kidneys and liver.,IMA / PubMed,,,,,
+TEST_138,Adrak aur tulsi ki chai cold aur cough me aaram deti hai,Hinglish,Respiratory,Supported,Bioactive gingerols and eugenol reduce mucosal inflammation and provide symptomatic relief.,Cochrane / PubMed,,,,,
+TEST_140,Papaya leaf extract dengue me platelet count increase karta hai,Hinglish,Infectious Disease,Supported,Carica papaya leaf extract demonstrates significant thrombopoietic upregulation in clinical dengue trials.,PubMed / ICMR,,,,,
+TEST_147,Kalonji oil peene se har bimari ka ilaj ho sakta hai,Hinglish,Pharmacology,Refuted,"Nigella sativa has anti-inflammatory properties, but universal curative assertions lack biomedical foundation.",PubMed Central,,,,,
+TEST_226,Orthopedic department kgmu ka kya new opd building me hai,Hinglish,Orthopedic department kgmu ka ,Refuted,"The Orthopedic department OPD services are located in the NEW OPD BLOCK BUILDING on the Fourth Floor, Room No. 420, 421. The OPD runs from Monday to Saturday.",MEDIQ / KGMU Lucknow,,,,,
+TEST_227,Mujhe Thursday ko paediatric doctor Chandrakanta ji ko dikhana hai wo kis building mai opd dekhti hai,Hinglish,Mujhe Thursday ko paediatric d,Uncertain,Dr. Chandrakanta OPD dekhti hai paediatric OPD building mein.,MEDIQ / KGMU Lucknow,,,,,
+TEST_231,Cardiology mein apartment lena hai online,Hinglish,Cardiology mein apartment lena,Uncertain,"KGMU mein Cardiology department mein appointment lene ke liye aap niche diye gaye tareekon ka upyog kar sakte hain:
+
+**Online Appointment Booking (ORS Portal):**
+1. Sabse pehle [www.ors.gov.in](https://ors.gov.in) par jayein.
+2. Apna Rajya (Uttar Pradesh) aur Hospital (KGMU) select karein.
+3. 'New A",MEDIQ / KGMU Lucknow,,,,,
+TEST_232,Lari me opd registration kaise kare,Hinglish,Lari me opd registration kaise,Refuted,"Lari Cardiology (KGMU) mein OPD registration ke liye aap niche diye gaye tareeko ka upyog kar sakte hain:
+
+**1. Online Appointment (Sabse behtar vikalp):**
+*   **Website:** [www.ors.gov.in](https://www.ors.gov.in) par jayein.
+*   **Process:** State (Uttar Pradesh) aur Hospital (KGMU) select karein. ",MEDIQ / KGMU Lucknow,,,,,
+TEST_233,Lari me registration kaise kare,Hinglish,Lari me registration kaise kar,Refuted,"LARI Cardiology (KGMU) mein registration ke liye aap niche diye gaye tareekon ka upyog kar sakte hain:
+
+**1. Online Registration (Anivarya/Mandatory):**
+KGMU mein sabhi OPD ke liye online registration mandatory hai. Aap niche diye gaye madhyamon se appointment book kar sakte hain:
+*   **Website:** [",MEDIQ / KGMU Lucknow,,,,,

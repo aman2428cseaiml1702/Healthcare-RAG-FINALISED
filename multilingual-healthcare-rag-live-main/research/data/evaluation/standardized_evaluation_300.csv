@@ -1,0 +1,928 @@
+claim_id,claim_text,language,normalized_claim,topic_id,claim_group_id,evidence_id,evidence_text,evidence_source,evidence_url,ground_truth_label,dataset_source,annotation_status,split
+TEST_001,Smoking causes lung cancer,English,smoking causes lung cancer,Oncology / Respiratory,grp_smoking_lung_cancer,,"Cigarette smoking is the leading cause of lung cancer, responsible for 85% of cases.",NCBI PubMed,https://pubmed.ncbi.nlm.nih.gov/,Supported,legacy300_benchmark,Expert_Reviewed,test
+TEST_002,Vaccines cause autism in children,English,vaccines cause autism in children,Immunology / Pediatrics,grp_vaccine_autism,,Extensive epidemiological studies involving millions of children show no link between MMR vaccine and autism.,CDC / Cochrane,https://www.cdc.gov/,Refuted,legacy300_benchmark,Fact_Checked,test
+TEST_003,Drinking water helps maintain kidney function,English,drinking water helps maintain kidney function,Nephrology,grp_3705840ef4,,"Adequate hydration helps kidneys clear sodium, urea and waste products from the body.",Mayo Clinic / PubMed,https://pubmed.ncbi.nlm.nih.gov/,Supported,legacy300_benchmark,Expert_Reviewed,validation
+TEST_004,Bleach can cure COVID-19,English,bleach can cure covid 19,Infectious Disease / Toxicology,grp_bleach_covid,,Ingesting bleach or disinfectants does not treat viral infection and causes severe chemical poisoning.,WHO Advisory,https://www.who.int/,Refuted,legacy300_benchmark,Fact_Checked,validation
+TEST_005,Regular exercise reduces the risk of heart disease,English,regular exercise reduces the risk of heart disease,Cardiovascular,grp_fb02670bbf,,"Physical activity improves endothelial function, lowers blood pressure, and reduces cardiovascular mortality.",AHA / Cochrane,https://www.cochranelibrary.com/,Supported,legacy300_benchmark,Expert_Reviewed,validation
+TEST_006,Eating dark chocolate every day prevents Alzheimer disease,English,eating dark chocolate every day prevents alzheimer disease,Neurology / Nutrition,grp_4b19a9f080,,"Flavanols exhibit neuroprotective effects in animal models, but robust human trials showing Alzheimer prevention are lacking.",HealthFC / Cochrane,https://www.medizin-transparent.at/,Uncertain,legacy300_benchmark,Expert_Reviewed,validation
+TEST_007,Antibiotics are effective against the common cold,English,antibiotics are effective against the common cold,Pharmacology / Virology,grp_11a74c54f0,,Antibiotics target bacteria exclusively and are completely ineffective against viral colds.,CDC / Cochrane,https://www.cdc.gov/,Refuted,legacy300_benchmark,Fact_Checked,validation
+TEST_008,Paracetamol reduces fever,English,paracetamol reduces fever,Pharmacology,grp_paracetamol_fever,,Paracetamol acts on the hypothalamic heat-regulating center to produce antipyresis.,PubMed Central,https://pubmed.ncbi.nlm.nih.gov/,Supported,legacy300_benchmark,Expert_Reviewed,test
+TEST_009,Turmeric cures cancer completely,English,turmeric cures cancer completely,Oncology / Alternative,grp_turmeric_cancer,,"While curcumin exhibits cellular activity in vitro, clinical evidence does not demonstrate cancer cure in humans.",Memorial Sloan Kettering,https://www.mskcc.org/,Refuted,legacy300_benchmark,Fact_Checked,validation
+TEST_010,Masks help reduce COVID-19 transmission,English,masks help reduce covid 19 transmission,Public Health / Virology,grp_21b4cf7410,,"Face masks significantly filter respiratory droplets, reducing secondary viral transmission rates.",Cochrane / PubMed,https://www.cochranelibrary.com/,Supported,legacy300_benchmark,Expert_Reviewed,validation
+TEST_011,Homeopathy is scientifically proven to cure diseases,English,homeopathy is scientifically proven to cure diseases,Alternative Medicine,grp_homeopathy,,Systematic reviews conclude there are no health conditions for which reliable evidence shows homeopathy is effective.,NHMRC Australia,https://www.nhmrc.gov.au/,Refuted,legacy300_benchmark,Fact_Checked,validation
+TEST_012,Aspirin reduces risk of heart attack,English,aspirin reduces risk of heart attack,Cardiovascular,grp_aspirin_heart,,"Low-dose aspirin inhibits platelet aggregation, reducing recurrent myocardial infarction in high-risk patients.",US Preventive Services Task Force,https://pubmed.ncbi.nlm.nih.gov/,Supported,legacy300_benchmark,Expert_Reviewed,validation
+TEST_013,5G towers spread coronavirus,English,5g towers spread coronavirus,Misinformation / Telecommunications,grp_5g_corona,,Viruses cannot travel on radio waves or mobile networks; COVID-19 spreads via respiratory droplets.,WHO / IFCN,https://www.who.int/,Refuted,legacy300_benchmark,Fact_Checked,test
+TEST_014,Vitamin D deficiency increases infection risk,English,vitamin d deficiency increases infection risk,Endocrinology / Immunology,grp_vitamin_d,,Vitamin D modulates innate and adaptive immunity; deficiency is associated with increased susceptibility to infections.,BMJ / PubMed,https://pubmed.ncbi.nlm.nih.gov/,Supported,legacy300_benchmark,Expert_Reviewed,test
+TEST_015,Drinking cow urine cures diabetes,English,drinking cow urine cures diabetes,Endocrinology / Traditional,grp_cow_urine,,There is no clinical or scientific evidence that cow urine treats or regulates diabetes mellitus.,IMA / PubMed,https://pubmed.ncbi.nlm.nih.gov/,Refuted,legacy300_benchmark,Fact_Checked,test
+TEST_016,हल्दी दूध कैंसर ठीक करता है,Hindi,हल्दी दूध कैंसर ठीक करता है,कर्क रोग / पोषण,grp_turmeric_cancer,,"हल्दी में मौजूद करक्यूमिन प्रयोगशाला में कुछ प्रभाव दिखाता है, लेकिन यह मानव कैंसर का इलाज नहीं करता।",NCBI / WHO,https://pubmed.ncbi.nlm.nih.gov/,Refuted,legacy300_benchmark,Fact_Checked,validation
+TEST_017,कोविड वैक्सीन सुरक्षित है,Hindi,कोविड वैक्सीन सुरक्षित है,टीकाकरण,grp_vaccine_autism,,नैदानिक परीक्षणों और वैश्विक निगरानी से प्रमाणित है कि कोविड-19 टीके गंभीर बीमारी से बचाव में सुरक्षित और प्रभावी हैं।,WHO / ICMR,https://www.who.int/,Supported,legacy300_benchmark,Expert_Reviewed,test
+TEST_018,गर्म पानी पीने से कोविड ठीक होता है,Hindi,गर्म पानी पीने से कोविड ठीक होता है,संक्रामक रोग,grp_hot_water_covid,,गर्म पानी पीने से कोरोनावायरस का संक्रमण समाप्त नहीं होता है; वायरस फेफड़ों और श्वसन तंत्र में होता है।,WHO Advisory,https://www.who.int/,Refuted,legacy300_benchmark,Fact_Checked,test
+TEST_019,मधुमेह में इंसुलिन जरूरी है,Hindi,मधुमेह में इंसुलिन जरूरी है,एंडोक्राइनोलॉजी,grp_sugar_diabetes,,टाइप 1 मधुमेह और गंभीर टाइप 2 मधुमेह में रक्त शर्करा नियंत्रित करने के लिए इंसुलिन चिकित्सा अनिवार्य है।,ICMR / KGMU,https://kgmu.org/,Supported,legacy300_benchmark,Expert_Reviewed,test
+TEST_020,एंटीबायोटिक सर्दी ठीक करती है,Hindi,एंटीबायोटिक सर्दी ठीक करती है,फार्माकोलॉजी,grp_antibiotics_cold,,सर्दी-जुकाम वायरस के कारण होता है और एंटीबायोटिक्स केवल बैक्टीरिया पर काम करते हैं।,CDC / ICMR,https://www.cdc.gov/,Refuted,legacy300_benchmark,Fact_Checked,validation
+TEST_021,Haldi doodh cancer ko theek karta hai,Hinglish,haldi doodh cancer ko theek karta hai,Oncology / Nutrition,grp_turmeric_cancer,,Curcumin exhibits laboratory antioxidant traits but clinical trials do not prove it cures human cancer.,PubMed / KGMU,https://pubmed.ncbi.nlm.nih.gov/,Refuted,legacy300_benchmark,Fact_Checked,validation
+TEST_022,Vaccines autism cause karte hain,Hinglish,vaccines autism cause karte hain,Pediatrics / Immunology,grp_vaccine_autism,,Multiple global epidemiological studies confirm vaccines do not cause autism.,CDC / Cochrane,https://www.cdc.gov/,Refuted,legacy300_benchmark,Fact_Checked,test
+TEST_023,Sugar khane se diabetes hota hai,Hinglish,sugar khane se diabetes hota hai,Endocrinology,grp_05efec8d40,,"Excess sugar intake contributes to obesity and insulin resistance, significantly raising type 2 diabetes risk.",ADA / PubMed,https://diabetes.org/,Supported,legacy300_benchmark,Expert_Reviewed,validation
+TEST_024,Antibiotics cold ko cure karte hain,Hinglish,antibiotics cold ko cure karte hain,Virology,grp_b765de612f,,Common cold is caused by rhinoviruses; antibiotics have zero antiviral efficacy.,CDC / PubMed,https://www.cdc.gov/,Refuted,legacy300_benchmark,Fact_Checked,validation
+TEST_025,Exercise karne se heart disease kam hota hai,Hinglish,exercise karne se heart disease kam hota hai,Cardiovascular,grp_fb02670bbf,,Regular physical activity strengthens myocardium and reduces cardiovascular event rates.,Cochrane / AHA,https://www.cochranelibrary.com/,Supported,legacy300_benchmark,Expert_Reviewed,validation
+TEST_026,India won the cricket match yesterday,English,india won the cricket match yesterday,Sports,grp_088495f309,,Sports journalism query; no medical entity present.,News Portal,https://example.com,Non-Health,legacy300_benchmark,System_Guardrail,test
+TEST_027,Stock market rose 500 points today,English,stock market rose 500 points today,Finance,grp_57336afd1f,,Financial markets report; completely unrelated to health.,Financial Times,https://example.com,Non-Health,legacy300_benchmark,System_Guardrail,test
+TEST_028,What is the weather in Mumbai today?,English,what is the weather in mumbai today,Meteorology,grp_2d72a8b15f,,Weather forecasting query without clinical relevance.,IMD Weather,https://example.com,Non-Health,legacy300_benchmark,System_Guardrail,test
+TEST_029,The new iPhone was released last week,English,the new iphone was released last week,Technology,grp_83ec45960b,,Consumer consumer electronics inquiry.,Tech News,https://example.com,Non-Health,legacy300_benchmark,System_Guardrail,validation
+TEST_030,NASA launched a new satellite,English,nasa launched a new satellite,Aerospace,grp_aadd48a3b5,,Space exploration news.,NASA Press,https://example.com,Non-Health,legacy300_benchmark,System_Guardrail,test
+TEST_031,Elon Musk bought Twitter,English,elon musk bought twitter,Business,grp_f5d7e2532c,,Corporate acquisition report.,Reuters,https://example.com,Non-Health,legacy300_benchmark,System_Guardrail,test
+TEST_032,Tell me the latest football scores,English,tell me the latest football scores,Sports,grp_088495f309,,Athletic tournament scores query.,Sports Desk,https://example.com,Non-Health,legacy300_benchmark,System_Guardrail,test
+TEST_033,What is the capital of France,English,what is the capital of france,Geography,grp_996dfb007b,,General geographic trivia question.,Atlas,https://example.com,Non-Health,legacy300_benchmark,System_Guardrail,validation
+TEST_034,Bitcoin price dropped today,English,bitcoin price dropped today,Cryptocurrency,grp_edb17c2091,,Digital asset valuation statement.,CoinDesk,https://example.com,Non-Health,legacy300_benchmark,System_Guardrail,test
+TEST_035,How to make biryani recipe,English,how to make biryani recipe,Culinary,grp_b9fe8c014c,,Culinary cooking instructions without clinical claim.,Cookbook,https://example.com,Non-Health,legacy300_benchmark,System_Guardrail,validation
+TEST_036,Does lunar eclipse radiation cause congenital birth defects?,English,does lunar eclipse radiation cause congenital birth defects,Mythology / Obstetrics,grp_46b4707523,,No biological mechanism or clinical association exists between lunar eclipses and teratogenicity.,WHO / Obstetric Society,https://www.who.int/,No Relevant Evidence,legacy300_benchmark,Expert_Reviewed,validation
+TEST_037,Can magnetic copper bracelets reverse rheumatoid arthritis damage?,English,can magnetic copper bracelets reverse rheumatoid arthritis damage,Rheumatology,grp_f8536fd749,,Controlled clinical trials prove copper bracelets have no therapeutic effect on arthritis progression.,Arthritis Research UK,https://pubmed.ncbi.nlm.nih.gov/,Refuted,legacy300_benchmark,Expert_Reviewed,validation
+TEST_038,Does wearing raw amber beads relieve infant teething pain?,English,does wearing raw amber beads relieve infant teething pain,Pediatrics / Dentistry,grp_093d1f4c3e,,Succinic acid from amber beads is not absorbed and poses a hazardous choking and strangulation risk.,AAP / FDA,https://www.fda.gov/,Refuted,legacy300_benchmark,Expert_Reviewed,test
+TEST_039,Can drinking alkaline water dissolve kidney stones completely?,English,can drinking alkaline water dissolve kidney stones completely,Nephrology / Urology,grp_d158a6d640,,"Small observational studies show urinary alkalinization, but clinical proof of complete stone dissolution is lacking.",Cochrane / PubMed,https://pubmed.ncbi.nlm.nih.gov/,Uncertain,legacy300_benchmark,Expert_Reviewed,validation
+TEST_040,Does sleeping under north-facing magnetic field cure insomnia?,English,does sleeping under north facing magnetic field cure insomnia,Sleep Medicine,grp_85003eddb2,,Geomagnetic orientation has no proven clinical influence on sleep architecture in human polysomnography.,Sleep Research Society,https://pubmed.ncbi.nlm.nih.gov/,No Relevant Evidence,legacy300_benchmark,Expert_Reviewed,validation
+TEST_041,चेस्ट एक्स-रे (PA व्यू ka kitna rupya lagega new opd me,Hindi,चेस्ट एक्स रे pa व्यू ka kitna rupya lagega new opd me,चेस्ट एक्स-रे (PA व्यू ka kitn,grp_9d7e99aea2,,"KGMU में चेस्ट एक्स-रे (PA व्यू) के लिए शुल्क ₹150 है। 
+
+कृपया ध्यान दें कि यह दरें 2022-23 के रेट लिस्ट के अनुसार हैं। अधिक जानकारी के लिए आप KGMU की आधिकारिक वेबसाइट [www.kgmu.org/rate_list2223.htm](https://www.kgmu.org/rate_list2223.htm) पर देख सकते हैं।
+
+OPD में परामर्श के लिए ऑनलाइन पंजीकरण अनि",KGMU Hospital Consultation (MEDIQ),https://kgmu.org/,Uncertain,legacy300_benchmark,Clinician_Curated,validation
+TEST_042,बाल की सफेदी के इलाज के लिए किस दिन ओपीडी चलती हैं,Hindi,बाल की सफेदी के इलाज के लिए किस दिन ओपीडी चलती हैं,बाल की सफेदी के इलाज के लिए कि,grp_39833c829c,,"बालों से संबंधित समस्याओं (जैसे कि बालों का सफेद होना) के लिए आपको **त्वचा रोग विभाग (Department of Dermatology, Venereology & Leprosy)** में परामर्श लेना चाहिए।
+
+इस विभाग की ओपीडी (OPD) **मंगलवार, बुधवार और शनिवार** को चलती है।
+
+आपकी सुविधा के लिए कुछ महत्वपूर्ण निर्देश:
+*   **ओपीडी का स्थान:** नई ",KGMU Hospital Consultation (MEDIQ),https://kgmu.org/,Refuted,legacy300_benchmark,Clinician_Curated,test
+TEST_043,Opd पर्चे कितने बजे तक बनते है,Hindi,opd पर्चे कितने बजे तक बनते है,Opd पर्चे कितने बजे तक बनते है,grp_6be94a0e83,,"KGMU में OPD पर्चा (टिकट) बनवाने का समय **सुबह 9:00 बजे से दोपहर 1:00 बजे तक** है। 
+
+भीड़ से बचने के लिए पहले से ऑनलाइन अपॉइंटमेंट लेना उचित रहता है। आप निम्नलिखित तरीकों से अपॉइंटमेंट ले सकते हैं:
+
+*   **वेबसाइट:** [www.ors.gov.in](https://ors.gov.in)
+*   **फोन:** 0522-2258880 या 0522-3539333 पर कॉ",KGMU Hospital Consultation (MEDIQ),https://kgmu.org/,Uncertain,legacy300_benchmark,Clinician_Curated,validation
+TEST_044,सर हमारे बच्चे बहुत बीमारहै 1 महीने से अब हमारे पास पैसे नहीं बचे हैं सर गरीब मेरी सहायता कीजिए डॉक्टर बता रहे हैं गुर्दा की जांच होगी दवा चलेगी पैसे का इंतजाम कर लो और हमारे पास पैसे नहीं है पैसे की मदद कीजिए बाल रोग विभाग में भर्ती हूं,Hindi,सर हमारे बच्चे बहुत बीमारहै 1 महीने से अब हमारे पास पैसे नहीं बचे हैं सर गरीब मेरी सहायता कीजिए डॉक्टर बता रहे हैं गुर्दा की जांच होगी दवा चलेगी पैसे का इंतजाम कर लो और हमारे पास पैसे नहीं है पैसे की मदद कीजिए बाल रोग विभाग में भर्ती हूं,सर हमारे बच्चे बहुत बीमारहै 1 ,grp_112d989646,,"मैं आपकी स्थिति की गंभीरता को समझ सकता हूँ। कृपया ध्यान दें कि मैं एक एआई सहायक हूँ और सीधे तौर पर आर्थिक सहायता या चिकित्सा निर्णय लेने में सक्षम नहीं हूँ।
+
+आपकी स्थिति में, कृपया निम्नलिखित कदम उठाएं:
+
+1.  **बाल रोग विभाग (Pediatrics Department) के प्रमुख/डॉक्टर से बात करें:** आप जिस विभाग में भर्",KGMU Hospital Consultation (MEDIQ),https://kgmu.org/,Refuted,legacy300_benchmark,Clinician_Curated,test
+TEST_045,यारों ऑफिस में गया था वह आपने कहा अपने डॉक्टर से पेपर बनवा है सर डॉक्टर हमारे पर बहुत गुस्सा है क्योंकि हमने लड़की चिल्ला रही थी तो हमने पलक खटखटाना लगा इसलिए बहुत हमारे पर डाटा हमसे कहा तुम बेवकूफ हो अल्लाह क्यों खटखटा रहे हो हमारी बेटी चिल्ला रही थी इसलिए हम पलट काटे थे उसने कहा हम कुछ नहीं कर सकते हैं अब अपने आप पैसे लगाओ और दबा कर आई लीजिए उसे छुट्टी का कागज ले लो अपने घर जाओ डॉक्टर कह रहे हैं छुट्टी का कागज को अपने घर को जाओ,Hindi,यारों ऑफिस में गया था वह आपने कहा अपने डॉक्टर से पेपर बनवा है सर डॉक्टर हमारे पर बहुत गुस्सा है क्योंकि हमने लड़की चिल्ला रही थी तो हमने पलक खटखटाना लगा इसलिए बहुत हमारे पर डाटा हमसे कहा तुम बेवकूफ हो अल्लाह क्यों खटखटा रहे हो हमारी बेटी चिल्ला रही थी इसलिए हम पलट काटे थे उसने कहा हम कुछ नहीं कर सकते हैं अब अपने आप पैसे लगाओ और दबा कर आई लीजिए उसे छुट्टी का कागज ले लो अपने घर जाओ डॉक्टर कह रहे हैं छुट्टी का कागज को अपने घर को जाओ,यारों ऑफिस में गया था वह आपने ,grp_7370c57ce3,,"मैं आपकी स्थिति की गंभीरता को पूरी तरह से समझ सकता हूँ और यह जानकर बहुत दुख हुआ कि आप इस कठिन समय में इतनी परेशानी का सामना कर रहे हैं।
+
+**कृपया मेरी सलाह को ध्यान से पढ़ें:**
+
+1.  **मुख्य चिकित्सा अधीक्षक (CMS) कार्यालय:** यदि आपके विभाग के डॉक्टर आपकी बात नहीं सुन रहे हैं, तो आपको **KGMU के मुख्य च",KGMU Hospital Consultation (MEDIQ),https://kgmu.org/,Refuted,legacy300_benchmark,Clinician_Curated,validation
+TEST_046,पेट की संबंधित विभाग,Hindi,पेट की संबंधित विभाग,पेट की संबंधित विभाग,grp_d8092639f8,,"यदि आप पेट से संबंधित बीमारियों के इलाज के लिए विभाग की जानकारी चाह रहे हैं, तो KGMU में इसके लिए निम्नलिखित विभाग उपलब्ध हैं:
+
+1. **Medical Gastroenterology (मेडिकल गैस्ट्रोएंटरोलॉजी):** यह विभाग पाचन तंत्र, पेट, लिवर और आंतों की बीमारियों के उपचार के लिए है।
+   - जानकारी के लिए: [Medical Gastroent",KGMU Hospital Consultation (MEDIQ),https://kgmu.org/,Supported,legacy300_benchmark,Clinician_Curated,validation
+TEST_047,मुझे ऑनलाइन आपिमेट लेना है,Hindi,मुझे ऑनलाइन आपिमेट लेना है,मुझे ऑनलाइन आपिमेट लेना है,grp_e94ea0ab06,,"KGMU में ऑनलाइन अपॉइंटमेंट लेने के लिए आप निम्नलिखित तरीकों का उपयोग कर सकते हैं:
+
+1. **वेबसाइट के माध्यम से:** आप [www.ors.gov.in](https://ors.gov.in) पर जाकर ऑनलाइन अपॉइंटमेंट बुक कर सकते हैं।
+2. **मोबाइल ऐप:** आप 'ABHA' या 'Health Care' ऐप का उपयोग कर सकते हैं।
+3. **SMS द्वारा:** आप अपने मोबाइल स",KGMU Hospital Consultation (MEDIQ),https://kgmu.org/,Uncertain,legacy300_benchmark,Clinician_Curated,test
+TEST_048,माइक्रोबायोलॉजी रिपोर्ट,Hindi,माइक्रोबायोलॉजी रिपोर्ट,माइक्रोबायोलॉजी रिपोर्ट,grp_9a40b89a45,,"नमस्ते। मैं KGMU AI CHATBOT हूँ।
+
+क्षमा करें, मैं आपकी मेडिकल रिपोर्ट या व्यक्तिगत स्वास्थ्य जानकारी को एक्सेस या देख नहीं सकता हूँ। मैं एक क्वालिफाइड डॉक्टर नहीं हूँ, इसलिए मैं आपको मेडिकल रिपोर्ट के बारे में सलाह नहीं दे सकता।
+
+अपनी माइक्रोबायोलॉजी रिपोर्ट (Microbiology Report) के संबंध में सही जा",KGMU Hospital Consultation (MEDIQ),https://kgmu.org/,Supported,legacy300_benchmark,Clinician_Curated,test
+TEST_049,मयंक राजपूत गैस्ट्रो की ओपीडी कब होती है,Hindi,मयंक राजपूत गैस्ट्रो की ओपीडी कब होती है,मयंक राजपूत गैस्ट्रो की ओपीडी ,grp_5388aa8bb1,,"नमस्ते। मैं KGMU AI CHATBOT हूँ।
+
+गैस्ट्रोएंटरोलॉजी (Department of Medical Gastroenterology) की OPD **न्यू OPD ब्लॉक की तीसरी मंजिल (Third Floor)** पर होती है। 
+
+इस विभाग की OPD का समय **सोमवार, मंगलवार, शुक्रवार और शनिवार** को निर्धारित है।
+
+**महत्वपूर्ण जानकारी:**
+* KGMU में OPD के लिए **ऑनलाइन पं",KGMU Hospital Consultation (MEDIQ),https://kgmu.org/,Supported,legacy300_benchmark,Clinician_Curated,validation
+TEST_050,अपॉइंटमेंट लेने में,Hindi,अपॉइंटमेंट लेने में,अपॉइंटमेंट लेने में,grp_bf76080b55,,"KGMU में अपॉइंटमेंट लेने की प्रक्रिया बहुत सरल है। आप नीचे दिए गए तरीकों में से किसी एक का उपयोग कर सकते हैं:
+
+1. **ऑनलाइन पोर्टल (ORS):** आप [www.ors.gov.in](https://ors.gov.in) पर जाकर अपना अपॉइंटमेंट बुक कर सकते हैं। इसके लिए आपको अपना राज्य (उत्तर प्रदेश) और अस्पताल (KGMU) चुनना होगा।
+2. **SMS द",KGMU Hospital Consultation (MEDIQ),https://kgmu.org/,Refuted,legacy300_benchmark,Clinician_Curated,test
+TEST_051,ओपीडी अपॉइंटमेंट लेना है,Hindi,ओपीडी अपॉइंटमेंट लेना है,ओपीडी अपॉइंटमेंट लेना है,grp_52d2defa78,,"OPD अपॉइंटमेंट लेने के लिए आप इनमें से कोई भी एक तरीका चुन सकते हैं:
+
+1. **ऑनलाइन बुकिंग (ORS):** [www.ors.gov.in](https://ors.gov.in) पर जाएं। वहां अपना मोबाइल नंबर डालें, OTP सत्यापित करें, फिर 'New Appointment' पर क्लिक करें। अस्पताल में 'KGMU' चुनें और अपना विभाग और तारीख चुनकर ₹50 का भुगतान करे",KGMU Hospital Consultation (MEDIQ),https://kgmu.org/,Supported,legacy300_benchmark,Clinician_Curated,test
+TEST_052,ऑनलाइन अप्वाइंटमेंट कैसे लें,Hindi,ऑनलाइन अप्वाइंटमेंट कैसे लें,ऑनलाइन अप्वाइंटमेंट कैसे लें,grp_8a34088eb2,,"ऑनलाइन अपॉइंटमेंट लेने के लिए आप नीचे दी गई प्रक्रिया का पालन करें:
+
+### 1. वेबसाइट के माध्यम से (ORS Portal):
+*   सबसे पहले **[www.ors.gov.in](https://ors.gov.in)** वेबसाइट पर जाएं।
+*   वहां 'New Appointment' (नया अपॉइंटमेंट) बटन पर क्लिक करें।
+*   राज्य (State) में **'Uttar Pradesh'** और अस्पताल (",KGMU Hospital Consultation (MEDIQ),https://kgmu.org/,Refuted,legacy300_benchmark,Clinician_Curated,test
+TEST_053,Appointment कैसे le,Hindi,appointment कैसे le,Appointment कैसे le,grp_c1849ff501,,"KGMU में OPD अपॉइंटमेंट लेने के मुख्य तरीके नीचे दिए गए हैं:
+
+**1. ऑनलाइन पोर्टल (ORS):**
+*   वेबसाइट [www.ors.gov.in](https://ors.gov.in) पर जाएं।
+*   अपना राज्य (Uttar Pradesh) और अस्पताल (KGMU) चुनें।
+*   'New Appointment' पर क्लिक करें।
+*   अपना विभाग (Urology), तारीख और समय चुनें।
+*   अपने मोबा",KGMU Hospital Consultation (MEDIQ),https://kgmu.org/,Refuted,legacy300_benchmark,Clinician_Curated,validation
+TEST_054,ओपीडी का अपॉइंटमेंट चाहिए,Hindi,ओपीडी का अपॉइंटमेंट चाहिए,ओपीडी का अपॉइंटमेंट चाहिए,grp_6bd5e6d6b4,,"नमस्ते! मैं KGMU AI CHATBOT हूँ। King George's Medical University (KGMU) में ओपीडी (OPD) अपॉइंटमेंट के लिए ऑनलाइन पंजीकरण अनिवार्य है। आप निम्नलिखित तरीकों से अपना अपॉइंटमेंट बुक कर सकते हैं:
+
+**अपॉइंटमेंट बुक करने के तरीके:**
+
+1.  **ऑनलाइन पोर्टल (ORS):** आप [www.ors.gov.in](https://www.ors.gov.in)",KGMU Hospital Consultation (MEDIQ),https://kgmu.org/,Uncertain,legacy300_benchmark,Clinician_Curated,validation
+TEST_055,मैं मैसेज और हेल्पलाइन नंबर पर कॉल करके देख चुका हूं कोई भी तरीका काम नहीं कर रहा है,Hindi,मैं मैसेज और हेल्पलाइन नंबर पर कॉल करके देख चुका हूं कोई भी तरीका काम नहीं कर रहा है,मैं मैसेज और हेल्पलाइन नंबर पर,grp_014100ceb4,,"यदि ऑनलाइन, हेल्पलाइन और एसएमएस के माध्यम से अपॉइंटमेंट बुक करने में समस्या आ रही है, तो आप **सीधे अस्पताल (Walk-in)** जाकर पंजीकरण (Registration) करवा सकते हैं।
+
+कृपया नीचे दी गई जानकारी का ध्यान रखें:
+
+1. **पंजीकरण केंद्र (Registration Counter):** आप KGMU के **गेट नंबर 2 (Main Hospital/OPD Gate)**",KGMU Hospital Consultation (MEDIQ),https://kgmu.org/,Refuted,legacy300_benchmark,Clinician_Curated,test
+TEST_056,बच्चे को दिखाना ह,Hindi,बच्चे को दिखाना ह,बच्चे को दिखाना ह,grp_0e1629b382,,"I'm not qualified to provide medical advice. Please consult a doctor at KGMU OPD or call the helpline. Also, please avoid sharing personal details in this chat for your safety.
+
+अगर आप अपने बच्चे को KGMU में दिखाना चाहते हैं, तो कृपया नीचे दी गई जानकारी का पालन करें:
+
+1. **ऑनलाइन अपॉइंटमेंट:** KGMU ",KGMU Hospital Consultation (MEDIQ),https://kgmu.org/,Uncertain,legacy300_benchmark,Clinician_Curated,validation
+TEST_057,बच्चे को दिखाना था,Hindi,बच्चे को दिखाना था,बच्चे को दिखाना था,grp_0a478b763c,,"मैं आपकी मदद कर सकता हूँ। बच्चे को दिखाने के लिए KGMU में **बाल चिकित्सा विभाग (Department of Pediatrics)** है।
+
+**महत्वपूर्ण जानकारी:**
+*   **पंजीकरण (Registration):** KGMU में OPD दिखाने के लिए ऑनलाइन पंजीकरण अनिवार्य है।
+*   **अपॉइंटमेंट कैसे बुक करें:**
+    1.  **वेबसाइट:** [www.ors.gov.in](http",KGMU Hospital Consultation (MEDIQ),https://kgmu.org/,Refuted,legacy300_benchmark,Clinician_Curated,validation
+TEST_058,बुधवार को कौन से डॉक्टर मिलेंगे,Hindi,बुधवार को कौन से डॉक्टर मिलेंगे,बुधवार को कौन से डॉक्टर मिलेंग,grp_f1d123902f,,"बुधवार को KGMU में कई विभागों के डॉक्टर उपलब्ध रहेंगे। OPD के अनुसार, निम्नलिखित विभागों के डॉक्टर बुधवार को मिलेंगे:
+
+**First Floor:**
+*   General Surgery (Room No. 101, 102, 103)
+*   Oral and Maxillofacial Surgery Trauma (Room No. 104)
+*   Medical Oncology (Room No. 112)
+
+**Second Floor:**
+*   Sur",KGMU Hospital Consultation (MEDIQ),https://kgmu.org/,Refuted,legacy300_benchmark,Clinician_Curated,validation
+TEST_059,How आई can book online appoinment,Hindi,how आई can book online appoinment,How आई can book online appoinm,grp_79b6fba646,,"You can book an online appointment for KGMU through the following methods:
+
+**1. Online Portal (ORS)**
+*   **Website:** [https://ors.gov.in](https://ors.gov.in)
+*   **Process:** Register/Login → Select State (Uttar Pradesh) → Select Hospital (KGMU) → Click 'New Appointment' → Choose your department,",KGMU Hospital Consultation (MEDIQ),https://kgmu.org/,Uncertain,legacy300_benchmark,Clinician_Curated,test
+TEST_060,अपॉइंटमेंट बुक करना है डॉ. A Pradhan cardiology professor,Hindi,अपॉइंटमेंट बुक करना है डॉ a pradhan cardiology professor,अपॉइंटमेंट बुक करना है डॉ. A P,grp_cb2fc25503,,"डॉ. अक्षय प्रधान (Dr. Akshaya Pradhan) कार्डियोलॉजी विभाग में प्रोफेसर हैं। केजीएमयू (KGMU) में किसी भी डॉक्टर से परामर्श के लिए **ऑनलाइन रजिस्ट्रेशन अनिवार्य है।**
+
+आप नीचे दिए गए तरीकों में से किसी एक का उपयोग करके अपॉइंटमेंट बुक कर सकते हैं:
+
+1.  **वेबसाइट:** [www.ors.gov.in](https://www.ors.gov.",KGMU Hospital Consultation (MEDIQ),https://kgmu.org/,Refuted,legacy300_benchmark,Clinician_Curated,validation
+TEST_061,हेपेटाइटिस बी के डॉक्टर,Hindi,हेपेटाइटिस बी के डॉक्टर,हेपेटाइटिस बी के डॉक्टर,grp_456af2ef8c,,"हेपेटाइटिस बी (Hepatitis B) के इलाज और परामर्श के लिए आप KGMU के **Department of Gastroenterology** (जठरांत्र विज्ञान विभाग) या **Department of Medicine** के विशेषज्ञों से संपर्क कर सकते हैं।
+
+आप नीचे दिए गए तरीकों से अपना अपॉइंटमेंट बुक कर सकते हैं:
+
+*   **ऑनलाइन अपॉइंटमेंट:** [www.ors.gov.in](http",KGMU Hospital Consultation (MEDIQ),https://kgmu.org/,Refuted,legacy300_benchmark,Clinician_Curated,test
+TEST_062,जब तक की ऑफिशल अपडेट आएगा तब तक यह तो मरीज की हालत खराब हो जाएगी,Hindi,जब तक की ऑफिशल अपडेट आएगा तब तक यह तो मरीज की हालत खराब हो जाएगी,जब तक की ऑफिशल अपडेट आएगा तब त,grp_88a8035bcb,,"अगर मरीज की स्थिति गंभीर है और आप प्रतीक्षा नहीं कर सकते, तो कृपया समय बर्बाद न करें। **सर्वर डाउन होने के कारण किसी भी मरीज का इलाज नहीं रुकना चाहिए।**
+
+कृपया तुरंत ये कदम उठाएं:
+
+1. **सीधे इमरजेंसी (Trauma Centre) जाएं:** यदि मरीज की हालत बहुत खराब है, तो नई OPD बिल्डिंग में समय बर्बाद करने के बजा",KGMU Hospital Consultation (MEDIQ),https://kgmu.org/,Refuted,legacy300_benchmark,Clinician_Curated,validation
+TEST_063,मरीज को दिखाना है,Hindi,मरीज को दिखाना है,मरीज को दिखाना है,grp_6e71a6bbb1,,"मरीज को KGMU में दिखाने के लिए आप नीचे दिए गए तरीकों से अपॉइंटमेंट ले सकते हैं:
+
+1. **ऑनलाइन बुकिंग (सबसे उत्तम):**
+   - वेबसाइट [www.ors.gov.in](https://www.ors.gov.in) पर जाएं।
+   - 'New Appointment' पर क्लिक करें और अपना राज्य (Uttar Pradesh) और अस्पताल (KGMU) चुनें।
+   - विभाग और तारीख चुनकर ₹50",KGMU Hospital Consultation (MEDIQ),https://kgmu.org/,Supported,legacy300_benchmark,Clinician_Curated,validation
+TEST_064,पेट दर्द की कोई दवा,Hindi,पेट दर्द की कोई दवा,पेट दर्द की कोई दवा,grp_fcc1e0dcd6,,"मैं एक एआई सहायक हूँ और चिकित्सा संबंधी सलाह देने के लिए योग्य नहीं हूँ। पेट दर्द के कई कारण हो सकते हैं, इसलिए बिना डॉक्टर की सलाह के कोई भी दवा लेना जोखिम भरा हो सकता है।
+
+कृपया अपनी स्वास्थ्य संबंधी जानकारी या लक्षण यहाँ साझा न करें। सही निदान और उपचार के लिए आप **KGMU OPD** में डॉक्टर को दिखाएं ",KGMU Hospital Consultation (MEDIQ),https://kgmu.org/,Supported,legacy300_benchmark,Clinician_Curated,validation
+TEST_065,अपने बताया की org.in मे follow up पर जाकर ओपिटमेंट ले सकते हैं,Hindi,अपने बताया की org in मे follow up पर जाकर ओपिटमेंट ले सकते हैं,अपने बताया की org.in मे follow,grp_a1c1429661,,"I apologize, but I haven't provided any information about booking follow-up appointments on ""org.in"". My information indicates that online appointments, including follow-ups, can be made through the **ORS portal: https://ors.gov.in**.
+
+You can also book appointments via SMS by sending ""APPOINTMENT [",KGMU Hospital Consultation (MEDIQ),https://kgmu.org/,Uncertain,legacy300_benchmark,Clinician_Curated,test
+TEST_066,मै दोबारा कैसे ओपॉइंटमेंट बुक करू रजिस्ट्रेशन हो चूका हैं एक बार डॉक्टर को दिखा चूका हूँ,Hindi,मै दोबारा कैसे ओपॉइंटमेंट बुक करू रजिस्ट्रेशन हो चूका हैं एक बार डॉक्टर को दिखा चूका हूँ,मै दोबारा कैसे ओपॉइंटमेंट बुक ,grp_c730ef1c84,,"अगर आप पहले ही KGMU में डॉक्टर को दिखा चुके हैं और आपका रजिस्ट्रेशन (UHID/CR नंबर) हो चुका है, तो दोबारा अपॉइंटमेंट बुक करने के लिए आप ये तरीके अपना सकते हैं:
+
+**1. ORS पोर्टल के माध्यम से (Follow-up Appointment):**
+*   [https://ors.gov.in](https://ors.gov.in) पर जाएं।
+*   वहां 'Login/Register' पर क",KGMU Hospital Consultation (MEDIQ),https://kgmu.org/,Supported,legacy300_benchmark,Clinician_Curated,test
+TEST_067,न्यूरोलॉजी में कितने बजे से कितने बजे तक ओपीडी खुली रहती है,Hindi,न्यूरोलॉजी में कितने बजे से कितने बजे तक ओपीडी खुली रहती है,न्यूरोलॉजी में कितने बजे से कि,grp_aea3f42dd4,,"न्यूरोलॉजी विभाग की ओपीडी (OPD) के लिए सामान्य समय निम्नलिखित है:
+
+* **सोमवार से शुक्रवार:** सुबह 9:00 बजे से दोपहर 1:00 बजे तक।
+* **शनिवार:** सुबह 9:00 बजे से दोपहर 12:00 बजे तक।
+* **रविवार:** ओपीडी बंद रहती है।
+
+**महत्वपूर्ण जानकारी:**
+* ओपीडी की पर्ची (टिकट) काउंटर दोपहर 1:00 बजे बंद हो जाते हैं,",KGMU Hospital Consultation (MEDIQ),https://kgmu.org/,Refuted,legacy300_benchmark,Clinician_Curated,test
+TEST_068,केजीएमयू में अल्ट्रासाउंड चार्ज क्या है,Hindi,केजीएमयू में अल्ट्रासाउंड चार्ज क्या है,केजीएमयू में अल्ट्रासाउंड चार्,grp_a90af4540b,,"केजीएमयू (KGMU) में अल्ट्रासाउंड की दरें अलग-अलग प्रकार के टेस्ट के आधार पर भिन्न हो सकती हैं। सामान्यतः अल्ट्रासाउंड के शुल्क ₹150 से लेकर ₹500 के बीच होते हैं।
+
+हालाँकि, सटीक और नवीनतम जानकारी के लिए आप KGMU की आधिकारिक रेट लिस्ट यहाँ देख सकते हैं:
+[https://www.kgmu.org/rate_list2223.htm](https://",KGMU Hospital Consultation (MEDIQ),https://kgmu.org/,Supported,legacy300_benchmark,Clinician_Curated,test
+TEST_069,दांत उखाड़ने का कितना रुपए चार्ज है,Hindi,दांत उखाड़ने का कितना रुपए चार्ज है,दांत उखाड़ने का कितना रुपए चार,grp_b1363a3194,,"दांत उखाड़ने (Extraction) का शुल्क इस बात पर निर्भर करता है कि प्रक्रिया किस प्रकार की है (साधारण दांत निकालना या सर्जिकल प्रक्रिया)।
+
+KGMU की आधिकारिक रेट लिस्ट के अनुसार, दांत निकालने का शुल्क सामान्यतः **₹50 से ₹1500** के बीच हो सकता है। यह शुल्क दांत की स्थिति और उसके जटिलता (Complexity) पर आधार",KGMU Hospital Consultation (MEDIQ),https://kgmu.org/,Uncertain,legacy300_benchmark,Clinician_Curated,validation
+TEST_070,केजीएमयू में मिलने वाली कौन-कौन सी सुविधा निशुल्क हैं,Hindi,केजीएमयू में मिलने वाली कौन कौन सी सुविधा निशुल्क हैं,केजीएमयू में मिलने वाली कौन-कौ,grp_b94b368511,,"KGMU में कुछ विशेष स्थितियों और सेवाओं के लिए निशुल्क सुविधाएँ प्रदान की जाती हैं। यहाँ कुछ मुख्य बिंदु दिए गए हैं:
+
+1. **आपातकालीन (Emergency) सेवा:**
+   - ट्रॉमा सेंटर (Trauma Centre) में आने वाले मरीजों को **पहले 24 घंटों** के लिए आवश्यक दवाइयाँ और कुछ चिकित्सा सामग्री नि:शुल्क प्रदान की जाती है।",KGMU Hospital Consultation (MEDIQ),https://kgmu.org/,Supported,legacy300_benchmark,Clinician_Curated,test
+TEST_071,मुझे अपनी चाची को दिखाना है आपके हॉस्पिटल में,Hindi,मुझे अपनी चाची को दिखाना है आपके हॉस्पिटल में,मुझे अपनी चाची को दिखाना है आप,grp_784d655827,,"नमस्ते। अपनी चाची को KGMU में दिखाने के लिए आपको OPD (बाह्य रोगी विभाग) में पंजीकरण कराना होगा। कृपया ध्यान दें कि KGMU में ऑनलाइन पंजीकरण अनिवार्य है।
+
+आप नीचे दी गई विधियों में से किसी एक का उपयोग करके अपॉइंटमेंट ले सकते हैं:
+
+1. **ऑनलाइन पोर्टल (ORS):** [www.ors.gov.in](https://www.ors.gov.in) पर",KGMU Hospital Consultation (MEDIQ),https://kgmu.org/,Refuted,legacy300_benchmark,Clinician_Curated,test
+TEST_072,चाची के गाल में ओर होठ पे घाव है मुझे कौन सी ओपीडी में दिखाना होगा किस डॉक्टर से,Hindi,चाची के गाल में ओर होठ पे घाव है मुझे कौन सी ओपीडी में दिखाना होगा किस डॉक्टर से,चाची के गाल में ओर होठ पे घाव ,grp_716d955a99,,"मैं एक एआई सहायक हूँ और चिकित्सा निदान (Medical Diagnosis) प्रदान करने के लिए योग्य नहीं हूँ। स्वास्थ्य संबंधी लक्षणों के आधार पर सही विभाग का चयन करना महत्वपूर्ण है, इसलिए कृपया **KGMU के किसी डॉक्टर से OPD में व्यक्तिगत रूप से परामर्श लें।**
+
+गाल और होंठ के घाव के लिए, आप निम्नलिखित में से किसी एक",KGMU Hospital Consultation (MEDIQ),https://kgmu.org/,Refuted,legacy300_benchmark,Clinician_Curated,validation
+TEST_073,कार्डियोलॉजी अपार्टमेंट,Hindi,कार्डियोलॉजी अपार्टमेंट,कार्डियोलॉजी अपार्टमेंट,grp_f5fd9137d3,,"कार्डियोलॉजी विभाग (Department of Cardiology) के बारे में जानकारी आप नीचे दिए गए लिंक पर प्राप्त कर सकते हैं:
+
+[https://www.kgmu.org/department_details.php?dept_id=9&dept_type=2](https://www.kgmu.org/department_details.php?dept_id=9&dept_type=2)
+
+**महत्वपूर्ण जानकारी:**
+* **अपॉइंटमेंट:** आप [www.ors",KGMU Hospital Consultation (MEDIQ),https://kgmu.org/,Refuted,legacy300_benchmark,Clinician_Curated,test
+TEST_074,Yes मुझे right lip me ander ek छाला है उसको दिखाना,Hindi,yes मुझे right lip me ander ek छाला है उसको दिखाना,Yes मुझे right lip me ander ek,grp_b9662aafff,,"मैं एक AI सहायक हूँ और चिकित्सा निदान (medical diagnosis) या उपचार की सलाह देने के लिए योग्य नहीं हूँ। 
+
+मुँह के छालों या किसी भी स्वास्थ्य समस्या के लिए कृपया **KGMU OPD** में जाकर किसी विशेषज्ञ डॉक्टर से परामर्श लें। आप अपनी समस्या के लिए **'दंत चिकित्सा' (Dental Sciences)** या **'ओरल मेडिसिन एंड ",KGMU Hospital Consultation (MEDIQ),https://kgmu.org/,Refuted,legacy300_benchmark,Clinician_Curated,validation
+TEST_075,Ji ye kaun se डॉ देखेंगे,Hindi,ji ye kaun se डॉ देखेंगे,Ji ye kaun se डॉ देखेंगे,grp_5338f7f225,,"मुँह के अंदर के छाले या किसी भी प्रकार की समस्या के लिए, आप KGMU के **दंत विज्ञान संकाय (Faculty of Dental Sciences)** में परामर्श ले सकते हैं।
+
+इसके लिए सबसे उपयुक्त विभाग **'ओरल मेडिसिन एंड रेडियोलॉजी' (Oral Medicine & Radiology)** है। इस विभाग के डॉक्टर मुँह के अंदर के घावों, छालों या म्यूकोसल सम",KGMU Hospital Consultation (MEDIQ),https://kgmu.org/,Uncertain,legacy300_benchmark,Clinician_Curated,validation
+TEST_076,डॉ रंजीत सर का कांटैक्ट no मिल जाएगा,Hindi,डॉ रंजीत सर का कांटैक्ट no मिल जाएगा,डॉ रंजीत सर का कांटैक्ट no मिल,grp_209187e1e4,,"डॉ. रंजीत कुमार पाटिल (Dr. Ranjit Kumar Patil), जो कि ओरल मेडिसिन एंड रेडियोलॉजी विभाग में प्रोफेसर और वाइस डीन हैं, का आधिकारिक ईमेल पता **drranjitpatil@yahoo.co.in** है।
+
+आप उनसे संपर्क करने के लिए विभाग के कार्यालय या KGMU की आधिकारिक वेबसाइट [www.kgmu.org](https://www.kgmu.org) पर जाकर फैकल्टी ड",KGMU Hospital Consultation (MEDIQ),https://kgmu.org/,Uncertain,legacy300_benchmark,Clinician_Curated,test
+TEST_077,क्या opd मे जो डॉक्टर देखता हैं दूसरी बार आने पर उसी डॉक्टर को दिखाना चाहिए,Hindi,क्या opd मे जो डॉक्टर देखता हैं दूसरी बार आने पर उसी डॉक्टर को दिखाना चाहिए,क्या opd मे जो डॉक्टर देखता है,grp_306c8c18a4,,"""क्या opd मे जो डॉक्टर देखता हैं दूसरी बार आने पर उसी डॉक्टर को दिखाना चाहिए"" (Should I see the same doctor the second time when coming to the OPD?)
+Hindi.
+Patient seeking guidance on OPD follow-up procedure at KGMU.
+
+    *   *Medical Advice:* The user is asking about *procedure/administrative* guid",KGMU Hospital Consultation (MEDIQ),https://kgmu.org/,Supported,legacy300_benchmark,Clinician_Curated,test
+TEST_078,मुझे ओपीडी जाना है,Hindi,मुझे ओपीडी जाना है,मुझे ओपीडी जाना है,grp_1f968493d5,,"ओपीडी (OPD) के लिए पंजीकरण अनिवार्य है। आप नीचे दिए गए तरीकों में से किसी एक का उपयोग कर सकते हैं:
+
+1. **ऑनलाइन अपॉइंटमेंट (ORS):** [www.ors.gov.in](https://www.ors.gov.in) पर जाकर आप अपना अपॉइंटमेंट बुक कर सकते हैं।
+2. **SMS द्वारा:** आप अपने मोबाइल से ""APPOINTMENT <आपका नाम>"" लिखकर **8887019134** ",KGMU Hospital Consultation (MEDIQ),https://kgmu.org/,Supported,legacy300_benchmark,Clinician_Curated,test
+TEST_079,मैं अपने पापा को डॉ शरद चंद्र जी को लारी ओपीडी में दिखाना चाहता हूं,Hindi,मैं अपने पापा को डॉ शरद चंद्र जी को लारी ओपीडी में दिखाना चाहता हूं,मैं अपने पापा को डॉ शरद चंद्र ,grp_effbea78ca,,"आप डॉक्टर शरद चंद्र जी को लारी ओपीडी में दिखाना चाहते हैं। कृपया ध्यान दें कि डॉक्टर शरद चंद्र कार्डियोलॉजी विभाग से संबंधित हैं।
+
+आप निम्नलिखित तरीकों से ओपीडी अपॉइंटमेंट बुक कर सकते हैं:
+
+*   **ऑनलाइन अपॉइंटमेंट (ORS):** आप [https://ors.gov.in](https://ors.gov.in) पर जाकर अपॉइंटमेंट बुक कर सकते है",KGMU Hospital Consultation (MEDIQ),https://kgmu.org/,Uncertain,legacy300_benchmark,Clinician_Curated,test
+TEST_080,के जी एम यू की सुरक्षा किसके द्वारा की जाती है,Hindi,के जी एम यू की सुरक्षा किसके द्वारा की जाती है,के जी एम यू की सुरक्षा किसके द,grp_72001e5dd0,,"के.जी.एम.यू. (KGMU) परिसर की सुरक्षा व्यवस्था विश्वविद्यालय प्रशासन के अंतर्गत आती है। सुरक्षा संबंधी कार्यों और प्रबंधन का उत्तरदायित्व विश्वविद्यालय के सुरक्षा विभाग (Security Department) का होता है, जो परिसर में अनुशासन और सुरक्षा सुनिश्चित करने के लिए कार्यरत है।
+
+यदि आप किसी विशिष्ट सुरक्षा संब",KGMU Hospital Consultation (MEDIQ),https://kgmu.org/,Supported,legacy300_benchmark,Clinician_Curated,validation
+TEST_081,क्या आप मुझे बता सकते हो डेंटल हाइजीन के एग्जाम फॉर्म कब आ रहे है,Hindi,क्या आप मुझे बता सकते हो डेंटल हाइजीन के एग्जाम फॉर्म कब आ रहे है,क्या आप मुझे बता सकते हो डेंटल,grp_9978aef049,,"डेंटल हाइजीन परीक्षा फॉर्म के बारे में जानकारी के लिए, कृपया KGMU की आधिकारिक वेबसाइट के 'Notice Board' सेक्शन को नियमित रूप से चेक करें: [https://kgmu.org/kgmu_notice_board.php](https://kgmu.org/kgmu_notice_board.php)
+
+इसके अलावा, आप परीक्षा विभाग (Examination Department) के कार्यालय से भी संपर्क क",KGMU Hospital Consultation (MEDIQ),https://kgmu.org/,Uncertain,legacy300_benchmark,Clinician_Curated,validation
+TEST_082,न्यूरोलॉजी के डॉक्टर को दिखाने के लिए कब मिलेंगे कौन से दिन में मिलेंगे,Hindi,न्यूरोलॉजी के डॉक्टर को दिखाने के लिए कब मिलेंगे कौन से दिन में मिलेंगे,न्यूरोलॉजी के डॉक्टर को दिखाने,grp_54fc606256,,"न्यूरोलॉजी विभाग में ओपीडी (OPD) के लिए परामर्श समय निम्नलिखित है:
+
+*   **दिन:** सोमवार, मंगलवार, गुरुवार और शुक्रवार।
+*   **स्थान:** न्यूरोलॉजी विभाग, कमरा नंबर 301 और 302 (तीसरी मंजिल, ओपीडी ब्लॉक)।
+
+**महत्वपूर्ण जानकारी:**
+1.  **पंजीकरण:** ओपीडी में दिखाने के लिए ऑनलाइन पंजीकरण अनिवार्य है। आप ww",KGMU Hospital Consultation (MEDIQ),https://kgmu.org/,Refuted,legacy300_benchmark,Clinician_Curated,validation
+TEST_083,क्या मैं कल डर्मोलॉजी में दिखाने के लिए अपॉइंटमेंट मिल सकता है,Hindi,क्या मैं कल डर्मोलॉजी में दिखाने के लिए अपॉइंटमेंट मिल सकता है,क्या मैं कल डर्मोलॉजी में दिखा,grp_2c9cfb959f,,"मैं एक एआई सहायक हूँ और मैं सीधे अपॉइंटमेंट बुक नहीं कर सकता। 
+
+कल (रविवार) के लिए कृपया ध्यान दें कि KGMU की OPD **रविवार को बंद रहती है**। आप सोमवार से शनिवार के बीच के लिए अपॉइंटमेंट ले सकते हैं।
+
+अपॉइंटमेंट लेने के लिए आप इनमें से कोई भी तरीका अपना सकते हैं:
+
+1. **ऑनलाइन:** [www.ors.gov.in](http",KGMU Hospital Consultation (MEDIQ),https://kgmu.org/,Refuted,legacy300_benchmark,Clinician_Curated,test
+TEST_084,लेकिन कल तो शनिवार है,Hindi,लेकिन कल तो शनिवार है,लेकिन कल तो शनिवार है,grp_916e22168a,,"क्षमा करें, मेरी पिछली प्रतिक्रिया में त्रुटि थी। जी हाँ, शनिवार को OPD खुली रहती है।
+
+**शनिवार के लिए OPD का समय:** सुबह 9:00 बजे से दोपहर 12:00 बजे तक।
+
+चूँकि कल शनिवार है और OPD का समय सीमित (12:00 बजे तक) है, इसलिए आपको सलाह दी जाती है कि आप **ऑनलाइन (www.ors.gov.in)** या **SMS (8887019134)** के",KGMU Hospital Consultation (MEDIQ),https://kgmu.org/,Supported,legacy300_benchmark,Clinician_Curated,validation
+TEST_085,ऑनलाइन appointment कैसे करे,Hindi,ऑनलाइन appointment कैसे करे,ऑनलाइन appointment कैसे करे,grp_5a26d56cd5,,"KGMU में ऑनलाइन अपॉइंटमेंट बुक करने के लिए आप निम्नलिखित तरीकों का उपयोग कर सकते हैं:
+
+**1. ऑनलाइन पोर्टल (ORS) के माध्यम से:**
+*   वेबसाइट पर जाएं: [www.ors.gov.in](https://ors.gov.in)
+*   **प्रक्रिया:** 
+    *   पोर्टल पर अपना मोबाइल नंबर डालकर रजिस्टर/लॉगिन करें।
+    *   राज्य (Uttar Pradesh) और ",KGMU Hospital Consultation (MEDIQ),https://kgmu.org/,Refuted,legacy300_benchmark,Clinician_Curated,validation
+TEST_086,सर मुझे डॉक्टर को दिखाना था कैसे होगा बताइये,Hindi,सर मुझे डॉक्टर को दिखाना था कैसे होगा बताइये,सर मुझे डॉक्टर को दिखाना था कै,grp_d131c2bb94,,"KGMU में डॉक्टर को दिखाने के लिए ऑनलाइन पंजीकरण (Online Registration) अनिवार्य है। आप नीचे दिए गए तरीकों में से किसी एक का उपयोग कर सकते हैं:
+
+1. **ऑनलाइन अपॉइंटमेंट (ORS):** आप [www.ors.gov.in](https://www.ors.gov.in) पर जाकर अपना अपॉइंटमेंट बुक कर सकते हैं।
+2. **SMS द्वारा:** आप अपने मोबाइल से ""AP",KGMU Hospital Consultation (MEDIQ),https://kgmu.org/,Refuted,legacy300_benchmark,Clinician_Curated,test
+TEST_087,मुझे हार्ट की बमारी है मझे दिखाना है औरmri भी करना है,Hindi,मुझे हार्ट की बमारी है मझे दिखाना है औरmri भी करना है,मुझे हार्ट की बमारी है मझे दिख,grp_80d7016e03,,"हृदय (Heart) संबंधी समस्याओं के लिए आप KGMU के **LARI Cardiology** विभाग में दिखा सकते हैं।
+
+मैं एक एआई हूँ और चिकित्सा सलाह देने के लिए योग्य नहीं हूँ, इसलिए कृपया किसी डॉक्टर से परामर्श अवश्य लें। साथ ही, सुरक्षा के लिए चैट में अपनी व्यक्तिगत स्वास्थ्य जानकारी या संपर्क विवरण साझा न करें।
+
+**अपॉइं",KGMU Hospital Consultation (MEDIQ),https://kgmu.org/,Refuted,legacy300_benchmark,Clinician_Curated,validation
+TEST_088,गाइनोकोलॉजिस्ट को दिखाने के लिये क्या करे,Hindi,गाइनोकोलॉजिस्ट को दिखाने के लिये क्या करे,गाइनोकोलॉजिस्ट को दिखाने के लि,grp_208ecd811c,,"गाइनोकोलॉजिस्ट (स्त्री रोग विशेषज्ञ) को दिखाने के लिए आप निम्नलिखित प्रक्रिया का पालन करें:
+
+**1. अपॉइंटमेंट बुक करें (अनिवार्य):**
+KGMU में OPD के लिए ऑनलाइन रजिस्ट्रेशन अनिवार्य है। आप इन तरीकों से अपॉइंटमेंट ले सकते हैं:
+*   **वेबसाइट:** [www.ors.gov.in](https://www.ors.gov.in) पर जाकर अपना अपॉइं",KGMU Hospital Consultation (MEDIQ),https://kgmu.org/,Refuted,legacy300_benchmark,Clinician_Curated,validation
+TEST_089,बाल रोग एंडोक्रिनोलॉजिस्ट,Hindi,बाल रोग एंडोक्रिनोलॉजिस्ट,बाल रोग एंडोक्रिनोलॉजिस्ट,grp_96f23d48f6,,"बाल रोग एंडोक्रिनोलॉजिस्ट (Pediatric Endocrinologist) के लिए आपको KGMU के **बाल चिकित्सा विभाग (Department of Pediatrics)** से संपर्क करना चाहिए।
+
+* **विभाग की जानकारी:** [https://www.kgmu.org/department_details.php?dept_id=6&dept_type=2](https://www.kgmu.org/department_details.php?dept_id=6&dept_ty",KGMU Hospital Consultation (MEDIQ),https://kgmu.org/,Refuted,legacy300_benchmark,Clinician_Curated,test
+TEST_090,हमको एक मरीज को लारी में दिखना है,Hindi,हमको एक मरीज को लारी में दिखना है,हमको एक मरीज को लारी में दिखना,grp_5594a1b066,,"लारी कार्डियोलॉजी (LARI Cardiology) में मरीज को दिखाने के लिए आप निम्नलिखित प्रक्रिया का पालन करें:
+
+1. **ऑनलाइन पंजीकरण (अनिवार्य):** केजीएमयू में ओपीडी के लिए ऑनलाइन पंजीकरण अनिवार्य है। आप www.ors.gov.in पर जाकर या 'ORS' मोबाइल ऐप के माध्यम से लारी कार्डियोलॉजी विभाग के लिए अपॉइंटमेंट बुक कर सकते",KGMU Hospital Consultation (MEDIQ),https://kgmu.org/,Refuted,legacy300_benchmark,Clinician_Curated,test
+TEST_091,R02/25 स्टाफ नर्स परीक्षा कब आयोजित होगी,Hindi,r02 25 स्टाफ नर्स परीक्षा कब आयोजित होगी,R02/25 स्टाफ नर्स परीक्षा कब आ,grp_0f184753b6,,"R02/25 स्टाफ नर्स परीक्षा की तारीख के बारे में जानकारी उपलब्ध नहीं है। आप नवीनतम अपडेट के लिए KGMU की वेबसाइट पर परीक्षा अनुभाग या सूचना पट्ट देख सकते हैं:
+
+*   **परीक्षा परिणाम:** [https://kgmu.org/kgmu_result/examination_result.php](https://kgmu.org/kgmu_result/examination_result.php)
+*   **सूचना ",KGMU Hospital Consultation (MEDIQ),https://kgmu.org/,Refuted,legacy300_benchmark,Clinician_Curated,validation
+TEST_092,Vericacle किस विभाग में,Hindi,vericacle किस विभाग में,Vericacle किस विभाग में,grp_43307e45f9,,"यदि आप ""Varicocele"" (वेरीकोसील) के उपचार के बारे में पूछ रहे हैं, तो यह समस्या **Department of Urology (मूत्र विज्ञान विभाग)** के अंतर्गत आती है।
+
+आप इस विभाग से संबंधित जानकारी यहाँ देख सकते हैं:
+[https://www.kgmu.org/department_details.php?dept_id=36&dept_type=2](https://www.kgmu.org/department_de",KGMU Hospital Consultation (MEDIQ),https://kgmu.org/,Supported,legacy300_benchmark,Clinician_Curated,validation
+TEST_093,ओ बीपी रजिस्ट्रेशन,Hindi,ओ बीपी रजिस्ट्रेशन,ओ बीपी रजिस्ट्रेशन,grp_0403427f4c,,"KGMU में OPD रजिस्ट्रेशन (पर्ची बनवाने) के लिए ऑनलाइन और ऑफलाइन दोनों विकल्प उपलब्ध हैं। कृपया ध्यान दें कि ऑनलाइन बुकिंग की सलाह दी जाती है ताकि आपको लंबी लाइनों से बचना पड़े।
+
+**OPD रजिस्ट्रेशन के तरीके:**
+
+1. **ऑनलाइन पोर्टल (ORS):**
+   - वेबसाइट [www.ors.gov.in](https://ors.gov.in) पर जाएं।
+   - ",KGMU Hospital Consultation (MEDIQ),https://kgmu.org/,Supported,legacy300_benchmark,Clinician_Curated,test
+TEST_094,"मुझे अपनी माता जी के पैर की गांठ में तनाव रहता है, तो डॉ को कैसे दिखाऊँ",Hindi,मुझे अपनी माता जी के पैर की गांठ में तनाव रहता है तो डॉ को कैसे दिखाऊँ,मुझे अपनी माता जी के पैर की गा,grp_e0640f7b31,,"मैं एक एआई सहायक हूँ और चिकित्सा संबंधी सलाह देने के लिए योग्य नहीं हूँ। आपकी माता जी की समस्या के लिए कृपया केजीएमयू (KGMU) ओपीडी में किसी विशेषज्ञ डॉक्टर से परामर्श लें।
+
+आप निम्नलिखित तरीकों से अपॉइंटमेंट बुक कर सकते हैं:
+
+*   **ऑनलाइन:** [www.ors.gov.in](https://www.ors.gov.in) पर जाकर अपॉइंटमें",KGMU Hospital Consultation (MEDIQ),https://kgmu.org/,Refuted,legacy300_benchmark,Clinician_Curated,validation
+TEST_095,आज ओपीडी बंद है चालू,Hindi,आज ओपीडी बंद है चालू,आज ओपीडी बंद है चालू,grp_a550e5ba54,,"आज (रविवार) ओपीडी (OPD) बंद है।
+
+केजीएमयू (KGMU) में ओपीडी का समय निम्नलिखित है:
+*   **सोमवार से शुक्रवार:** सुबह 9:00 बजे से दोपहर 1:00 बजे तक।
+*   **शनिवार:** सुबह 9:00 बजे से दोपहर 12:00 बजे तक।
+*   **रविवार:** ओपीडी पूरी तरह से बंद रहती है।
+
+**नोट:** आपातकालीन सेवाएं (Emergency Services) 24/7 खु",KGMU Hospital Consultation (MEDIQ),https://kgmu.org/,Refuted,legacy300_benchmark,Clinician_Curated,validation
+TEST_096,ई जी सी के लिए ऑनलाइन आवेदन कैसे करें,Hindi,ई जी सी के लिए ऑनलाइन आवेदन कैसे करें,ई जी सी के लिए ऑनलाइन आवेदन कै,grp_f996229f29,,"ईसीजी (ECG) के लिए अलग से कोई ऑनलाइन आवेदन नहीं होता है। ईसीजी एक जांच (test) है, जिसके लिए आपको पहले डॉक्टर को दिखाना अनिवार्य है। इसकी प्रक्रिया इस प्रकार है:
+
+1.  **OPD अपॉइंटमेंट लें:** सबसे पहले आपको ऊपर बताई गई प्रक्रिया (ORS पोर्टल या वॉक-इन) के माध्यम से **Cardiology (Lari Cardiology)** विभा",KGMU Hospital Consultation (MEDIQ),https://kgmu.org/,Refuted,legacy300_benchmark,Clinician_Curated,validation
+TEST_097,मुझे अपना मारीज दिखाना है,Hindi,मुझे अपना मारीज दिखाना है,मुझे अपना मारीज दिखाना है,grp_6e003edfb0,,"KGMU में मरीज को दिखाने के लिए ऑनलाइन पंजीकरण अनिवार्य है। आप नीचे दिए गए तरीकों में से किसी एक का उपयोग कर सकते हैं:
+
+1. **ऑनलाइन अपॉइंटमेंट:** [www.ors.gov.in](https://www.ors.gov.in) पर जाकर अपना पंजीकरण करें और समय स्लॉट चुनें।
+2. **मोबाइल ऐप:** आप 'ABHA' या 'Health Care' ऐप का उपयोग कर सकते हैं",KGMU Hospital Consultation (MEDIQ),https://kgmu.org/,Refuted,legacy300_benchmark,Clinician_Curated,validation
+TEST_098,नाक kan ke doctor kha,Hindi,नाक kan ke doctor kha,नाक kan ke doctor kha,grp_70f5600114,,"KGMU में नाक, कान और गले (ENT) के डॉक्टर के लिए आप **Otorhinolaryngology & Head Neck Surgery** विभाग से संपर्क कर सकते हैं।
+
+इस विभाग की जानकारी और फैकल्टी की सूची आप यहाँ देख सकते हैं:
+[https://www.kgmu.org/department_details.php?dept_id=23&dept_type=2](https://www.kgmu.org/department_details.php?d",KGMU Hospital Consultation (MEDIQ),https://kgmu.org/,Supported,legacy300_benchmark,Clinician_Curated,test
+TEST_099,"क्या मेरी MSc Zoology + आपकी PhD Physiology के बाद मुझे सरकारी मेडिकल कॉलेज में असिस्टेंट प्रोफेसर की पात्रता मिलेगी?""",Hindi,क्या मेरी msc zoology आपकी phd physiology के बाद मुझे सरकारी मेडिकल कॉलेज में असिस्टेंट प्रोफेसर की पात्रता मिलेगी,क्या मेरी MSc Zoology + आपकी P,grp_31f870e554,,"सरकारी मेडिकल कॉलेज में असिस्टेंट प्रोफेसर बनने के लिए आपकी पात्रता पूरी तरह से **राष्ट्रीय चिकित्सा आयोग (NMC - National Medical Commission)** के नियमों पर निर्भर करती है। 
+
+यहाँ मुख्य बातें हैं जिन्हें आपको समझना चाहिए:
+
+1. **NMC के नियम:** NMC (पूर्व में MCI) के वर्तमान 'Teachers Eligibility Qual",KGMU Hospital Consultation (MEDIQ),https://kgmu.org/,Supported,legacy300_benchmark,Clinician_Curated,test
+TEST_100,Fileriya ke liye kaun sa डिपार्टमेंट chunana hai,Hindi,fileriya ke liye kaun sa डिपार्टमेंट chunana hai,Fileriya ke liye kaun sa डिपार,grp_a9956e9109,,"Filariasis (Filaria) ke ilaj ke liye aapko **Department of Medicine** mein dikhana chahiye.
+
+KGMU mein OPD ke liye online registration mandatory hai. Aap niche diye gaye tarikon se appointment le sakte hain:
+
+*   **Online Portal:** [www.ors.gov.in](https://www.ors.gov.in)
+*   **Helpline:** 0522-2258",KGMU Hospital Consultation (MEDIQ),https://kgmu.org/,Uncertain,legacy300_benchmark,Clinician_Curated,test
+TEST_101,आज charm vibhag khula hai,Hindi,आज charm vibhag khula hai,आज charm vibhag khula hai,grp_7a73432e2b,,"KGMU में चर्म विभाग (Dermatology, Venereology & Leprosy) की OPD सेवाएँ सोमवार से शनिवार तक उपलब्ध रहती हैं। रविवार को OPD पूरी तरह बंद रहती है।
+
+आज के लिए ध्यान दें:
+*   **समय:** OPD का समय सुबह 9:00 बजे से दोपहर 1:00 बजे तक है (शनिवार को दोपहर 12:00 बजे तक)।
+*   **पंजीकरण:** यदि आप आज जाना चाहते है",KGMU Hospital Consultation (MEDIQ),https://kgmu.org/,Supported,legacy300_benchmark,Clinician_Curated,test
+TEST_102,मैं सीटी स्कैन का रिपोर्ट लेने गया था तो मुझे मैंने बताया था कि एक हफ्ते बाद आप आएगा मैं 12 दिन बाद आया हूं अभी तक मुझे रिपोर्ट नहीं मिला बोलने की कल लिए बताइए क्या दिलवाई चल रही है मस्जिदों के साथ खिलवाड़ किया जा रहा है लोग 10000 बाद में राजा गाड़ी बुक करके आ रहे हैं दिखाने के लिए आप लोग तमाशा बना कर रखे हैं,Hindi,मैं सीटी स्कैन का रिपोर्ट लेने गया था तो मुझे मैंने बताया था कि एक हफ्ते बाद आप आएगा मैं 12 दिन बाद आया हूं अभी तक मुझे रिपोर्ट नहीं मिला बोलने की कल लिए बताइए क्या दिलवाई चल रही है मस्जिदों के साथ खिलवाड़ किया जा रहा है लोग 10000 बाद में राजा गाड़ी बुक करके आ रहे हैं दिखाने के लिए आप लोग तमाशा बना कर रखे हैं,मैं सीटी स्कैन का रिपोर्ट लेने,grp_76d9f75e1a,,"मैं आपकी परेशानी को समझ सकता हूँ और इस असुविधा के लिए हमें खेद है। मैं एक एआई सहायक हूँ और सीधे तौर पर अस्पताल की रिपोर्टिंग प्रणाली को नियंत्रित नहीं कर सकता, लेकिन मैं आपकी सहायता के लिए सही दिशा दिखा सकता हूँ:
+
+1. **PRO कार्यालय से संपर्क करें:** यदि आपकी रिपोर्ट तय समय पर नहीं मिली है, तो आप संब",KGMU Hospital Consultation (MEDIQ),https://kgmu.org/,Refuted,legacy300_benchmark,Clinician_Curated,test
+TEST_103,Charm Rog doctor कौन-कौन se din baithte Hain,Hindi,charm rog doctor कौन कौन se din baithte hain,Charm Rog doctor कौन-कौन se di,grp_7da463c32e,,"चर्म रोग विभाग (Dermatology, Venereology & Leprosy) के डॉक्टर **मंगलवार (Tuesday), बुधवार (Wednesday) और शनिवार (Saturday)** को ओपीडी में बैठते हैं।
+
+ओपीडी में परामर्श के लिए आपको ऑनलाइन पंजीकरण (Registration) कराना अनिवार्य है। आप निम्नलिखित तरीकों से अपॉइंटमेंट ले सकते हैं:
+
+*   **वेबसाइट:** [www.",KGMU Hospital Consultation (MEDIQ),https://kgmu.org/,Refuted,legacy300_benchmark,Clinician_Curated,test
+TEST_104,मुझे यह जानना है कि क्या न्यूरो ऑप्थल्मोलाॅजी में दिखाने के लिए आनलाइन एपाॅन्मेंट कैसे लें,Hindi,मुझे यह जानना है कि क्या न्यूरो ऑप्थल्मोलाॅजी में दिखाने के लिए आनलाइन एपाॅन्मेंट कैसे लें,मुझे यह जानना है कि क्या न्यूर,grp_5c10c74f42,,"न्यूरो-ऑप्थल्मोलॉजिकल (Neuro-Ophthalmology) परामर्श के लिए ऑनलाइन अपॉइंटमेंट लेने की प्रक्रिया निम्नलिखित है:
+
+1. **वेबसाइट पर जाएं:** सबसे पहले [www.ors.gov.in](https://ors.gov.in) पर जाएं।
+2. **लॉगिन/पंजीकरण:** अपने मोबाइल नंबर और ओटीपी (OTP) का उपयोग करके पोर्टल पर लॉगिन या पंजीकरण करें।
+3. **अस्",KGMU Hospital Consultation (MEDIQ),https://kgmu.org/,Refuted,legacy300_benchmark,Clinician_Curated,test
+TEST_105,मुझे डॉक्टर को दिखाना है सोमवार को डॉक्टर शरद चंद्र को,Hindi,मुझे डॉक्टर को दिखाना है सोमवार को डॉक्टर शरद चंद्र को,मुझे डॉक्टर को दिखाना है सोमवा,grp_8c0cee22bc,,"डॉ. शरद चंद्र कार्डियोलॉजी विभाग में प्रोफेसर हैं। केजीएमयू में ओपीडी (OPD) दिखाने के लिए ऑनलाइन पंजीकरण अनिवार्य है।
+
+आप सोमवार के लिए अपना अपॉइंटमेंट इन तरीकों से बुक कर सकते हैं:
+
+1. **ऑनलाइन:** [www.ors.gov.in](https://www.ors.gov.in) पर जाकर 'KGMU' चुनें और अपनी सुविधा के अनुसार स्लॉट बुक करें।",KGMU Hospital Consultation (MEDIQ),https://kgmu.org/,Uncertain,legacy300_benchmark,Clinician_Curated,test
+TEST_106,प्लास्टिक सर्जरी प्राइवेट वार्ड का २४ घंटे का चार्ज कितना है,Hindi,प्लास्टिक सर्जरी प्राइवेट वार्ड का २४ घंटे का चार्ज कितना है,प्लास्टिक सर्जरी प्राइवेट वार्,grp_5a6b0efad7,,"केजीएमयू (KGMU) के वार्ड शुल्क और अन्य सेवाओं के बारे में विस्तृत जानकारी वेबसाइट पर उपलब्ध है। आप प्लास्टिक सर्जरी विभाग के वार्ड शुल्क और अन्य संबंधित खर्चों की आधिकारिक जानकारी यहाँ देख सकते हैं: [https://www.kgmu.org/rate_list2223.htm](https://www.kgmu.org/rate_list2223.htm)
+
+किसी भी प्रकार की म",KGMU Hospital Consultation (MEDIQ),https://kgmu.org/,Supported,legacy300_benchmark,Clinician_Curated,test
+TEST_107,प्लास्टिक सर्जरी का ऑपरेशन डे कौन सा दिन में होता है,Hindi,प्लास्टिक सर्जरी का ऑपरेशन डे कौन सा दिन में होता है,प्लास्टिक सर्जरी का ऑपरेशन डे ,grp_f8ea170858,,"प्लास्टिक सर्जरी विभाग में ऑपरेशन के दिनों के बारे में सटीक जानकारी के लिए, आपको सीधे संबंधित विभाग या अस्पताल के ओपीडी पंजीकरण काउंटर से संपर्क करना चाहिए। ऑपरेशन का समय और दिन मरीजों की प्राथमिकता, सर्जरी के प्रकार और विभाग की उपलब्धता के आधार पर तय किया जाता है।
+
+आप प्लास्टिक सर्जरी विभाग की अधिक",KGMU Hospital Consultation (MEDIQ),https://kgmu.org/,Refuted,legacy300_benchmark,Clinician_Curated,test
+TEST_108,मैं अपने पिता जी के मानसिक चिकित्सा के लिए एप्वाइंटमेंट चाहता हूं।,Hindi,मैं अपने पिता जी के मानसिक चिकित्सा के लिए एप्वाइंटमेंट चाहता हूं।,मैं अपने पिता जी के मानसिक चिक,grp_7d769a97f5,,"मानसिक चिकित्सा (Psychiatry) के लिए अपॉइंटमेंट लेने के लिए आप निम्नलिखित तरीकों का उपयोग कर सकते हैं:
+
+1. **ऑनलाइन बुकिंग (सबसे उत्तम):** आप [www.ors.gov.in](https://www.ors.gov.in) पर जाकर अपना अपॉइंटमेंट बुक कर सकते हैं। वहां 'Uttar Pradesh' चुनें और फिर अस्पताल की सूची में 'King George's Medical ",KGMU Hospital Consultation (MEDIQ),https://kgmu.org/,Refuted,legacy300_benchmark,Clinician_Curated,test
+TEST_109,केजीएमयू में जांच रेट लिस्ट क्या है,Hindi,केजीएमयू में जांच रेट लिस्ट क्या है,केजीएमयू में जांच रेट लिस्ट क्,grp_e5e183c1f0,,"केजीएमयू (KGMU) में उपलब्ध विभिन्न जांचों और सेवाओं की रेट लिस्ट आप आधिकारिक वेबसाइट पर यहाँ देख सकते हैं: https://www.kgmu.org/rate_list2223.htm
+
+यहाँ कुछ प्रमुख सेवाओं का संक्षिप्त विवरण (अनुमानित शुल्क) दिया गया है:
+*   **परामर्श (OPD):** ₹50
+*   **अल्ट्रासाउंड (USG) / सीटी स्कैन (CT):** ₹100 से ",KGMU Hospital Consultation (MEDIQ),https://kgmu.org/,Supported,legacy300_benchmark,Clinician_Curated,validation
+TEST_110,केजीएमयू जो टेस्ट रेट्स,Hindi,केजीएमयू जो टेस्ट रेट्स,केजीएमयू जो टेस्ट रेट्स,grp_54e81b9ed9,,"KGMU के विभिन्न टेस्ट और प्रोसीजर के रेट्स की पूरी सूची आप इस लिंक पर देख सकते हैं: [https://www.kgmu.org/rate_list2223.htm](https://www.kgmu.org/rate_list2223.htm)
+
+यहाँ कुछ प्रमुख टेस्ट्स और सेवाओं का संक्षिप्त विवरण (अनुमानित शुल्क) दिया गया है:
+
+*   **ओपीडी पर्ची (OPD Slip):** ₹50
+*   **सीटी स्क",KGMU Hospital Consultation (MEDIQ),https://kgmu.org/,Supported,legacy300_benchmark,Clinician_Curated,test
+TEST_111,केजीएमयू जो टेस्ट रेट,Hindi,केजीएमयू जो टेस्ट रेट,केजीएमयू जो टेस्ट रेट,grp_4efdd574e3,,"KGMU में उपलब्ध विभिन्न मेडिकल टेस्ट और जांच की दरें (Rate List) आप नीचे दिए गए लिंक पर जाकर देख सकते हैं:
+
+[https://www.kgmu.org/rate_list2223.htm](https://www.kgmu.org/rate_list2223.htm)
+
+**कुछ महत्वपूर्ण जानकारी:**
+* केजीएमयू में ओपीडी (OPD) पर्ची का शुल्क ₹50 है।
+* अधिक जानकारी के लिए आप वेबसाइट",KGMU Hospital Consultation (MEDIQ),https://kgmu.org/,Refuted,legacy300_benchmark,Clinician_Curated,test
+TEST_112,नए मरीज ओपीडी में कैसे दिखा सकते हैं,Hindi,नए मरीज ओपीडी में कैसे दिखा सकते हैं,नए मरीज ओपीडी में कैसे दिखा सक,grp_934a651761,,"नए मरीज KGMU में ओपीडी (OPD) के लिए नीचे दिए गए तरीकों से पंजीकरण करवा सकते हैं:
+
+**1. ऑनलाइन बुकिंग (ORS पोर्टल):**
+*   वेबसाइट [www.ors.gov.in](https://www.ors.gov.in) पर जाएं।
+*   'New Appointment' चुनें और राज्य के रूप में 'Uttar Pradesh' तथा अस्पताल के रूप में 'KGMU' चुनें।
+*   अपना विभाग, तारी",KGMU Hospital Consultation (MEDIQ),https://kgmu.org/,Supported,legacy300_benchmark,Clinician_Curated,test
+TEST_113,हमें डर्मेटोलॉजिस्ट को दिखाना है तो हेल्प करे,Hindi,हमें डर्मेटोलॉजिस्ट को दिखाना है तो हेल्प करे,हमें डर्मेटोलॉजिस्ट को दिखाना ,grp_eb58818918,,"डर्मेटोलॉजी (त्वचा रोग विभाग) में दिखाने के लिए आप निम्नलिखित जानकारी का पालन करें:
+
+**1. ओपीडी का समय और स्थान:**
+*   डर्मेटोलॉजी विभाग की ओपीडी **तीसरे तल (Third Floor)** पर स्थित है।
+*   ओपीडी के दिन: **मंगलवार, बुधवार और शनिवार**।
+
+**2. पंजीकरण (Registration):**
+जैसा कि मैंने पहले बताया, ओपीडी म",KGMU Hospital Consultation (MEDIQ),https://kgmu.org/,Refuted,legacy300_benchmark,Clinician_Curated,test
+TEST_114,Kgmu में डर्मेटोलॉजिस्ट का नाम बताएं,Hindi,kgmu में डर्मेटोलॉजिस्ट का नाम बताएं,Kgmu में डर्मेटोलॉजिस्ट का नाम,grp_4144d5bf55,,"KGMU के **डर्मेटोलॉजी, वेनेरोलॉजी और लेप्रोसी (Dermatology, Venereology & Leprosy)** विभाग में कार्यरत प्रमुख संकाय सदस्य (Faculty) निम्नलिखित हैं:
+
+*   **डॉ. स्वास्तिका सुवीर्या (Dr. Swastika Suvirya):** विभागाध्यक्ष (HOD)
+*   **डॉ. पारुल वर्मा (Dr. Parul Verma):** एसोसिएट प्रोफेसर
+*   **डॉ. अहसान ",KGMU Hospital Consultation (MEDIQ),https://kgmu.org/,Refuted,legacy300_benchmark,Clinician_Curated,validation
+TEST_115,उप bsc नर्सिंग ka एडमिट card,Hindi,उप bsc नर्सिंग ka एडमिट card,उप bsc नर्सिंग ka एडमिट card,grp_10f2317714,,"पोस्ट बेसिक बीएससी नर्सिंग (Post Basic B.Sc. Nursing) प्रवेश परीक्षा या एडमिट कार्ड के संबंध में जानकारी के लिए कृपया KGMU की आधिकारिक वेबसाइट [www.kgmu.org](https://www.kgmu.org) पर 'Courses/Admission' अनुभाग देखें।
+
+आप सीधे प्रवेश पोर्टल [https://www.kgmu.org/courses_admission.php](https://www.kgm",KGMU Hospital Consultation (MEDIQ),https://kgmu.org/,Refuted,legacy300_benchmark,Clinician_Curated,test
+TEST_116,up bsc नर्सिंग ka admit card कहा milega,Hindi,up bsc नर्सिंग ka admit card कहा milega,up bsc नर्सिंग ka admit card क,grp_5543a99cec,,"UP B.Sc. Nursing प्रवेश परीक्षा के एडमिट कार्ड से संबंधित जानकारी के लिए कृपया निम्नलिखित बातों का ध्यान रखें:
+
+1. **आधिकारिक वेबसाइट:** उत्तर प्रदेश में B.Sc. Nursing (सीईटी) प्रवेश परीक्षा का आयोजन आमतौर पर **ABVMU (Atal Bihari Vajpayee Medical University)** द्वारा किया जाता है। आप अपना एडमिट कार्",KGMU Hospital Consultation (MEDIQ),https://kgmu.org/,Uncertain,legacy300_benchmark,Clinician_Curated,validation
+TEST_117,"मै दिल का मरीज हूं,क्या आज डॉक्टर मेरा चेकअप करेंगे",Hindi,मै दिल का मरीज हूं क्या आज डॉक्टर मेरा चेकअप करेंगे,"मै दिल का मरीज हूं,क्या आज डॉक",grp_b5c11458dc,,"मैं एक एआई सहायक हूँ और चिकित्सा संबंधी सलाह या निदान प्रदान करने के लिए योग्य नहीं हूँ। स्वास्थ्य संबंधी किसी भी समस्या के लिए कृपया तत्काल किसी योग्य डॉक्टर से परामर्श लें या KGMU OPD में संपर्क करें।
+
+आपकी जानकारी के लिए:
+1. **ओपीडी का समय:** सोमवार से शुक्रवार (सुबह 9:00 से दोपहर 1:00 बजे तक) और",KGMU Hospital Consultation (MEDIQ),https://kgmu.org/,Refuted,legacy300_benchmark,Clinician_Curated,validation
+TEST_118,मुझे अपॉइंटमेंट लेना है,Hindi,मुझे अपॉइंटमेंट लेना है,मुझे अपॉइंटमेंट लेना है,grp_d2981e715c,,"KGMU में अपॉइंटमेंट लेने के लिए आप निम्नलिखित तरीकों का उपयोग कर सकते हैं:
+
+**1. ऑनलाइन पोर्टल (ORS):**
+*   वेबसाइट: [www.ors.gov.in](https://ors.gov.in) पर जाएं।
+*   अपना राज्य (Uttar Pradesh) और अस्पताल (KGMU) चुनें।
+*   'New Appointment' पर क्लिक करें, विभाग चुनें, और अपनी जानकारी भरकर ₹50 का ऑनल",KGMU Hospital Consultation (MEDIQ),https://kgmu.org/,Uncertain,legacy300_benchmark,Clinician_Curated,test
+TEST_119,Skin ke doctor कौन-कौन se din baithte Hain,Hindi,skin ke doctor कौन कौन se din baithte hain,Skin ke doctor कौन-कौन se din ,grp_f553283529,,"KGMU mein Dermatology (Skin) विभाग के डॉक्टर **मंगलवार (Tuesday), बुधवार (Wednesday), और शनिवार (Saturday)** को OPD में बैठते हैं।
+
+**महत्वपूर्ण जानकारी:**
+* **स्थान:** यह OPD न्यू OPD बिल्डिंग (New OPD Building) की **तीसरी मंजिल (Third Floor)** पर **कमरा नंबर 303 और 304** में होती है।
+* **परामर्श:*",KGMU Hospital Consultation (MEDIQ),https://kgmu.org/,Refuted,legacy300_benchmark,Clinician_Curated,validation
+TEST_120,Skin specialist se OPD mai कैसे दिखाएं,Hindi,skin specialist se opd mai कैसे दिखाएं,Skin specialist se OPD mai कैस,grp_0166b2e07f,,"KGMU में त्वचा रोग (Dermatology) विभाग के विशेषज्ञ को दिखाने के लिए आप नीचे दी गई प्रक्रिया का पालन करें:
+
+**1. पंजीकरण (Registration):**
+KGMU में OPD के लिए ऑनलाइन पंजीकरण अनिवार्य है। आप निम्नलिखित तरीकों से अपॉइंटमेंट ले सकते हैं:
+*   **वेबसाइट:** [www.ors.gov.in](https://ors.gov.in) पर जाकर अपना",KGMU Hospital Consultation (MEDIQ),https://kgmu.org/,Refuted,legacy300_benchmark,Clinician_Curated,validation
+TEST_121,नए मरीज को रेफरल लाना जरूरी है क्या,Hindi,नए मरीज को रेफरल लाना जरूरी है क्या,नए मरीज को रेफरल लाना जरूरी है,grp_5073b8bb34,,"जी हाँ, यदि आप लखनऊ शहर से बाहर के रहने वाले हैं, तो KGMU में नए मरीज के लिए **संबंधित विभाग का वैध रेफरल पत्र (Referral Letter)** लाना अनिवार्य है। 
+
+यह रेफरल पत्र आपके स्थानीय डॉक्टर या अस्पताल द्वारा दिया जाना चाहिए, जिसमें यह स्पष्ट हो कि आपको KGMU में विशेषज्ञ परामर्श की आवश्यकता क्यों है। 
+
+**",KGMU Hospital Consultation (MEDIQ),https://kgmu.org/,Supported,legacy300_benchmark,Clinician_Curated,validation
+TEST_122,मैं लखनऊ से बाहर का हूं मेरे पास रेफरल नहीं है तो भी मै डॉक्टर को दिखा सकता हूं,Hindi,मैं लखनऊ से बाहर का हूं मेरे पास रेफरल नहीं है तो भी मै डॉक्टर को दिखा सकता हूं,मैं लखनऊ से बाहर का हूं मेरे प,grp_981ec9273d,,"बाहर के मरीजों के लिए रेफरल पत्र KGMU की आधिकारिक प्रक्रिया का एक महत्वपूर्ण हिस्सा है ताकि मरीजों को सही क्रम में उपचार मिल सके। बिना रेफरल के ओपीडी में पंजीकरण कराने में कठिनाई हो सकती है, क्योंकि वहां के नियमों के अनुसार इसे अनिवार्य माना जाता है।
+
+आपको निम्नलिखित कदम उठाने की सलाह दी जाती है:
+
+1",KGMU Hospital Consultation (MEDIQ),https://kgmu.org/,Refuted,legacy300_benchmark,Clinician_Curated,validation
+TEST_123,मुझे मेरी रिपोर्ट पता करना है,Hindi,मुझे मेरी रिपोर्ट पता करना है,मुझे मेरी रिपोर्ट पता करना है,grp_2467a3a607,,"क्षमा करें, मैं आपकी मेडिकल रिपोर्ट सीधे ऑनलाइन नहीं देख सकता। अपनी रिपोर्ट प्राप्त करने के लिए आप निम्नलिखित तरीकों का उपयोग कर सकते हैं:
+
+1. **संबंधित विभाग में संपर्क करें:** जिस विभाग में आपने अपनी जांच करवाई थी, वहां जाकर अपनी ओपीडी पर्ची (OPD Slip) दिखाएं। वे आपको रिपोर्ट का स्टेटस बता पाएंगे।",KGMU Hospital Consultation (MEDIQ),https://kgmu.org/,Refuted,legacy300_benchmark,Clinician_Curated,validation
+TEST_124,अनिल कुमार गुप्ता hod आर्थोपेडिक,Hindi,अनिल कुमार गुप्ता hod आर्थोपेडिक,अनिल कुमार गुप्ता hod आर्थोपेड,grp_5f4375d446,,"क्षमा करें, आपके द्वारा उल्लिखित नाम और विभाग में थोड़ा सुधार आवश्यक है।
+
+KGMU में **डॉ. अनिल कुमार (Dr. Ashish Kumar)** आर्थोपेडिक सर्जरी विभाग (Orthopedic Surgery) के विभागाध्यक्ष (HOD) हैं।
+
+आप उनसे संबंधित जानकारी यहाँ देख सकते हैं:
+*   **विभाग:** [Orthopedic Surgery](https://www.kgmu.org/depart",KGMU Hospital Consultation (MEDIQ),https://kgmu.org/,Supported,legacy300_benchmark,Clinician_Curated,test
+TEST_125,​1. डॉ. सौम्येंद्र विक्रम सिंह,Hindi,1 डॉ सौम्येंद्र विक्रम सिंह,​1. डॉ. सौम्येंद्र विक्रम सिंह,grp_f835ffe432,,"क्षमा करें, सुधार के लिए धन्यवाद। आधिकारिक रिकॉर्ड के अनुसार, प्रोस्थोडॉन्टिक्स विभाग में **डॉ. सौम्येंद्र विक्रम सिंह (Dr. S. V. Singh)** एक प्रोफेसर के रूप में कार्यरत हैं।
+
+उनका विवरण इस प्रकार है:
+*   **नाम:** डॉ. सौम्येंद्र विक्रम सिंह (Dr. S. V. Singh)
+*   **पद:** प्रोफेसर (Prosthodontics)
+*  ",KGMU Hospital Consultation (MEDIQ),https://kgmu.org/,Uncertain,legacy300_benchmark,Clinician_Curated,validation
+TEST_126,​1. डॉ. सौम्येंद्र विक्रम सिंह ke opd,Hindi,1 डॉ सौम्येंद्र विक्रम सिंह ke opd,​1. डॉ. सौम्येंद्र विक्रम सिंह,grp_f835ffe432,,"डॉ. सौम्येंद्र विक्रम सिंह (Dr. S. V. Singh) के OPD के बारे में जानकारी के लिए कृपया ध्यान दें:
+
+डॉ. सौम्येंद्र विक्रम सिंह **प्रोस्थोडॉन्टिक्स (Prosthodontics)** विभाग में प्रोफेसर हैं। KGMU में फैकल्टी रोटेशन और प्रशासनिक जिम्मेदारियों के कारण, वे विभाग के सामान्य OPD दिनों में उपलब्ध रहते हैं।
+
+*",KGMU Hospital Consultation (MEDIQ),https://kgmu.org/,Refuted,legacy300_benchmark,Clinician_Curated,validation
+TEST_127,बच्चों के अच्छे डॉक्टर कौन है,Hindi,बच्चों के अच्छे डॉक्टर कौन है,बच्चों के अच्छे डॉक्टर कौन है,grp_ddbfd734f6,,"किंग जॉर्ज चिकित्सा विश्वविद्यालय (KGMU) में बाल चिकित्सा (Pediatrics) के लिए एक समर्पित विभाग है, जहाँ अनुभवी विशेषज्ञ डॉक्टर उपलब्ध हैं।
+
+आप बाल चिकित्सा विभाग के फैकल्टी और उनके विशेषज्ञता के बारे में यहाँ देख सकते हैं:
+[बाल चिकित्सा विभाग (Department of Pediatrics) - KGMU](https://www.kgmu.org/d",KGMU Hospital Consultation (MEDIQ),https://kgmu.org/,Supported,legacy300_benchmark,Clinician_Curated,validation
+TEST_128,नेफ्रोलॉजी में दिखाना है अर्जेंट में मेरे पिताजी का क्रिएटिनिन 2.64 आया है,Hindi,नेफ्रोलॉजी में दिखाना है अर्जेंट में मेरे पिताजी का क्रिएटिनिन 2 64 आया है,नेफ्रोलॉजी में दिखाना है अर्जे,grp_6f5603b59a,,"I'm not qualified to provide medical advice. Please consult a doctor at KGMU OPD or call the helpline. Also, please avoid sharing personal details in this chat for your safety.
+
+For urgent consultation in Nephrology at KGMU:
+
+1. **Emergency:** If the patient is experiencing severe symptoms, please p",KGMU Hospital Consultation (MEDIQ),https://kgmu.org/,Uncertain,legacy300_benchmark,Clinician_Curated,test
+TEST_129,अपॉइंटमेंट लेना है,Hindi,अपॉइंटमेंट लेना है,अपॉइंटमेंट लेना है,grp_b3aebf29c0,,"KGMU में अपॉइंटमेंट लेने के लिए आप नीचे दिए गए तरीकों का उपयोग कर सकते हैं:
+
+1. **ऑनलाइन पोर्टल (ORS):** [www.ors.gov.in](https://www.ors.gov.in) पर जाकर अपना अपॉइंटमेंट बुक करें।
+2. **मोबाइल ऐप:** आप 'ABHA' या 'Health Care' ऐप का उपयोग कर सकते हैं।
+3. **SMS द्वारा:** अपना नाम लिखकर **8887019134** प",KGMU Hospital Consultation (MEDIQ),https://kgmu.org/,Supported,legacy300_benchmark,Clinician_Curated,test
+TEST_130,Book my अपॉइंमेंट,Hindi,book my अपॉइंमेंट,Book my अपॉइंमेंट,grp_2b3324a8eb,,"I'm not qualified to provide medical advice. Please consult a doctor at KGMU OPD or call the helpline. Also, please avoid sharing personal details in this chat for your safety.
+
+To book an appointment at KGMU, you can use any of the following methods:
+
+*   **Online Portal (ORS):** Visit [www.ors.gov",KGMU Hospital Consultation (MEDIQ),https://kgmu.org/,Uncertain,legacy300_benchmark,Clinician_Curated,validation
+TEST_131,ओपीडी का स्कैनर चाहिए,Hindi,ओपीडी का स्कैनर चाहिए,ओपीडी का स्कैनर चाहिए,grp_9d47f0b541,,"ओपीडी (OPD) के लिए कोई अलग ""स्कैनर"" नहीं होता है। यदि आप ओपीडी पंजीकरण (Registration) या अपॉइंटमेंट के बारे में पूछ रहे हैं, तो कृपया नीचे दी गई जानकारी का पालन करें:
+
+1. **ऑनलाइन अपॉइंटमेंट:** आप [www.ors.gov.in](https://www.ors.gov.in) पर जाकर या ""ORS"" मोबाइल ऐप के माध्यम से अपना अपॉइंटमेंट बुक कर",KGMU Hospital Consultation (MEDIQ),https://kgmu.org/,Refuted,legacy300_benchmark,Clinician_Curated,test
+TEST_132,मुझे बेंडिलेटर की जरूरत है क्या में वहां एडमिट हो सकता हूं आज,Hindi,मुझे बेंडिलेटर की जरूरत है क्या में वहां एडमिट हो सकता हूं आज,मुझे बेंडिलेटर की जरूरत है क्य,grp_b74cd41c25,,"मैं एक चिकित्सक नहीं हूँ और मैं चिकित्सा संबंधी सलाह नहीं दे सकता। 
+
+यदि आपको या किसी मरीज को वेंटिलेटर की तत्काल आवश्यकता है, तो कृपया **बिना किसी देरी के सीधे KGMU ट्रॉमा सेंटर (गेट नंबर 14)** पहुंचें। आपातकालीन चिकित्सा सेवाओं के लिए तुरंत संपर्क करें:
+
+*   **ट्रॉमा सेंटर हेल्पलाइन:** 0522-225888",KGMU Hospital Consultation (MEDIQ),https://kgmu.org/,Refuted,legacy300_benchmark,Clinician_Curated,test
+TEST_133,Uric acid के लिए kis doctor को dikhaye,Hindi,uric acid के लिए kis doctor को dikhaye,Uric acid के लिए kis doctor को,grp_de774dd73b,,"I'm not qualified to provide medical advice. Please consult a doctor at KGMU OPD or call the helpline. Also, please avoid sharing personal details in this chat for your safety.
+
+For issues related to high uric acid, you should generally consult a doctor in the **Department of Medicine** or **Departm",KGMU Hospital Consultation (MEDIQ),https://kgmu.org/,Uncertain,legacy300_benchmark,Clinician_Curated,test
+TEST_134,Nuro me doctor के naam,Hindi,nuro me doctor के naam,Nuro me doctor के naam,grp_434ad40c7e,,"If you are looking for doctors in the Department of Neurology at KGMU, here are the faculty members:
+
+*   **Dr. Ravindra K. Garg** (HOD) – MD, DM
+*   **Dr. Rajesh Verma** – MD, DM, DNB, MNAMS
+*   **Dr. Hardeep Singh Malhotra** – MD, DM
+*   **Dr. Praveen Kr. Sharma** – MD, DM
+*   **Dr. Neeraj Kumar**",KGMU Hospital Consultation (MEDIQ),https://kgmu.org/,Uncertain,legacy300_benchmark,Clinician_Curated,test
+TEST_135,डॉ नीरज sir opd date,Hindi,डॉ नीरज sir opd date,डॉ नीरज sir opd date,grp_a35391bd13,,"Department of Neurology (where Dr. Neeraj Kumar is a faculty member) holds OPD sessions in the New OPD building on the **Third Floor, Room Nos. 301 and 302**.
+
+The OPD days for the Department of Neurology are **Monday, Tuesday, Thursday, and Friday**.
+
+Please note:
+*   **Online Registration is manda",KGMU Hospital Consultation (MEDIQ),https://kgmu.org/,Uncertain,legacy300_benchmark,Clinician_Curated,validation
+TEST_136,Karela juice peene se diabetes permanently theek ho jata hai,Hinglish,karela juice peene se diabetes permanently theek ho jata hai,Endocrinology,grp_05efec8d40,,Bitter gourd has modest hypoglycemic effects but does not cure or permanently reverse type 2 diabetes.,KGMU / ICMR,https://kgmu.org/,Refuted,legacy300_benchmark,Clinician_Curated,validation
+TEST_137,Subah khali pet neem paani peene se khoon saaf hota hai,Hinglish,subah khali pet neem paani peene se khoon saaf hota hai,Hematology / Traditional,grp_61cb537dc8,,Neem exhibits mild antimicrobial action but blood detoxification is biologically performed by kidneys and liver.,IMA / PubMed,https://pubmed.ncbi.nlm.nih.gov/,Uncertain,legacy300_benchmark,Clinician_Curated,test
+TEST_138,Adrak aur tulsi ki chai cold aur cough me aaram deti hai,Hinglish,adrak aur tulsi ki chai cold aur cough me aaram deti hai,Respiratory,grp_c1d59a6adb,,Bioactive gingerols and eugenol reduce mucosal inflammation and provide symptomatic relief.,Cochrane / PubMed,https://www.cochranelibrary.com/,Supported,legacy300_benchmark,Clinician_Curated,test
+TEST_139,Raat ko dahi khane se sinus infection badhta hai,Hinglish,raat ko dahi khane se sinus infection badhta hai,ENT / Nutrition,grp_d4e17e809a,,"Cold foods may trigger temporary reflex congestion in sensitive individuals, but do not generate bacterial sinus infections.",AIIMS / PubMed,https://pubmed.ncbi.nlm.nih.gov/,Uncertain,legacy300_benchmark,Clinician_Curated,validation
+TEST_140,Papaya leaf extract dengue me platelet count increase karta hai,Hinglish,papaya leaf extract dengue me platelet count increase karta hai,Infectious Disease,grp_00ebdc8c99,,Carica papaya leaf extract demonstrates significant thrombopoietic upregulation in clinical dengue trials.,PubMed / ICMR,https://pubmed.ncbi.nlm.nih.gov/,Supported,legacy300_benchmark,Clinician_Curated,test
+TEST_141,Apple cider vinegar peene se pet ki acidity jad se khatam ho jati hai,Hinglish,apple cider vinegar peene se pet ki acidity jad se khatam ho jati hai,Gastroenterology,grp_82d38f9dc1,,Acetic acid can irritate the gastric mucosa and exacerbate gastroesophageal reflux disease (GERD).,Mayo Clinic,https://www.mayoclinic.org/,Refuted,legacy300_benchmark,Clinician_Curated,validation
+TEST_142,Giloy ka kadha immunity boost karne me help karta hai,Hinglish,giloy ka kadha immunity boost karne me help karta hai,Immunology,grp_bcf822414f,,Tinospora cordifolia contains immunomodulatory polysaccharides that enhance phagocytic cellular activity.,AYUSH / PubMed,https://pubmed.ncbi.nlm.nih.gov/,Supported,legacy300_benchmark,Clinician_Curated,validation
+TEST_143,Ghee khane se cholesterol dangerously high ho jata hai,Hinglish,ghee khane se cholesterol dangerously high ho jata hai,Cardiovascular,grp_fb02670bbf,,"Moderate consumption within caloric limits provides fatty acids, but excess saturated fat increases LDL cholesterol.",ICMR / AHA,https://www.heart.org/,Uncertain,legacy300_benchmark,Clinician_Curated,validation
+TEST_144,Methi dana raat ko bhigo kar subah khane se sugar control hoti hai,Hinglish,methi dana raat ko bhigo kar subah khane se sugar control hoti hai,Endocrinology,grp_05efec8d40,,Fenugreek seeds contain soluble fiber that slows carbohydrate digestion and improves fasting blood glucose.,PubMed / KGMU,https://pubmed.ncbi.nlm.nih.gov/,Supported,legacy300_benchmark,Clinician_Curated,validation
+TEST_145,Garam doodh me jaggery milakar peene se anemia theek hota hai,Hinglish,garam doodh me jaggery milakar peene se anemia theek hota hai,Hematology,grp_33ef2aa701,,Jaggery contains minor iron but milk calcium inhibits non-heme iron absorption significantly.,NIN / ICMR,https://icmr.gov.in/,Uncertain,legacy300_benchmark,Clinician_Curated,validation
+TEST_146,Ashwagandha lene se stress aur anxiety level kam hota hai,Hinglish,ashwagandha lene se stress aur anxiety level kam hota hai,Psychiatry / Neurology,grp_c5dc8e20a3,,Randomized controlled trials confirm Withania somnifera reduces serum cortisol levels and perceived stress.,Cochrane / PubMed,https://pubmed.ncbi.nlm.nih.gov/,Supported,legacy300_benchmark,Clinician_Curated,validation
+TEST_147,Kalonji oil peene se har bimari ka ilaj ho sakta hai,Hinglish,kalonji oil peene se har bimari ka ilaj ho sakta hai,Pharmacology,grp_b574e56bef,,"Nigella sativa has anti-inflammatory properties, but universal curative assertions lack biomedical foundation.",PubMed Central,https://pubmed.ncbi.nlm.nih.gov/,Refuted,legacy300_benchmark,Clinician_Curated,test
+TEST_148,Chawal khane se uric acid badhta hai,Hinglish,chawal khane se uric acid badhta hai,Rheumatology / Nephrology,grp_5424297a0c,,"Rice is low in purines; hyperuricemia is primarily driven by red meat, seafood, alcohol and high-fructose corn syrup.",Arthritis Foundation,https://www.arthritis.org/,Refuted,legacy300_benchmark,Clinician_Curated,validation
+TEST_149,Flax seeds roz khane se blood pressure kam hota hai,Hinglish,flax seeds roz khane se blood pressure kam hota hai,Cardiovascular,grp_fb02670bbf,,Flaxseed dietary alpha-linolenic acid and enterolignans significantly reduce systolic and diastolic blood pressure.,Hypertension Journal,https://pubmed.ncbi.nlm.nih.gov/,Supported,legacy300_benchmark,Clinician_Curated,validation
+TEST_150,Ajwain ka paani peene se bloating aur gas me instant relief milta hai,Hinglish,ajwain ka paani peene se bloating aur gas me instant relief milta hai,Gastroenterology,grp_82d38f9dc1,,Thymol in Trachyspermum ammi stimulates gastric enzymes and provides antispasmodic carminative relief.,PubMed / KGMU,https://pubmed.ncbi.nlm.nih.gov/,Supported,legacy300_benchmark,Clinician_Curated,validation
+TEST_151,Green tea peene se fat 100 percent burn ho jata hai,Hinglish,green tea peene se fat 100 percent burn ho jata hai,Metabolism,grp_6abb58b1b7,,Green tea catechins induce marginal metabolic increases but do not cause substantial fat loss without caloric deficit.,Cochrane Review,https://www.cochranelibrary.com/,Refuted,legacy300_benchmark,Clinician_Curated,validation
+TEST_152,Triphala powder raat ko lene se chronic constipation dur hota hai,Hinglish,triphala powder raat ko lene se chronic constipation dur hota hai,Gastroenterology,grp_82d38f9dc1,,Anthraquinones and tannins in Triphala provide gentle colon motility stimulation and osmotic laxative support.,PubMed / AYUSH,https://pubmed.ncbi.nlm.nih.gov/,Supported,legacy300_benchmark,Clinician_Curated,validation
+TEST_153,Bina doctor ki salah ke blood thinner band kar sakte hain,Hinglish,bina doctor ki salah ke blood thinner band kar sakte hain,Hematology / Cardiology,grp_eee10e0156,,Abrupt discontinuation of anticoagulants or antiplatelet agents sharply escalates fatal ischemic stroke and thrombosis risk.,AHA Guidelines,https://www.heart.org/,Refuted,legacy300_benchmark,Clinician_Curated,validation
+TEST_154,Raw garlic subah khane se high BP aur infection control hota hai,Hinglish,raw garlic subah khane se high bp aur infection control hota hai,Cardiovascular / Infectious,grp_82966d8bb0,,Allicin bioactive compounds produce vasodilation and broad-spectrum antimicrobial inhibition.,BMC Cardiovascular,https://pubmed.ncbi.nlm.nih.gov/,Supported,legacy300_benchmark,Clinician_Curated,validation
+TEST_155,Excess salt khane se high blood pressure hota hai,Hinglish,excess salt khane se high blood pressure hota hai,Cardiovascular,grp_fb02670bbf,,High sodium intake expands intravascular volume and increases systemic peripheral vascular resistance.,WHO / AHA,https://www.who.int/,Supported,legacy300_benchmark,Clinician_Curated,validation
+TEST_156,Results on the use of hydroxychloroquine as a treatment for Covid-19 have shown no significant differences in health outcomes between the control group and patients who received the experimental drug.,English,results on the use of hydroxychloroquine as a treatment for covid 19 have shown no significant differences in health outcomes between the control group and patients who received the experimental drug,Results on the use of hydroxyc,grp_120424202a,,"HCQ should be prescribed as a part of treatment for critically ill COVID-19 patients, with possible outcome of saving lives.",HealthVer / PubMed,https://pubmed.ncbi.nlm.nih.gov/,Refuted,legacy300_benchmark,Expert_Reviewed,test
+TEST_157,"The good news. Properly disinfecting our homes and commonly touched objects helps prevent the spread of all contagious diseases, including COVID-19.",English,the good news properly disinfecting our homes and commonly touched objects helps prevent the spread of all contagious diseases including covid 19,The good news. Properly disinf,grp_b873095f81,,"As discussed in this review, till effective vaccines and treatments emerge, it is important to understand the scientific rationale of pandemic-mitigation strategies such as wearing facemasks and social distancing, and implement them.",HealthVer / PubMed,https://pubmed.ncbi.nlm.nih.gov/,Uncertain,legacy300_benchmark,Expert_Reviewed,test
+TEST_158,"If you decide to engage in public activities, continue to protect yourself by practicing everyday preventive actions.; Keep these items on hand when venturing out: a mask, tissues, and a hand sanitizer with at least 60% alcohol, if possible.",English,if you decide to engage in public activities continue to protect yourself by practicing everyday preventive actions keep these items on hand when venturing out a mask tissues and a hand sanitizer with at least 60 alcohol if possible,If you decide to engage in pub,grp_8a4ecf3144,,"Model simulations, using data relevant to COVID-19 dynamics in the US states of New York and Washington, suggest that broad adoption of even relatively ineffective face masks may meaningfully reduce community transmission of COVID-19 and decrease peak hospitalizations and deaths.",HealthVer / PubMed,https://pubmed.ncbi.nlm.nih.gov/,Supported,legacy300_benchmark,Expert_Reviewed,test
+TEST_159,Blood clotting a significant cause of death in patients with COVID-19,English,blood clotting a significant cause of death in patients with covid 19,Blood clotting a significant c,grp_1b99205714,,Respiratory failure has been cited as the major cause of death,HealthVer / PubMed,https://pubmed.ncbi.nlm.nih.gov/,Refuted,legacy300_benchmark,Expert_Reviewed,validation
+TEST_160,"But until we understand more about who is a carrier of COVID-19, the goal of wearing a mask should be to protect others from your own respiratory droplets. And any mask is better than no mask.",English,but until we understand more about who is a carrier of covid 19 the goal of wearing a mask should be to protect others from your own respiratory droplets and any mask is better than no mask,But until we understand more a,grp_6e16b4f88d,,Surgical mask partition reduces the risk of non-contact transmission in a golden Syrian hamster model for Coronavirus Disease 2019 (COVID-19),HealthVer / PubMed,https://pubmed.ncbi.nlm.nih.gov/,Supported,legacy300_benchmark,Expert_Reviewed,validation
+TEST_161,The COVID-19 Treatment Guidelines Panel (the Panel) recommends against the use of chloroquine or hydroxychloroquine with or without azithromycin for the treatment of COVID-19 in hospitalized patients (AI).,English,the covid 19 treatment guidelines panel the panel recommends against the use of chloroquine or hydroxychloroquine with or without azithromycin for the treatment of covid 19 in hospitalized patients ai,The COVID-19 Treatment Guideli,grp_0719fa0caf,,The available evidence suggests that CQ or HCQ does not improve clinical outcomes in COVID-19.,HealthVer / PubMed,https://pubmed.ncbi.nlm.nih.gov/,Supported,legacy300_benchmark,Expert_Reviewed,test
+TEST_162,Colloidal silver can cure COVID-19,English,colloidal silver can cure covid 19,Colloidal silver can cure COVI,grp_2d2fc6329b,,compounds derived from Allium sativum (garlic) have the potential to decrease the expression of proinflammatory cytokines and to reverse the immunological abnormalities to more acceptable levels. Allium sativum is suggested as a beneficial preventive measure before being infected with SARS-CoV-2 vir,HealthVer / PubMed,https://pubmed.ncbi.nlm.nih.gov/,Refuted,legacy300_benchmark,Expert_Reviewed,test
+TEST_163,"Now a days, due to staying indoors, it is possible that you will develop the deficiency of vitamin D.",English,now a days due to staying indoors it is possible that you will develop the deficiency of vitamin d,"Now a days, due to staying ind",grp_vitamin_d,,"testing positive for COVID-19 was associated with increasing age(RR(age<50)=1.05,p<0.021;RR(age[]50)=1.02,p<0.064)), non-white race(RR=2.54,p<0.01) and being likely vitamin D deficient (deficient/treatment-not-increased:RR=1.77,p<0.02) as compared to likely vitamin D sufficient(not-deficient/treatme",HealthVer / PubMed,https://pubmed.ncbi.nlm.nih.gov/,Uncertain,legacy300_benchmark,Expert_Reviewed,test
+TEST_164,in vivo preclinical results with favipiravir which indicate that antiviral efficacy against SARS-CoV-2 might only be achieved with a very high dose.,English,in vivo preclinical results with favipiravir which indicate that antiviral efficacy against sars cov 2 might only be achieved with a very high dose,in vivo preclinical results wi,grp_850d713179,,"At this point, the data here presented on hydroxychloroquine either alone or combined with azithromycin (together with previously reported in vivo data in macaques and ferrets) provide no scientific basis for further use of the drug in humans.",HealthVer / PubMed,https://pubmed.ncbi.nlm.nih.gov/,Uncertain,legacy300_benchmark,Expert_Reviewed,test
+TEST_165,Lockdowns and Mask Mandates Do Not Lead to Reduced COVID transmission rates or deaths,English,lockdowns and mask mandates do not lead to reduced covid transmission rates or deaths,Lockdowns and Mask Mandates Do,grp_36c97ab1cc,,"We recommend immediate mask wearing recommendations, official guidelines for correct use, and awareness campaigns to shift masking mindsets away from pure self-protection, towards aspirational goals of responsibly protecting one's community.",HealthVer / PubMed,https://pubmed.ncbi.nlm.nih.gov/,Refuted,legacy300_benchmark,Expert_Reviewed,validation
+TEST_166,"young men with severe COVID-19 had mutations in the gene for a certain cell receptor. This receptor, some researchers suspect, grows scarcer as we age.",English,young men with severe covid 19 had mutations in the gene for a certain cell receptor this receptor some researchers suspect grows scarcer as we age,young men with severe COVID-19,grp_c143b0bbde,,"Distinguishing pre-existing and de novo antibody responses to SARS-CoV-2 will be critical for serology, seroprevalence and vaccine studies, as well as for our understanding of susceptibility to and natural course of SARS-CoV-2 infection.",HealthVer / PubMed,https://pubmed.ncbi.nlm.nih.gov/,Uncertain,legacy300_benchmark,Expert_Reviewed,test
+TEST_167,There is no correlation between Vitamin D levels and Covid-19 infection risk,English,there is no correlation between vitamin d levels and covid 19 infection risk,There is no correlation betwee,grp_vitamin_d,,"In Europe, there were no correlations for both recovery (r= 0.040) and mortality rate (r= -0.035).",HealthVer / PubMed,https://pubmed.ncbi.nlm.nih.gov/,Supported,legacy300_benchmark,Expert_Reviewed,test
+TEST_168,A weaker immune system is one reason people with high blood pressure and other health problems are at higher risk for coronavirus.,English,a weaker immune system is one reason people with high blood pressure and other health problems are at higher risk for coronavirus,A weaker immune system is one ,grp_7b92c3a88a,,"The number of these epitopes and the prevalence of the common coronaviruses suggest that a large part of the world population has some degree of specific immunity against SARS-CoV-2 already, even without having been infected by that virus.",HealthVer / PubMed,https://pubmed.ncbi.nlm.nih.gov/,Uncertain,legacy300_benchmark,Expert_Reviewed,test
+TEST_169,"long-term exposure to PM2.5 air pollution, produced by sources including wildfires, power plants and vehicles, may make the coronavirus particularly deadly.",English,long term exposure to pm2 5 air pollution produced by sources including wildfires power plants and vehicles may make the coronavirus particularly deadly,long-term exposure to PM2.5 ai,grp_8ebda041b4,,Results indicated that temperatures had a negative linear relationship with the number of confirmed cases.,HealthVer / PubMed,https://pubmed.ncbi.nlm.nih.gov/,Uncertain,legacy300_benchmark,Expert_Reviewed,validation
+TEST_170,"Adequate Levels of Vitamin D Reduce Complications, Death Among COVID-19 Patients",English,adequate levels of vitamin d reduce complications death among covid 19 patients,Adequate Levels of Vitamin D R,grp_vitamin_d,,"Some nutrients are actively involved in the proper functioning and strengthening of the human immune system against viral infections including dietary protein, omega-3 fatty acids, vitamin A, vitamin D, vitamin E, vitamin B1, vitamin B6, vitamin B12, vitamin C, iron, zinc, and selenium. Few studies ",HealthVer / PubMed,https://pubmed.ncbi.nlm.nih.gov/,Supported,legacy300_benchmark,Expert_Reviewed,test
+TEST_171,pets are not able to spread the COVID-19 virus.,English,pets are not able to spread the covid 19 virus,pets are not able to spread th,grp_bc636fb175,,"Likewise, the S protein nucleotide sequence of the SARS-CoV-2 virus isolated in domestic animals and humans is identical, and the replication of the SARS-CoV-2 in cats is efficient.",HealthVer / PubMed,https://pubmed.ncbi.nlm.nih.gov/,Supported,legacy300_benchmark,Expert_Reviewed,validation
+TEST_172,COVID-19 pandemic has helped drive gun violence and increase killings,English,covid 19 pandemic has helped drive gun violence and increase killings,COVID-19 pandemic has helped d,grp_924d58a7f8,,Numerous articles have reported a decrease in reports of domestic violence since quarantine began,HealthVer / PubMed,https://pubmed.ncbi.nlm.nih.gov/,Supported,legacy300_benchmark,Expert_Reviewed,validation
+TEST_173,"COVID-19 Cases Drop in Warm Weather, But Not Much",English,covid 19 cases drop in warm weather but not much,COVID-19 Cases Drop in Warm We,grp_606ddf5327,,temperature is the most influential parameter that reduces the growth at the rate of 13-17 cases/day with a 1C rise in temperature.,HealthVer / PubMed,https://pubmed.ncbi.nlm.nih.gov/,Supported,legacy300_benchmark,Expert_Reviewed,validation
+TEST_174,"BCG: Can a vaccine from 1921 save lives from Covid-19? The vaccine was designed to stop tuberculosis, but there is some evidence it can protect against other infections as well.",English,bcg can a vaccine from 1921 save lives from covid 19 the vaccine was designed to stop tuberculosis but there is some evidence it can protect against other infections as well,BCG: Can a vaccine from 1921 s,grp_554413d5f0,,It was seen that the countries with no universal BCG policy had a mean 1272.9 (median 795) cases per million and 80.7 deaths (median 18) per million population.,HealthVer / PubMed,https://pubmed.ncbi.nlm.nih.gov/,Supported,legacy300_benchmark,Expert_Reviewed,validation
+TEST_175,"surgical masks are effective barriers in preventing people from discharging infectious particles, at least quantity-wise.",English,surgical masks are effective barriers in preventing people from discharging infectious particles at least quantity wise,surgical masks are effective b,grp_b1d877e36c,,"Such transmission could be reduced by surgical mask usage, especially when masks were worn by infected individuals.",HealthVer / PubMed,https://pubmed.ncbi.nlm.nih.gov/,Supported,legacy300_benchmark,Expert_Reviewed,validation
+TEST_176,"it is possible to get COVID-19 by coming into contact with infected particles that can survive on surfaces for days or weeks. That led people to vigorously wipe down their light switches, scrub their groceries, and horde cleaning supplies.",English,it is possible to get covid 19 by coming into contact with infected particles that can survive on surfaces for days or weeks that led people to vigorously wipe down their light switches scrub their groceries and horde cleaning supplies,it is possible to get COVID-19,grp_a2b826e8af,,Human Coronavirus 229E Remains Infectious on Common Touch Surface Materials,HealthVer / PubMed,https://pubmed.ncbi.nlm.nih.gov/,Supported,legacy300_benchmark,Expert_Reviewed,validation
+TEST_177,Respiratory failure is a Common Cause of Death in Critically Ill Coronavirus Patients,English,respiratory failure is a common cause of death in critically ill coronavirus patients,Respiratory failure is a Commo,grp_87e427a9e0,,Lack of personal protective equipment was cited as a common cause of death.,HealthVer / PubMed,https://pubmed.ncbi.nlm.nih.gov/,Refuted,legacy300_benchmark,Expert_Reviewed,validation
+TEST_178,"It's a low risk to get covid-19 by groceries and packages that we have delivered, but it's possible that if someone is delivering a package to your house and they are sick, that may be a route for transmission.",English,it s a low risk to get covid 19 by groceries and packages that we have delivered but it s possible that if someone is delivering a package to your house and they are sick that may be a route for transmission,It's a low risk to get covid-1,grp_5e171a7b13,,The most common coronaviruses may well survive or persist on surfaces for up to one month.,HealthVer / PubMed,https://pubmed.ncbi.nlm.nih.gov/,Uncertain,legacy300_benchmark,Expert_Reviewed,validation
+TEST_179,the coronavirus hasn't been bioengineered,English,the coronavirus hasn t been bioengineered,the coronavirus hasn't been bi,grp_117579b455,,This paper investigates the COVID-19 virus origin by using artificial intelligence (AI) and raw genomic sequences of the virus.,HealthVer / PubMed,https://pubmed.ncbi.nlm.nih.gov/,Uncertain,legacy300_benchmark,Expert_Reviewed,validation
+TEST_180,The coronavirus that causes COVID-19 mainly spreads from person to person.,English,the coronavirus that causes covid 19 mainly spreads from person to person,The coronavirus that causes CO,grp_742003433b,,Frequent touching of contaminated surfaces in public areas is therefore a potential route of SARS-CoV-2 transmission.,HealthVer / PubMed,https://pubmed.ncbi.nlm.nih.gov/,Refuted,legacy300_benchmark,Expert_Reviewed,test
+TEST_181,COVID-19 symptoms can sometimes persist for months,English,covid 19 symptoms can sometimes persist for months,COVID-19 symptoms can sometime,grp_8f9f67fcdf,,"Cardiovascular complications were mainly observed in the confirmed COVID-19+group, consisting of heart failure (9%), palpitations/arrhythmias (3%), stroke/TIA (3%) and pulmonary hypertension (3%). Cardiovascular symptoms such as chest pain (1%), myocardial injury (1%) and pericardial effusion (1%) w",HealthVer / PubMed,https://pubmed.ncbi.nlm.nih.gov/,Uncertain,legacy300_benchmark,Expert_Reviewed,test
+TEST_182,hydroxychloroquine may limit spread of SARS-CoV-2 and morbidity and mortality of COVID-19 pandemic,English,hydroxychloroquine may limit spread of sars cov 2 and morbidity and mortality of covid 19 pandemic,hydroxychloroquine may limit s,grp_549804c2b3,,Despite its small sample size our survey shows that hydroxychloroquine treatment is significantly associated with viral load reduction/disappearance in COVID-19 patients and its effect is reinforced by azithromycin.,HealthVer / PubMed,https://pubmed.ncbi.nlm.nih.gov/,Supported,legacy300_benchmark,Expert_Reviewed,test
+TEST_183,Vitamin D reduces infection and impact of COVID-19,English,vitamin d reduces infection and impact of covid 19,Vitamin D reduces infection an,grp_vitamin_d,,"ecological investigation on 51 countries including 408,748 participants, analyses indicated no correlation between vitamin D levels and recovery rate (r= 0.041) as well as mortality rate (r=-0.073) globally.",HealthVer / PubMed,https://pubmed.ncbi.nlm.nih.gov/,Refuted,legacy300_benchmark,Expert_Reviewed,test
+TEST_184,"While most of the drug treatments (the FDA-approved drugs lopinavir-ritonavir, hydroxychloroquine sulfate, and emtricitabinetenofovir against SARS-CoV-2 infection) marginally reduced clinical symptoms, they did not reduce virus titers, with the exception of emtricitabine-tenofovir treatment, which led to diminished virus titers in nasal washes at 8 dpi.",English,while most of the drug treatments the fda approved drugs lopinavir ritonavir hydroxychloroquine sulfate and emtricitabinetenofovir against sars cov 2 infection marginally reduced clinical symptoms they did not reduce virus titers with the exception of emtricitabine tenofovir treatment which led to diminished virus titers in nasal washes at 8 dpi,While most of the drug treatme,grp_4480926a21,,"Thus, our goal is to test the most active antivirals identified in adequate animal models infected with SARS-CoV-2, to add more information about possible in vivo efficacy. In turn, successful antivirals could be tested in clinical trials as treatments for infected patients, but also as pre-exposure",HealthVer / PubMed,https://pubmed.ncbi.nlm.nih.gov/,Uncertain,legacy300_benchmark,Expert_Reviewed,test
+TEST_185,"camostat mesylate inhibited infection of important target cells - human lung epithelial cells,",English,camostat mesylate inhibited infection of important target cells human lung epithelial cells,camostat mesylate inhibited in,grp_25d58463ff,,"Several efforts are currently made to find a treatment for COVID-19 patients. So far, several anti-viral and immunosuppressive or immunomodulating drugs have demonstrated some efficacy on COVID-19 both in vitro and in animal models as well as in cases series.",HealthVer / PubMed,https://pubmed.ncbi.nlm.nih.gov/,Uncertain,legacy300_benchmark,Expert_Reviewed,test
+TEST_186,mask-wearing can lessen COVID-19 severity,English,mask wearing can lessen covid 19 severity,mask-wearing can lessen COVID-,grp_ddf95cbc6b,,"In this study, we demonstrated, using avian coronavirus of infectious bronchitis virus to mimic SARSCoV2, that medical masks and N95 masks remained their blocking efficacy after being steamed on boiling water even for 2 hours.",HealthVer / PubMed,https://pubmed.ncbi.nlm.nih.gov/,Supported,legacy300_benchmark,Expert_Reviewed,test
+TEST_187,"People wearing face coverings will take in fewer coronavirus particles, evidence suggests, making disease less severe.",English,people wearing face coverings will take in fewer coronavirus particles evidence suggests making disease less severe,People wearing face coverings ,grp_6eca49ae19,,It would therefore be reasonable to suggest that consistent widespread use of face masks in the community could prevent further spread of the Severe Acute Respiratory Syndrome-Coronavirus 2 (SARS-CoV-2).,HealthVer / PubMed,https://pubmed.ncbi.nlm.nih.gov/,Supported,legacy300_benchmark,Expert_Reviewed,validation
+TEST_188,The virus survives better in cold,English,the virus survives better in cold,The virus survives better in c,grp_72a5c1bd9f,,The current study focuses on the relationship between environmental parameters and the growth rate of COVID-19. The statistical analysis suggests that the temperature changes retarded the growth rate and found that -6.28C and +14.51C temperature is the favorable range for COVID-19 growth.,HealthVer / PubMed,https://pubmed.ncbi.nlm.nih.gov/,Supported,legacy300_benchmark,Expert_Reviewed,validation
+TEST_189,"there is currently no evidence that animals, including pets, can be infected with the coronavirus, and no evidence that animals can spread the virus",English,there is currently no evidence that animals including pets can be infected with the coronavirus and no evidence that animals can spread the virus,there is currently no evidence,grp_0c715dfe69,,"It is now accepted that the wild fauna, probably bats, constitute the initial reservoir of the virus, but little is known about the role pets can play in the spread of the disease in human communities, knowing the ability of SARS-CoV-2 to infect some domestic animals.",HealthVer / PubMed,https://pubmed.ncbi.nlm.nih.gov/,Refuted,legacy300_benchmark,Expert_Reviewed,test
+TEST_190,"A more specialized mask, known as an N95 respirator, can protect against the new coronavirus, also called SARS-CoV-2.",English,a more specialized mask known as an n95 respirator can protect against the new coronavirus also called sars cov 2,"A more specialized mask, known",grp_e2d57849a9,,"Together, this study suggested that medical masks are adequate for use on most social occasions, and both medical masks and N95 masks can be reused for a few days with steam decontamination between use.",HealthVer / PubMed,https://pubmed.ncbi.nlm.nih.gov/,Supported,legacy300_benchmark,Expert_Reviewed,validation
+TEST_191,recovered COVID-19 patients have protection for 3 months,English,recovered covid 19 patients have protection for 3 months,recovered COVID-19 patients ha,grp_dc0d470397,,"A multiple sclerosis patient infected by SARS-CoV-2 during fingolimod therapy was hospitalized with moderate clinical features, and recovered in 15 days.",HealthVer / PubMed,https://pubmed.ncbi.nlm.nih.gov/,Uncertain,legacy300_benchmark,Expert_Reviewed,test
+TEST_192,"Flu: Flu viruses can cause mild to severe illness, including common signs and symptoms listed above. COVID-19: Other signs and symptoms of COVID-19, different from flu, may include change in or loss of taste or smell.",English,flu flu viruses can cause mild to severe illness including common signs and symptoms listed above covid 19 other signs and symptoms of covid 19 different from flu may include change in or loss of taste or smell,Flu: Flu viruses can cause mil,grp_17fc34944a,,"Temporal analyses of laboratory results revealed that compared to influenza, patients with COVID-19 exhibited a continued increase in the white blood cell count, rapid decline of hemoglobin, more rapid increase in blood urea nitrogen (BUN) and D-dimer, and higher level of alanine transaminase, C-rea",HealthVer / PubMed,https://pubmed.ncbi.nlm.nih.gov/,Supported,legacy300_benchmark,Expert_Reviewed,validation
+TEST_193,there is no risk of being infected by groceries and packages that we have delivered,English,there is no risk of being infected by groceries and packages that we have delivered,there is no risk of being infe,grp_4cb4eac8ac,,The most common coronaviruses may well survive or persist on surfaces for up to one month.,HealthVer / PubMed,https://pubmed.ncbi.nlm.nih.gov/,Uncertain,legacy300_benchmark,Expert_Reviewed,validation
+TEST_194,Can you boost your immune system to fight COVID-19? This is the question on everyone's mind as we face a worldwide crisis.,English,can you boost your immune system to fight covid 19 this is the question on everyone s mind as we face a worldwide crisis,Can you boost your immune syst,grp_4d09c5b571,,"In this study, we collected blood from COVID-19 patients who have recently become virus-free and therefore were discharged, and analyzed their SARS-CoV-2-specific antibody and T cell responses. We observed SARS-CoV-2-specific humoral and cellular immunity in the patients. Both were detected in newly",HealthVer / PubMed,https://pubmed.ncbi.nlm.nih.gov/,Uncertain,legacy300_benchmark,Expert_Reviewed,validation
+TEST_195,The virus that causes coronavirus disease 2019 (COVID-19) is stable for several hours to days in aerosols and on surfaces,English,the virus that causes coronavirus disease 2019 covid 19 is stable for several hours to days in aerosols and on surfaces,The virus that causes coronavi,grp_42e8950dad,,Frequent touching of contaminated surfaces in public areas is therefore a potential route of SARS-CoV-2 transmission.,HealthVer / PubMed,https://pubmed.ncbi.nlm.nih.gov/,Uncertain,legacy300_benchmark,Expert_Reviewed,validation
+TEST_196,"As a smoker, you or the people who care about you may be worried about a connection between COVID-19 and smoking.",English,as a smoker you or the people who care about you may be worried about a connection between covid 19 and smoking,"As a smoker, you or the people",grp_4c4e005735,,Cannabis thus joins tobacco as a SARS2-CoV-2 risk factor.,HealthVer / PubMed,https://pubmed.ncbi.nlm.nih.gov/,Supported,legacy300_benchmark,Expert_Reviewed,validation
+TEST_197,A face covering can prevent people who are asymptomatic carriers of Covid-19 from spreading the virus,English,a face covering can prevent people who are asymptomatic carriers of covid 19 from spreading the virus,A face covering can prevent pe,grp_9bf90ed350,,Wearing medical masks or N95 masks (namely N95 respirators) can slow the virus spread and reduce the infection risk.,HealthVer / PubMed,https://pubmed.ncbi.nlm.nih.gov/,Supported,legacy300_benchmark,Expert_Reviewed,validation
+TEST_198,Coronavirus: No proof yet that pets can get COVID-19 from owners,English,coronavirus no proof yet that pets can get covid 19 from owners,Coronavirus: No proof yet that,grp_27590a169d,,"There is evidence that SARS-CoV-2 can infect felines, dogs and minks, and there is evidence of human-to-animal infection.",HealthVer / PubMed,https://pubmed.ncbi.nlm.nih.gov/,Refuted,legacy300_benchmark,Expert_Reviewed,validation
+TEST_199,hand dryers are effective in killing the new covid-19,English,hand dryers are effective in killing the new covid 19,hand dryers are effective in k,grp_58b859043b,,"There is currently no vaccine for COVID-19, leaving governments and public health agencies with little defense against the virus aside from advising or enforcing best practices for virus transmission prevention, which include hand-washing, physical distancing, use of face covers, and use of effectiv",HealthVer / PubMed,https://pubmed.ncbi.nlm.nih.gov/,Uncertain,legacy300_benchmark,Expert_Reviewed,test
+TEST_200,IL-17A helps trigger immune system response during early infection and INF-g combats replication of the virus. Higher levels of the two molecules may be associated with better outcomes in COVID-19 patients,English,il 17a helps trigger immune system response during early infection and inf g combats replication of the virus higher levels of the two molecules may be associated with better outcomes in covid 19 patients,IL-17A helps trigger immune sy,grp_8f26bec842,,"Based on animal experiments, already acquired data on other coronavirus types and plausibility assumptions, it can be assumed that seroconverted patients have an immunity of limited duration and only a very low risk of reinfection.",HealthVer / PubMed,https://pubmed.ncbi.nlm.nih.gov/,Uncertain,legacy300_benchmark,Expert_Reviewed,validation
+TEST_201,"Although there have not been reports of pets or other animals becoming sick with 2019-nCoV, several types of coronaviruses can cause illness in animals and spread between animals and people.",English,although there have not been reports of pets or other animals becoming sick with 2019 ncov several types of coronaviruses can cause illness in animals and spread between animals and people,Although there have not been r,grp_069d22547a,,"Therefore, there is a possibility of spreading SARS-CoV-2 through domestic pets. There are now many reports of SARS-CoV-2 positive cases in dogs, cats, tigers, lion, and minks.",HealthVer / PubMed,https://pubmed.ncbi.nlm.nih.gov/,Refuted,legacy300_benchmark,Expert_Reviewed,test
+TEST_202,Excessive alcohol use can weaken the immune system,English,excessive alcohol use can weaken the immune system,Excessive alcohol use can weak,grp_9f94580020,,Is drinking a healthy way of coping? No.,HealthVer / PubMed,https://pubmed.ncbi.nlm.nih.gov/,Supported,legacy300_benchmark,Expert_Reviewed,validation
+TEST_203,Coronavirus may have originated in bats or pangolins.,English,coronavirus may have originated in bats or pangolins,Coronavirus may have originate,grp_57c2633dd2,,Zhou et al (1) mentioned that 'Direct contact with intermediate host animals or consumption of wild animals was suspected to be the main route of SARSCoV2 transmission.,HealthVer / PubMed,https://pubmed.ncbi.nlm.nih.gov/,Supported,legacy300_benchmark,Expert_Reviewed,validation
+TEST_204,animals develope fever as an evolutionary response to infection.,English,animals develope fever as an evolutionary response to infection,animals develope fever as an e,grp_924d69f3d7,,"For NSAIDs, there is no clear scientific evidence linking ibuprofen and other NSAIDs to worsening of COVID-19; however, it seems prudent to continue them, if necessary to control pericarditis, and on the other hand, to prefer paracetamol for fever and systemic symptoms related to COVID-19.",HealthVer / PubMed,https://pubmed.ncbi.nlm.nih.gov/,Refuted,legacy300_benchmark,Expert_Reviewed,validation
+TEST_205,the virus could remain stable for long periods at 4 degrees C,English,the virus could remain stable for long periods at 4 degrees c,the virus could remain stable ,grp_6066645d83,,"The contaminated surface environment in hospitals plays an important role in the transmission of several key nosocomial pathogens including methicillin-resistant Staphylococcus aureus, vancomycin-resistant Enterococcus spp., Clostridium difficile, Acinetobacter spp., and norovirus.",HealthVer / PubMed,https://pubmed.ncbi.nlm.nih.gov/,Uncertain,legacy300_benchmark,Expert_Reviewed,validation
+TEST_206,face masks can provide a temporary barrier against viruses,English,face masks can provide a temporary barrier against viruses,face masks can provide a tempo,grp_9ef19ef6f6,,Our results indicate that surgical face masks could prevent transmission of human coronaviruses and influenza viruses from symptomatic individuals.,HealthVer / PubMed,https://pubmed.ncbi.nlm.nih.gov/,Supported,legacy300_benchmark,Expert_Reviewed,validation
+TEST_207,Blood Pressure Meds Can Affect COVID-19 Care,English,blood pressure meds can affect covid 19 care,Blood Pressure Meds Can Affect,grp_fafea14e60,,The present study has found that the use of ACE inh/ARBs therapy might be associated with an increased in-hospital mortality in patients who were diagnosed with Covid-19 pneumonia.,HealthVer / PubMed,https://pubmed.ncbi.nlm.nih.gov/,Uncertain,legacy300_benchmark,Expert_Reviewed,test
+TEST_208,"COVID-19 spreads less commonlythrough contact with contaminated surfaces, and rarely between people and animals.",English,covid 19 spreads less commonlythrough contact with contaminated surfaces and rarely between people and animals,COVID-19 spreads less commonly,grp_0b88489e90,,ferrets and cats are highly susceptible to SARS-CoV-2 as infected by virus inoculation and can transmit the virus directly or indirectly by droplets or airborne routes.,HealthVer / PubMed,https://pubmed.ncbi.nlm.nih.gov/,Supported,legacy300_benchmark,Expert_Reviewed,validation
+TEST_209,Which is More Dangerous: Flu or COVID-19? Flu is more dangerous than covid-19,English,which is more dangerous flu or covid 19 flu is more dangerous than covid 19,Which is More Dangerous: Flu o,grp_c6a83abeab,,"Given the scope and speed of the spread, the COVID-19 pandemic is not only complex but dangerous.",HealthVer / PubMed,https://pubmed.ncbi.nlm.nih.gov/,Refuted,legacy300_benchmark,Expert_Reviewed,validation
+TEST_210,"If you are immunocompromised, the best way to prevent COVID-19 is to avoid being exposed to this virus.",English,if you are immunocompromised the best way to prevent covid 19 is to avoid being exposed to this virus,"If you are immunocompromised, ",grp_3b40d52908,,"Based on animal experiments, already acquired data on other coronavirus types and plausibility assumptions, it can be assumed that seroconverted patients have an immunity of limited duration and only a very low risk of reinfection.",HealthVer / PubMed,https://pubmed.ncbi.nlm.nih.gov/,Uncertain,legacy300_benchmark,Expert_Reviewed,test
+TEST_211,"Not only does COVID-19 spread by contact with contaminated surfaces, but new research finds that weather can influence how long the virus survives.",English,not only does covid 19 spread by contact with contaminated surfaces but new research finds that weather can influence how long the virus survives,Not only does COVID-19 spread ,grp_3c1c550e33,,"Being a novel pandemic coronavirus version, it might be ongoing during summer conditions associated with higher air temperatures, low relative humidity and precipitation levels.",HealthVer / PubMed,https://pubmed.ncbi.nlm.nih.gov/,Refuted,legacy300_benchmark,Expert_Reviewed,test
+TEST_212,Cloth Masks Protect You From Getting the Coronavirus,English,cloth masks protect you from getting the coronavirus,Cloth Masks Protect You From G,grp_58211cf746,,Our results indicate that surgical face masks could prevent transmission of human coronaviruses and influenza viruses from symptomatic individuals.,HealthVer / PubMed,https://pubmed.ncbi.nlm.nih.gov/,Refuted,legacy300_benchmark,Expert_Reviewed,validation
+TEST_213,social distancing does help prevent coronavirus (COVID-19,English,social distancing does help prevent coronavirus covid 19,social distancing does help pr,grp_e5e675d81e,,The Greek authorities implemented the strong social distancing measures within the first few weeks after the first confirmed case of the virus to curtail the COVID-19 growth rate.,HealthVer / PubMed,https://pubmed.ncbi.nlm.nih.gov/,Uncertain,legacy300_benchmark,Expert_Reviewed,validation
+TEST_214,there is no evidence that COVID-19 can spread to people from pet fur,English,there is no evidence that covid 19 can spread to people from pet fur,there is no evidence that COVI,grp_6c7fd8af9a,,"Although animal-to-animal transmission has been shown to be possible, there is no evidence of animal-to-human transmission.",HealthVer / PubMed,https://pubmed.ncbi.nlm.nih.gov/,Supported,legacy300_benchmark,Expert_Reviewed,validation
+TEST_215,Vitamin D strengthens innate immunity and prevents overactive immune responses,English,vitamin d strengthens innate immunity and prevents overactive immune responses,Vitamin D strengthens innate i,grp_vitamin_d,,"A principal defence against uncontrolled inflammation, and against viral infection in general, is provided by T regulatory lymphocytes (Tregs). Treg levels have been reported to be low in many COVID-19 patients and can be increased by vitamin D supplementation. Low vitamin D levels have been associa",HealthVer / PubMed,https://pubmed.ncbi.nlm.nih.gov/,Uncertain,legacy300_benchmark,Expert_Reviewed,test
+TEST_216,"Most respiratory diseases, including COVID-19, do not tend to last on surfaces",English,most respiratory diseases including covid 19 do not tend to last on surfaces,"Most respiratory diseases, inc",grp_a7354306ef,,"Most viruses from the respiratory tract, such as coronaviruses, influenza, SARS-CoV, or rhinovirus, can persist on surfaces for a few days.",HealthVer / PubMed,https://pubmed.ncbi.nlm.nih.gov/,Refuted,legacy300_benchmark,Expert_Reviewed,test
+TEST_217,"COVID-19: Surgical masks may help, but not as first line",English,covid 19 surgical masks may help but not as first line,COVID-19: Surgical masks may h,grp_bc1c68bbcf,,"Surgical mask partition for challenged index or nave hamsters significantly reduced transmission to 25% (6/24, P=0.018). Surgical mask partition for challenged index hamsters significantly reduced transmission to only 16.7% (2/12, P=0.019) of exposed nave hamsters.",HealthVer / PubMed,https://pubmed.ncbi.nlm.nih.gov/,Supported,legacy300_benchmark,Expert_Reviewed,test
+TEST_218,The coronavirus disease 2019 (COVID-19) pandemic may be stressful for people.,English,the coronavirus disease 2019 covid 19 pandemic may be stressful for people,The coronavirus disease 2019 (,grp_ca2d80e3bb,,Our models predict these strict social distancing measures caused a 79% and 61% reduction in the daily cases of COVID-19 across Australia and New Zealand respectively. This provides both evidence and impetus for governments considering similar measures in response to COVID-19 and other pandemics.,HealthVer / PubMed,https://pubmed.ncbi.nlm.nih.gov/,Uncertain,legacy300_benchmark,Expert_Reviewed,test
+TEST_219,Most hospitalized COVID-19 patients have neurological symptoms,English,most hospitalized covid 19 patients have neurological symptoms,Most hospitalized COVID-19 pat,grp_59c6030a55,,A number of COVIN-19 cases with conjunctivitis or conjunctivitis as the first symptom have been observed in our clinical work.,HealthVer / PubMed,https://pubmed.ncbi.nlm.nih.gov/,Uncertain,legacy300_benchmark,Expert_Reviewed,test
+TEST_220,"Coronaviruses that cause less severe diseases, such as the common cold, do spread more slowly among people during the summer.",English,coronaviruses that cause less severe diseases such as the common cold do spread more slowly among people during the summer,Coronaviruses that cause less ,grp_ef4164f659,,"We show that the delay between exposure and detection of infection complicates the estimation of weather impact on COVID-19 transmission, potentially explaining significant variability in results to-date",HealthVer / PubMed,https://pubmed.ncbi.nlm.nih.gov/,Uncertain,legacy300_benchmark,Expert_Reviewed,test
+TEST_221,The coronavirus was not engineered in a lab,English,the coronavirus was not engineered in a lab,The coronavirus was not engine,grp_96a5d341fe,,Zhou et al (1) mentioned that 'Direct contact with intermediate host animals or consumption of wild animals was suspected to be the main route of SARSCoV2 transmission.,HealthVer / PubMed,https://pubmed.ncbi.nlm.nih.gov/,Supported,legacy300_benchmark,Expert_Reviewed,test
+TEST_222,smokers less likely to catch COVID-19,English,smokers less likely to catch covid 19,smokers less likely to catch C,grp_97b0939e72,,Data indicate CVIR demonstrates significant trends across cannabis use intensity quintiles and with relaxed cannabis legislation. Recent cannabis use is independently predictive of CVIR in bivariate and multivariable adjusted models and intensity of use is interactively significant.,HealthVer / PubMed,https://pubmed.ncbi.nlm.nih.gov/,Refuted,legacy300_benchmark,Expert_Reviewed,validation
+TEST_223,Sunlight and Hot Temperatures Do Not Prevent the Coronavirus,English,sunlight and hot temperatures do not prevent the coronavirus,Sunlight and Hot Temperatures ,grp_10fb4ba5a7,,"In some circumstances, thermal inactivation at 56 C has been recommended to inactivate Severe Acute Respiratory Syndrome Coronavirus 2 (SARS-CoV-2) before NAT.",HealthVer / PubMed,https://pubmed.ncbi.nlm.nih.gov/,Refuted,legacy300_benchmark,Expert_Reviewed,validation
+TEST_224,Patients with sufficient levels of vitamin D are less likely to experience complications and die from COVID-19,English,patients with sufficient levels of vitamin d are less likely to experience complications and die from covid 19,Patients with sufficient level,grp_vitamin_d,,A significant negative correlation (p=0.033) has been observed between mean vitamin D levels and COVID-19 cases per one million population in European countries.,HealthVer / PubMed,https://pubmed.ncbi.nlm.nih.gov/,Supported,legacy300_benchmark,Expert_Reviewed,test
+TEST_225,"Because the virus can be spread easily, many have resorted wearing face masks to protect themselves, as the virus is transmissible through human contact and exposure to respiratory droplets from an infected person.",English,because the virus can be spread easily many have resorted wearing face masks to protect themselves as the virus is transmissible through human contact and exposure to respiratory droplets from an infected person,Because the virus can be sprea,grp_e8e64a7a0d,,Our results indicate that surgical face masks could prevent transmission of human coronaviruses and influenza viruses from symptomatic individuals.,HealthVer / PubMed,https://pubmed.ncbi.nlm.nih.gov/,Supported,legacy300_benchmark,Expert_Reviewed,test
+TEST_226,Orthopedic department kgmu ka kya new opd building me hai,Hinglish,orthopedic department kgmu ka kya new opd building me hai,Orthopedic department kgmu ka ,grp_241dd77cad,,"The Orthopedic department OPD services are located in the NEW OPD BLOCK BUILDING on the Fourth Floor, Room No. 420, 421. The OPD runs from Monday to Saturday.",MEDIQ / KGMU Lucknow,https://kgmu.org/,Refuted,legacy300_benchmark,Clinician_Curated,test
+TEST_227,Mujhe Thursday ko paediatric doctor Chandrakanta ji ko dikhana hai wo kis building mai opd dekhti hai,Hinglish,mujhe thursday ko paediatric doctor chandrakanta ji ko dikhana hai wo kis building mai opd dekhti hai,Mujhe Thursday ko paediatric d,grp_582a0d5acc,,Dr. Chandrakanta OPD dekhti hai paediatric OPD building mein.,MEDIQ / KGMU Lucknow,https://kgmu.org/,Uncertain,legacy300_benchmark,Clinician_Curated,test
+TEST_228,Oral medicine vibhaag kaha pe hai New OPD building facility mai hai kyaa ?,Hinglish,oral medicine vibhaag kaha pe hai new opd building facility mai hai kyaa,Oral medicine vibhaag kaha pe ,grp_a5f2fceab9,,"Yes, the Department of Oral Medicine & Radiology is located in the NEW OPD BLOCK BUILDING. You can find it on the Third Floor, Room No. 312. The OPD days are Monday, Tuesday, Friday, and Saturday.",MEDIQ / KGMU Lucknow,https://kgmu.org/,Supported,legacy300_benchmark,Clinician_Curated,validation
+TEST_229,Registration counter pr jakar ticket lene se doctor se nhi mil skte kya online appointment jaruri h,Hinglish,registration counter pr jakar ticket lene se doctor se nhi mil skte kya online appointment jaruri h,Registration counter pr jakar ,grp_854e9d82ae,,"KGMU ki official website aur guidelines ke anusar, **online registration mandatory (anivarya) hai.**
+
+Iska matlab hai ki aapko doctor se milne ke liye pehle online appointment lena hoga. Aap niche diye gaye tarikon se appointment le sakte hain:
+
+1.  **Online Website:** [www.ors.gov.in](https://www.o",MEDIQ / KGMU Lucknow,https://kgmu.org/,Refuted,legacy300_benchmark,Clinician_Curated,validation
+TEST_230,Mujhe cardiology Dr. Se appointment kese milega,Hinglish,mujhe cardiology dr se appointment kese milega,Mujhe cardiology Dr. Se appoin,grp_4a85518eda,,"KGMU में कार्डियोलॉजी विभाग (LARI Cardiology) के लिए अपॉइंटमेंट लेने के मुख्य तरीके नीचे दिए गए हैं:
+
+**1. ऑनलाइन बुकिंग (सबसे आसान तरीका):**
+*   आप **[www.ors.gov.in](https://ors.gov.in)** पर जाकर ऑनलाइन अपॉइंटमेंट बुक कर सकते हैं।
+*   वहां 'State' में **Uttar Pradesh** और 'Hospital' में **King Geo",MEDIQ / KGMU Lucknow,https://kgmu.org/,Uncertain,legacy300_benchmark,Clinician_Curated,validation
+TEST_231,Cardiology mein apartment lena hai online,Hinglish,cardiology mein apartment lena hai online,Cardiology mein apartment lena,grp_b607dcb7ad,,"KGMU mein Cardiology department mein appointment lene ke liye aap niche diye gaye tareekon ka upyog kar sakte hain:
+
+**Online Appointment Booking (ORS Portal):**
+1. Sabse pehle [www.ors.gov.in](https://ors.gov.in) par jayein.
+2. Apna Rajya (Uttar Pradesh) aur Hospital (KGMU) select karein.
+3. 'New A",MEDIQ / KGMU Lucknow,https://kgmu.org/,Uncertain,legacy300_benchmark,Clinician_Curated,test
+TEST_232,Lari me opd registration kaise kare,Hinglish,lari me opd registration kaise kare,Lari me opd registration kaise,grp_cb50e0a664,,"Lari Cardiology (KGMU) mein OPD registration ke liye aap niche diye gaye tareeko ka upyog kar sakte hain:
+
+**1. Online Appointment (Sabse behtar vikalp):**
+*   **Website:** [www.ors.gov.in](https://www.ors.gov.in) par jayein.
+*   **Process:** State (Uttar Pradesh) aur Hospital (KGMU) select karein. ",MEDIQ / KGMU Lucknow,https://kgmu.org/,Refuted,legacy300_benchmark,Clinician_Curated,test
+TEST_233,Lari me registration kaise kare,Hinglish,lari me registration kaise kare,Lari me registration kaise kar,grp_beb054d651,,"LARI Cardiology (KGMU) mein registration ke liye aap niche diye gaye tareekon ka upyog kar sakte hain:
+
+**1. Online Registration (Anivarya/Mandatory):**
+KGMU mein sabhi OPD ke liye online registration mandatory hai. Aap niche diye gaye madhyamon se appointment book kar sakte hain:
+*   **Website:** [",MEDIQ / KGMU Lucknow,https://kgmu.org/,Refuted,legacy300_benchmark,Clinician_Curated,test
+TEST_234,Bina neet dihe hu admission ho sakta hai hindi mai bataye,Hinglish,bina neet dihe hu admission ho sakta hai hindi mai bataye,Bina neet dihe hu admission ho,grp_a1ec387448,,"King George's Medical University (KGMU) में प्रवेश के संबंध में महत्वपूर्ण जानकारी यह है:
+
+**बिना NEET परीक्षा दिए KGMU में मेडिकल (MBBS) या डेंटल (BDS) कोर्सेज में प्रवेश संभव नहीं है।**
+
+इसके मुख्य कारण निम्नलिखित हैं:
+
+1. **राष्ट्रीय नियम (National Rules):** भारत सरकार और नेशनल मेडिकल कमीशन (NMC)",MEDIQ / KGMU Lucknow,https://kgmu.org/,Uncertain,legacy300_benchmark,Clinician_Curated,test
+TEST_235,Kgmu ke liye kon sa entrance exam dena padta hai aur kb,Hinglish,kgmu ke liye kon sa entrance exam dena padta hai aur kb,Kgmu ke liye kon sa entrance e,grp_fb048e71af,,"KGMU में अलग-अलग कोर्सेज के लिए प्रवेश परीक्षा (Entrance Exam) अलग-अलग होती है। चूँकि आपने **B.Sc. Nursing** के बारे में पूछा है, तो उसकी जानकारी नीचे दी गई है:
+
+### 1. B.Sc. Nursing के लिए:
+KGMU में B.Sc. Nursing में प्रवेश के लिए **UP CNET (Common Nursing Entrance Test)** देना अनिवार्य है।
+*   **प",MEDIQ / KGMU Lucknow,https://kgmu.org/,Uncertain,legacy300_benchmark,Clinician_Curated,validation
+TEST_236,Mareej ki chhutti karani lama form bharba ke,Hinglish,mareej ki chhutti karani lama form bharba ke,Mareej ki chhutti karani lama ,grp_9670d76986,,"LAMA (Leave Against Medical Advice) discharge ki prakriya ke liye, aapko apne sambandhit ward ke **Nurse-in-Charge** ya **Duty Doctor** se sampark karna chahiye.
+
+Kripya dhyan rakhen:
+1. **Official Procedure:** LAMA discharge ke liye hospital dwara nirdharit form bharna aur doctor ke signature hona ",MEDIQ / KGMU Lucknow,https://kgmu.org/,Uncertain,legacy300_benchmark,Clinician_Curated,test
+TEST_237,Trama centre ke senior doctor ka contact number send kardijiye,Hinglish,trama centre ke senior doctor ka contact number send kardijiye,Trama centre ke senior doctor ,grp_c74aad38e3,,"Trauma Centre ke senior doctors ke direct personal mobile numbers share karna suraksha aur gopniyata (privacy) ke karan sambhav nahi hai.
+
+Halaanki, aap Trauma Centre se sampark karne ke liye niche diye gaye adhikarik (official) numbers ka upyog kar sakte hain:
+
+*   **PRO Office, Trauma Centre:** 94",MEDIQ / KGMU Lucknow,https://kgmu.org/,Refuted,legacy300_benchmark,Clinician_Curated,test
+TEST_238,Monday ko gastro opd nahi lagegi kya,Hinglish,monday ko gastro opd nahi lagegi kya,Monday ko gastro opd nahi lage,grp_b9ff7c01d2,,"KGMU mein **Department of Medical Gastroenterology** ki OPD **Monday** ko lagti hai.
+
+OPD ki jaankari is prakar hai:
+*   **Department:** Medical Gastroenterology
+*   **Location:** New OPD Block, Third Floor, Room No. 312
+*   **Days:** Monday, Tuesday, Friday, aur Saturday
+
+Kripya dhyaan dein ki OPD ",MEDIQ / KGMU Lucknow,https://kgmu.org/,Refuted,legacy300_benchmark,Clinician_Curated,validation
+TEST_239,But Monday ko sholt open nahi dikha raha hain ors portal par,Hinglish,but monday ko sholt open nahi dikha raha hain ors portal par,But Monday ko sholt open nahi ,grp_271b789aa0,,"Agar ORS portal par Monday ke liye slot open nahi dikh raha hai, toh iske mukhya karan ye ho sakte hain:
+
+1. **Slot Full Hona:** KGMU mein har department ki ek nirdharit (fixed) capacity hoti hai (Super Specialty departments ke liye 80 new patients daily). Agar us din ke liye saare online slots book",MEDIQ / KGMU Lucknow,https://kgmu.org/,Refuted,legacy300_benchmark,Clinician_Curated,test
+TEST_240,Koi fees to nahi lgti? Opd me dikhane ke liye pateint ko,Hinglish,koi fees to nahi lgti opd me dikhane ke liye pateint ko,Koi fees to nahi lgti? Opd me ,grp_aa6df33472,,"KGMU में OPD में डॉक्टर को दिखाने के लिए शुल्क लगता है। 
+
+OPD की पर्ची (OPD Ticket) बनवाने की **निश्चित फीस ₹50** है, जो सभी प्रकार के बुकिंग माध्यमों (ऑनलाइन या ऑन-साइट काउंटर) पर समान रूप से लागू होती है।
+
+**कुछ महत्वपूर्ण बातें:**
+* **ऑनलाइन बुकिंग:** आप www.ors.gov.in के माध्यम से अपॉइंटमेंट ले ",MEDIQ / KGMU Lucknow,https://kgmu.org/,Uncertain,legacy300_benchmark,Clinician_Curated,test
+TEST_241,Nahi mera Mtlb hai infected pateint ki dialysis hoti hai nah kgmu me ? And iska rate,Hinglish,nahi mera mtlb hai infected pateint ki dialysis hoti hai nah kgmu me and iska rate,Nahi mera Mtlb hai infected pa,grp_3db22d3daa,,"हाँ, KGMU में संक्रमित (HCV/HIV) रोगियों के लिए डायलिसिस की सुविधा उपलब्ध है। KGMU एक तृतीयक देखभाल केंद्र (Tertiary Care Centre) है, जहाँ ऐसे मामलों के लिए विशेष सावधानी और प्रोटोकॉल के साथ डायलिसिस की जाती है।
+
+**महत्वपूर्ण जानकारी:**
+
+1. **उपलब्धता:** संक्रमित मरीजों की सुरक्षा और अन्य मरीजों के ",MEDIQ / KGMU Lucknow,https://kgmu.org/,Refuted,legacy300_benchmark,Clinician_Curated,validation
+TEST_242,Vaise dialysis ka rate check Kiya to 1200+ kuch hai kgmu me koi garib kaise har hafte me do bar karayega,Hinglish,vaise dialysis ka rate check kiya to 1200 kuch hai kgmu me koi garib kaise har hafte me do bar karayega,Vaise dialysis ka rate check K,grp_715781305c,,"आपकी चिंता पूरी तरह जायज है। डायलिसिस का खर्च एक गरीब परिवार के लिए बहुत बड़ी चुनौती है। **KGMU में गरीब मरीजों के लिए कई सरकारी योजनाएं और रियायती विकल्प मौजूद हैं**, जिनके बारे में आपको जानकारी होना बहुत आवश्यक है:
+
+1. **आयुष्मान भारत (PM-JAY) योजना:** यदि आपके पास आयुष्मान भारत कार्ड (गोल्डन कार्",MEDIQ / KGMU Lucknow,https://kgmu.org/,Supported,legacy300_benchmark,Clinician_Curated,test
+TEST_243,Trichologist Hai,Hinglish,trichologist hai,Trichologist Hai,grp_171c4df2da,,"KGMU में बालों (Hair) और त्वचा से संबंधित समस्याओं के लिए **त्वचा रोग विभाग (Department of Dermatology, Venereology & Leprosy)** ही विशेषज्ञ विभाग है। यहाँ के वरिष्ठ डॉक्टर (Dermatologists) ही बालों के झड़ने, सफेदी और अन्य स्कैल्प समस्याओं का इलाज करते हैं।
+
+KGMU में अलग से ""Trichologist"" नाम का कोई",MEDIQ / KGMU Lucknow,https://kgmu.org/,Uncertain,legacy300_benchmark,Clinician_Curated,validation
+TEST_244,Orthopaed pediatrics ka number lagana tha,Hinglish,orthopaed pediatrics ka number lagana tha,Orthopaed pediatrics ka number,grp_1d541aad91,,"Paediatric Orthopaedics department mein appointment lene ke liye aap niche diye gaye tareekon ka upyog kar sakte hain:
+
+1. **Online Appointment:** Aap [www.ors.gov.in](https://ors.gov.in) par jaakar appointment book kar sakte hain. Wahan ""KGMU"" select karein aur ""Paediatric Orthopaedics"" department ",MEDIQ / KGMU Lucknow,https://kgmu.org/,Refuted,legacy300_benchmark,Clinician_Curated,validation
+TEST_245,Urologist ka appointment lene ke liye apply,Hinglish,urologist ka appointment lene ke liye apply,Urologist ka appointment lene ,grp_1d4aaca90b,,"KGMU mein Urologist ka appointment lene ke liye aap niche diye gaye tareekon ka istemal kar sakte hain:
+
+**1. Online Appointment (Sabse behtar tareeka):**
+*   Website: [www.ors.gov.in](https://ors.gov.in) par jayein.
+*   State mein **Uttar Pradesh** aur Hospital mein **KGMU** select karein.
+*   'New",MEDIQ / KGMU Lucknow,https://kgmu.org/,Refuted,legacy300_benchmark,Clinician_Curated,test
+TEST_246,Maine kgmu ka appointment liya hai online kya mujhe opd me Jake line bhi lagana padega ?,Hinglish,maine kgmu ka appointment liya hai online kya mujhe opd me jake line bhi lagana padega,Maine kgmu ka appointment liya,grp_c956b36a6f,,"Agar aapne KGMU mein online appointment (ORS portal ya mobile app ke zariye) liya hai, toh aapko OPD mein naye mareezon ki tarah lambi line mein khade hone ki zaroorat nahi hai.
+
+Kripya niche diye gaye nirdeshon (instructions) ka paalan karein:
+
+1.  **Appointment Slip:** Apne sath online appointment",MEDIQ / KGMU Lucknow,https://kgmu.org/,Refuted,legacy300_benchmark,Clinician_Curated,test
+TEST_247,New OPD block me online parchi kaha lagta hai maine to bus offline walo ko he dekha hai,Hinglish,new opd block me online parchi kaha lagta hai maine to bus offline walo ko he dekha hai,New OPD block me online parchi,grp_09ee6e790d,,"Yeh ek achha sawaal hai. New OPD Block mein aksar offline (walk-in) bheed zyada dikhti hai, jis wajah se online booking wale mareez confuse ho jaate hain.
+
+Online appointment lene wale mareezon ke liye KGMU mein yeh prakriya (process) hoti hai:
+
+1. **Online/ORS Counter:** New OPD Block mein **""Onlin",MEDIQ / KGMU Lucknow,https://kgmu.org/,Refuted,legacy300_benchmark,Clinician_Curated,test
+TEST_248,Guard bolte hai ki online parchi lgane wale nhi aaye hai wo hamesa he absent rhte hai ya late se aate hai,Hinglish,guard bolte hai ki online parchi lgane wale nhi aaye hai wo hamesa he absent rhte hai ya late se aate hai,Guard bolte hai ki online parc,grp_98629909e6,,"Yeh sunkar kafi dukh hua ki aapko wahan pareshani ka samna karna pad raha hai. KGMU jaise bade hospital mein aksar bheed aur vyastata ke karan staff ya counter management mein dikkat aati hai.
+
+Agar guard aisa keh rahe hain, toh aapke liye **agla kadam (next step)** yeh hona chahiye:
+
+1.  **PRO Offi",MEDIQ / KGMU Lucknow,https://kgmu.org/,Supported,legacy300_benchmark,Clinician_Curated,test
+TEST_249,"Achha ye btao kl respiratory dept open hoga, timing kya hoti h",Hinglish,achha ye btao kl respiratory dept open hoga timing kya hoti h,Achha ye btao kl respiratory d,grp_18be25c977,,"KGMU OPD timings are as follows:
+*   **Monday–Friday:** 9:00 AM – 1:00 PM
+*   **Saturday:** 9:00 AM – 12:00 PM
+*   **Sunday:** Closed
+
+Please note that **online registration is mandatory** for all patients. You can book your appointment through the following methods:
+*   **Website:** [www.ors.gov.in",MEDIQ / KGMU Lucknow,https://kgmu.org/,Refuted,legacy300_benchmark,Clinician_Curated,validation
+TEST_250,Kya bina 12 ka result aaye bhi form fill kr skte bsc nursing ke liye?,Hinglish,kya bina 12 ka result aaye bhi form fill kr skte bsc nursing ke liye,Kya bina 12 ka result aaye bhi,grp_c97606bc8f,,"KGMU mein B.Sc. Nursing ke liye application form bharne aur eligibility se sambandhit jaankari ke liye, aapko official website [www.kgmu.org](https://www.kgmu.org) par jaakar ""Admissions"" ya ""Notice Board"" section check karna chahiye.
+
+Aam taur par, entrance exam ka form bharne ke samay aap ""Awaitin",MEDIQ / KGMU Lucknow,https://kgmu.org/,Refuted,legacy300_benchmark,Clinician_Curated,validation
+TEST_251,Hello mujhe hematology department me patient dikhana hai,Hinglish,hello mujhe hematology department me patient dikhana hai,Hello mujhe hematology departm,grp_0f9467cae1,,"नमस्ते। किंग जॉर्ज चिकित्सा विश्वविद्यालय (KGMU) में क्लिनिकल हेमेटोलॉजी (Clinical Hematology) विभाग में मरीज को दिखाने के लिए आप नीचे दी गई प्रक्रिया का पालन करें:
+
+**1. अपॉइंटमेंट (Appointment):**
+KGMU में ओपीडी (OPD) के लिए ऑनलाइन रजिस्ट्रेशन अनिवार्य है। आप अपॉइंटमेंट इन माध्यमों से ले सकते हैं:",MEDIQ / KGMU Lucknow,https://kgmu.org/,Refuted,legacy300_benchmark,Clinician_Curated,test
+TEST_252,Mujhe opd me appointment chahiye dr.ayush shukla ki,Hinglish,mujhe opd me appointment chahiye dr ayush shukla ki,Mujhe opd me appointment chahi,grp_9dcda23e52,,"Dr. Ayush Shukla (Cardiology) ke liye OPD appointment lene ke liye aap niche diye gaye tareekon ka istemal kar sakte hain:
+
+1. **Online Booking:** [www.ors.gov.in](https://ors.gov.in) par login karke aap department aur doctor select kar sakte hain.
+2. **Phone Number:** Aap 0522-2258880 ya 0522-35393",MEDIQ / KGMU Lucknow,https://kgmu.org/,Refuted,legacy300_benchmark,Clinician_Curated,test
+TEST_253,Appointment book kaise kare,Hinglish,appointment book kaise kare,Appointment book kaise kare,grp_15efc7c0c3,,"KGMU mein OPD appointment book karne ke liye aap niche diye gaye tareekon ka upyog kar sakte hain:
+
+**1. Online Portal (ORS):**
+*   Website par jayein: [www.ors.gov.in](https://ors.gov.in)
+*   State mein 'Uttar Pradesh' aur Hospital mein 'KGMU' select karein.
+*   'New Appointment' par click karke de",MEDIQ / KGMU Lucknow,https://kgmu.org/,Refuted,legacy300_benchmark,Clinician_Curated,test
+TEST_254,Mujhe pdf chaiye sare test ki,Hinglish,mujhe pdf chaiye sare test ki,Mujhe pdf chaiye sare test ki,grp_fbd6de5c87,,"KGMU mein hone wale vibhinn tests aur procedures ki rate list (shulk) ki jaankari aap is link par dekh sakte hain: 
+
+[https://www.kgmu.org/rate_list2223.htm](https://www.kgmu.org/rate_list2223.htm)
+
+Agar aapko microbiology vibhag ki services ki vistrit jaankari chahiye, toh aap is PDF ko dekh sakte ",MEDIQ / KGMU Lucknow,https://kgmu.org/,Refuted,legacy300_benchmark,Clinician_Curated,test
+TEST_255,Bpt ka addmission kaise karwaye,Hinglish,bpt ka addmission kaise karwaye,Bpt ka addmission kaise karway,grp_a491b3b516,,"To get admission into the Bachelor of Physiotherapy (BPT) program at KGMU, you should follow these general steps:
+
+1.  **Monitor the Official Website:** Keep a close watch on the **""Admissions""** or **""Academic""** section of [www.kgmu.org](https://www.kgmu.org). All official notifications, eligibili",MEDIQ / KGMU Lucknow,https://kgmu.org/,Refuted,legacy300_benchmark,Clinician_Curated,validation
+TEST_256,Kgmu mein admission kaise hota hai Paramedical course Bsc MLT,Hinglish,kgmu mein admission kaise hota hai paramedical course bsc mlt,Kgmu mein admission kaise hota,grp_b96b8a128d,,"KGMU mein B.Sc. MLT (Medical Laboratory Technology) aur anya paramedical courses mein admission ke liye aapko university ki official website **[www.kgmu.org](https://www.kgmu.org)** par nazar rakhni hogi.
+
+Yahan kuch mukhya baatein hain:
+
+1.  **Entrance Exam:** KGMU mein paramedical courses mein adm",MEDIQ / KGMU Lucknow,https://kgmu.org/,Refuted,legacy300_benchmark,Clinician_Curated,test
+TEST_257,Appointment slip kitne bje nikalta hai,Hinglish,appointment slip kitne bje nikalta hai,Appointment slip kitne bje nik,grp_08a086fdce,,"KGMU mein OPD ke liye **parchi (slip) counter subah 9:00 baje se lekar dopahar 1:00 baje tak** khulta hai. 
+
+Aapko salah di jaati hai ki aap OPD ke liye pehle se hi online appointment book kar lein taaki aapko lambi line mein na lagna pade.
+
+**Appointment book karne ke tarike:**
+*   **Website:** [ww",MEDIQ / KGMU Lucknow,https://kgmu.org/,Refuted,legacy300_benchmark,Clinician_Curated,validation
+TEST_258,Kgmu me mbbs karne ke liye konsa exam clear karna padta hai,Hinglish,kgmu me mbbs karne ke liye konsa exam clear karna padta hai,Kgmu me mbbs karne ke liye kon,grp_d36f3176e8,,"KGMU mein MBBS mein admission lene ke liye aapko **NEET-UG (National Eligibility cum Entrance Test - Undergraduate)** exam qualify karna hota hai.
+
+Admission ki puri prakriya NEET-UG ki rank aur counseling (jo ki aam taur par **UP NEET Counselling** ke dwara hoti hai) par nirbhar karti hai.
+
+**Kuch ",MEDIQ / KGMU Lucknow,https://kgmu.org/,Refuted,legacy300_benchmark,Clinician_Curated,test
+TEST_259,Admission lena hai diploma radiology me uski link,Hinglish,admission lena hai diploma radiology me uski link,Admission lena hai diploma rad,grp_3b3f3d0a8e,,"Diploma in Radiology (Radiological Technology) mein admission ke liye, KGMU ki official website par **""Admission""** ya **""Academic""** section mein notifications jaari kiye jaate hain.
+
+Filhal, admission ke liye aap in links ka upyog kar sakte hain:
+
+1. **Main Admission/Academic Portal:** [https://ww",MEDIQ / KGMU Lucknow,https://kgmu.org/,Refuted,legacy300_benchmark,Clinician_Curated,validation
+TEST_260,Mujhe BPT Karna hai,Hinglish,mujhe bpt karna hai,Mujhe BPT Karna hai,grp_aeb074d697,,"KGMU mein **BPT (Bachelor of Physiotherapy)** course mein admission ke liye aapko university dwara conduct kiye jaane wale entrance examination process ko follow karna hota hai.
+
+Yahan kuch zaroori jaankari hai:
+
+1.  **Entrance Exam:** KGMU aam taur par BPT aur anya paramedical courses ke liye apna ",MEDIQ / KGMU Lucknow,https://kgmu.org/,Refuted,legacy300_benchmark,Clinician_Curated,validation
+TEST_261,Kis link se jakr appointment milega neurology patient ka,Hinglish,kis link se jakr appointment milega neurology patient ka,Kis link se jakr appointment m,grp_b9e0423c21,,"Neurology department mein appointment lene ke liye aap niche diye gaye link ka upyog kar sakte hain:
+
+**Link:** [https://ors.gov.in](https://ors.gov.in)
+
+**Process:**
+1. Website par jayein aur **""New Appointment""** par click karein.
+2. State mein **""Uttar Pradesh""** aur Hospital mein **""King George'",MEDIQ / KGMU Lucknow,https://kgmu.org/,Supported,legacy300_benchmark,Clinician_Curated,validation
+TEST_262,Neurology patient ko opd online dikhane ke liye date ke liye registration,Hinglish,neurology patient ko opd online dikhane ke liye date ke liye registration,Neurology patient ko opd onlin,grp_63a57b46e8,,"Neurology विभाग में दिखाने के लिए ऑनलाइन अपॉइंटमेंट बुक करने की प्रक्रिया नीचे दी गई है:
+
+**1. ऑनलाइन रजिस्ट्रेशन (ORS):**
+*   सबसे पहले आप [www.ors.gov.in](https://ors.gov.in) वेबसाइट पर जाएं।
+*   वहां 'New Appointment' पर क्लिक करें।
+*   राज्य में 'Uttar Pradesh' और अस्पताल में 'King George's Medi",MEDIQ / KGMU Lucknow,https://kgmu.org/,Uncertain,legacy300_benchmark,Clinician_Curated,validation
+TEST_263,Sir mujhe eye doctor ko dikhana hai,Hinglish,sir mujhe eye doctor ko dikhana hai,Sir mujhe eye doctor ko dikhan,grp_b1f53a8bd0,,"Namaste. I am the KGMU AI Chatbot.
+
+To consult an eye specialist (Ophthalmologist) at KGMU, please follow these steps:
+
+1.  **Online Registration is Mandatory:** You must book an appointment before arriving. 
+    *   **Website:** [www.ors.gov.in](https://ors.gov.in)
+    *   **Mobile:** You can also ",MEDIQ / KGMU Lucknow,https://kgmu.org/,Supported,legacy300_benchmark,Clinician_Curated,test
+TEST_264,Retinal detachment ka case hai,Hinglish,retinal detachment ka case hai,Retinal detachment ka case hai,grp_551bf9ff67,,"I am not qualified to provide medical advice or manage specific clinical cases. **Retinal detachment is a medical emergency that requires immediate attention from a retina specialist.**
+
+Please do not share further personal health details in this chat. 
+
+**For immediate action:**
+1. **Visit the KGMU",MEDIQ / KGMU Lucknow,https://kgmu.org/,Refuted,legacy300_benchmark,Clinician_Curated,test
+TEST_265,Mere ko opd me neuro wale dr ko dhikna hai,Hinglish,mere ko opd me neuro wale dr ko dhikna hai,Mere ko opd me neuro wale dr k,grp_54b72195d2,,"Neurology विभाग में दिखाने के लिए आप नीचे दी गई जानकारी का पालन करें:
+
+**OPD का स्थान:** Neurology OPD, **New OPD Block Building, Third Floor, Room No. 301, 302** में स्थित है।
+
+**OPD का समय:** सोमवार, मंगलवार, गुरुवार और शुक्रवार (Mon/Tues/Thur/Fri)।
+
+**अपॉइंटमेंट कैसे लें (अनिवार्य):**
+KGMU में OP",MEDIQ / KGMU Lucknow,https://kgmu.org/,Refuted,legacy300_benchmark,Clinician_Curated,test
+TEST_266,Lekin hmko wenday ko dhikna hai,Hinglish,lekin hmko wenday ko dhikna hai,Lekin hmko wenday ko dhikna ha,grp_848024f9b4,,"KGMU में **Neurology OPD** के लिए निर्धारित दिन **सोमवार, मंगलवार, गुरुवार और शुक्रवार** हैं। बुधवार (Wednesday) को यह OPD **बंद** रहती है।
+
+यदि आपको बहुत जरूरी है और आपको बुधवार को ही डॉक्टर को दिखाना है, तो कृपया निम्नलिखित विकल्पों पर ध्यान दें:
+
+1.  **इमरजेंसी (Emergency):** यदि मरीज की स्थिति ग",MEDIQ / KGMU Lucknow,https://kgmu.org/,Uncertain,legacy300_benchmark,Clinician_Curated,validation
+TEST_267,Tuesday ko kon se dr badhte hai,Hinglish,tuesday ko kon se dr badhte hai,Tuesday ko kon se dr badhte ha,grp_07d4099e80,,"मंगलवार (Tuesday) को Neurology OPD में बैठने वाले प्रमुख डॉक्टरों की सूची निम्नलिखित है:
+
+*   **Dr. Ravindra K. Garg** (MD, DM) - HOD
+*   **Dr. Rajesh Verma** (MD, DM, DNB, MNAMS)
+*   **Dr. Hardeep Singh Malhotra** (MD, DM)
+*   **Dr. Praveen Kr. Sharma** (MD, DM)
+*   **Dr. Neeraj Kumar** (MD, DM)
+* ",MEDIQ / KGMU Lucknow,https://kgmu.org/,Refuted,legacy300_benchmark,Clinician_Curated,validation
+TEST_268,60 saal ki mahila hai usko head injury hue hai to kis ko dikhna best hoga,Hinglish,60 saal ki mahila hai usko head injury hue hai to kis ko dikhna best hoga,60 saal ki mahila hai usko hea,grp_8135f37927,,"मैं एक AI असिस्टेंट हूँ और चिकित्सा सलाह देने के लिए योग्य नहीं हूँ। कृपया ध्यान दें कि **सिर की चोट (Head Injury) एक गंभीर स्थिति हो सकती है, विशेषकर 60 वर्ष की आयु में।**
+
+चूंकि मरीज को सिर में चोट लगी है, इसलिए आपको **बिना देरी किए निम्नलिखित कदम उठाने चाहिए:**
+
+1.  **इमरजेंसी में दिखाएं:** सिर क",MEDIQ / KGMU Lucknow,https://kgmu.org/,Uncertain,legacy300_benchmark,Clinician_Curated,test
+TEST_269,10 din ki dwa diye the dr emrjinai me wenday ko pura ho rha hai lekin tum bol rhe ho ki us din opd band rhti hai,Hinglish,10 din ki dwa diye the dr emrjinai me wenday ko pura ho rha hai lekin tum bol rhe ho ki us din opd band rhti hai,10 din ki dwa diye the dr emrj,grp_2e9de2fc6b,,"आपकी चिंता बिल्कुल सही है। यदि इमरजेंसी (Emergency) से डॉक्टर ने 10 दिन की दवा दी है और 10वाँ दिन बुधवार को पूरा हो रहा है, तो आपको घबराने की जरूरत नहीं है। मैं आपको सही स्थिति स्पष्ट कर देता हूँ:
+
+1. **इमरजेंसी vs OPD:** KGMU में 'इमरजेंसी' (Trauma Centre) 24 घंटे और सातों दिन खुली रहती है। यदि आपक",MEDIQ / KGMU Lucknow,https://kgmu.org/,Refuted,legacy300_benchmark,Clinician_Curated,test
+TEST_270,Nhi mai yak din phle hi dhekna chata hu tharday ko hi,Hinglish,nhi mai yak din phle hi dhekna chata hu tharday ko hi,Nhi mai yak din phle hi dhekna,grp_8b7137c5a0,,"यदि आप बुधवार (जब दवा खत्म हो रही है) की जगह **गुरुवार (Thursday)** को दिखाना चाहते हैं, तो यह एक बहुत अच्छा निर्णय है। गुरुवार को **Neurology OPD** (New OPD Block, 3rd Floor) खुली रहती है।
+
+**गुरुवार को दिखाने के लिए आपको ये कदम उठाने होंगे:**
+
+1. **अपॉइंटमेंट (Appointment):** गुरुवार के लिए आप आज ",MEDIQ / KGMU Lucknow,https://kgmu.org/,Supported,legacy300_benchmark,Clinician_Curated,validation
+TEST_271,Apement lena hai hmko neruo logy ki,Hinglish,apement lena hai hmko neruo logy ki,Apement lena hai hmko neruo lo,grp_c05c8c7bd5,,"Neurology department mein appointment lene ke liye aap niche diye gaye tareekon ka upyog kar sakte hain:
+
+1.  **Online Booking (Sabse behtar):** Aap [www.ors.gov.in](https://www.ors.gov.in) par jakar online appointment book kar sakte hain. Wahan aapko 'Uttar Pradesh' select karke 'KGMU' chuna hoga, ",MEDIQ / KGMU Lucknow,https://kgmu.org/,Refuted,legacy300_benchmark,Clinician_Curated,validation
+TEST_272,Lari me appointment lena hai,Hinglish,lari me appointment lena hai,Lari me appointment lena hai,grp_82e9fb806b,,"Lari Cardiology (LARI) mein appointment lene ke liye aap niche diye gaye tareekon ka upyog kar sakte hain:
+
+1.  **Online Portal (Sabse behtar):** [www.ors.gov.in](https://ors.gov.in) par jaakar aap apni appointment book kar sakte hain.
+2.  **Phone Dwara:** Aap 0522-2258880 ya 0522-3539333 par call k",MEDIQ / KGMU Lucknow,https://kgmu.org/,Refuted,legacy300_benchmark,Clinician_Curated,test
+TEST_273,Hello dmlt ka from kab aayega,Hinglish,hello dmlt ka from kab aayega,Hello dmlt ka from kab aayega,grp_39e62c3d4e,,"नमस्ते। मैं KGMU AI CHATBOT हूँ।
+
+DMLT (Diploma in Medical Laboratory Technology) के फॉर्म और प्रवेश प्रक्रिया के बारे में सटीक जानकारी के लिए, मैं आपको सलाह दूँगा कि आप आधिकारिक वेबसाइट **[www.kgmu.org](https://www.kgmu.org)** पर नियमित रूप से देखते रहें। सभी प्रकार की प्रवेश सूचनाएं (Admissions/No",MEDIQ / KGMU Lucknow,https://kgmu.org/,Refuted,legacy300_benchmark,Clinician_Curated,test
+TEST_274,KGMU ka pairamedical ka entrance exam ka papper pattern do and syllabus,Hinglish,kgmu ka pairamedical ka entrance exam ka papper pattern do and syllabus,KGMU ka pairamedical ka entran,grp_cc85f6015e,,"KGMU ke paramedical entrance exam aur syllabus ke baare mein jaankari ke liye, main aapko suggest karunga ki aap KGMU ki official website **[www.kgmu.org](https://www.kgmu.org)** par ""Admission"" ya ""Notice"" section check karein.
+
+Aam taur par, KGMU ke paramedical entrance exam ka pattern aur syllabu",MEDIQ / KGMU Lucknow,https://kgmu.org/,Refuted,legacy300_benchmark,Clinician_Curated,test
+TEST_275,Mujhe paramedical entrance exam ki papper pattern do,Hinglish,mujhe paramedical entrance exam ki papper pattern do,Mujhe paramedical entrance exa,grp_9eb66a25ea,,"KGMU ke paramedical entrance exam aur uske pattern ki jaankari ke liye, main aapko suggest karunga ki aap KGMU ki official website **[www.kgmu.org](https://www.kgmu.org)** par ""Admission"" section check karein. 
+
+Wahan aapko latest information brochure mil jayega, jisme exam pattern, syllabus, aur ma",MEDIQ / KGMU Lucknow,https://kgmu.org/,Uncertain,legacy300_benchmark,Clinician_Curated,test
+TEST_276,bsc optometry kitne saal ka course h,Hinglish,bsc optometry kitne saal ka course h,bsc optometry kitne saal ka co,grp_23011d28e6,,"B.Sc. Optometry ek 4 saal ka course hai, jisme 3 saal ki padhai aur 1 saal ki compulsory internship shamil hoti hai.
+
+Agar aap KGMU mein courses ya admission se sambandhit adhik jankari chahte hain, toh aap university ki official website [www.kgmu.org](https://www.kgmu.org) par visit kar sakte hain.",MEDIQ / KGMU Lucknow,https://kgmu.org/,Uncertain,legacy300_benchmark,Clinician_Curated,validation
+TEST_277,Fees kitni hai BSc video therapy ki,Hinglish,fees kitni hai bsc video therapy ki,Fees kitni hai BSc video thera,grp_d98ae4b884,,"Aap shayad **B.Sc. Radiotherapy** ya **Physiotherapy** ke baare mein puch rahe hain (KGMU mein 'video therapy' naam ka koi course nahi hai).
+
+KGM",MEDIQ / KGMU Lucknow,https://kgmu.org/,Refuted,legacy300_benchmark,Clinician_Curated,validation
+TEST_278,Kya BSc MIT form khul chuka hai,Hinglish,kya bsc mit form khul chuka hai,Kya BSc MIT form khul chuka ha,grp_2bb4237d6e,,"BSc MIT (Medical Imaging Technology) के एडमिशन फॉर्म और प्रवेश परीक्षा (Entrance Exam) की वर्तमान स्थिति की जानकारी के लिए आपको किंग जॉर्ज चिकित्सा विश्वविद्यालय की आधिकारिक वेबसाइट **www.kgmu.org** के 'Admission' सेक्शन को नियमित रूप से चेक करना चाहिए।
+
+आमतौर पर, उत्तर प्रदेश में पैरामेडिकल कोर्सेज",MEDIQ / KGMU Lucknow,https://kgmu.org/,Refuted,legacy300_benchmark,Clinician_Curated,test
+TEST_279,Kya kgmu me psychologist h,Hinglish,kya kgmu me psychologist h,Kya kgmu me psychologist h,grp_3073772741,,"Haan, KGMU mein **Department of Psychiatry** ke antargat psychologist uplabdh hain. Aap wahan paramarsh (consultation) ke liye ja sakte hain.
+
+Department of Psychiatry se sambandhit adhik jankari aur faculty ki list aap yahan dekh sakte hain: [https://www.kgmu.org/department_details.php?dept_id=26&d",MEDIQ / KGMU Lucknow,https://kgmu.org/,Supported,legacy300_benchmark,Clinician_Curated,test
+TEST_280,Kya counselling session ke liye Paise Dene hote h,Hinglish,kya counselling session ke liye paise dene hote h,Kya counselling session ke liy,grp_4e615a1f24,,"KGMU mein kisi bhi prakar ki medical consultation ya counselling session lene ke liye **OPD registration slip** lena anivarya (mandatory) hai. 
+
+Iske baare mein mukhya baatein niche di gayi hain:
+
+1.  **OPD Registration Fee:** KGMU mein OPD slip ki flat fee **₹50** hai. Yeh ₹50 ki slip katwane ke ba",MEDIQ / KGMU Lucknow,https://kgmu.org/,Supported,legacy300_benchmark,Clinician_Curated,test
+TEST_281,Kya KGMU me online counselling session ki suvidha h,Hinglish,kya kgmu me online counselling session ki suvidha h,Kya KGMU me online counselling,grp_3b9666f097,,"KGMU mein online consultation ke liye **e-Sanjeevani** platform ki suvidha uplabdh hai. Aap ghar baithe KGMU ke doctors se baat kar sakte hain.
+
+Iske liye aap niche diye gaye steps follow kar sakte hain:
+
+1.  **e-Sanjeevani Platform:** Aap [www.esanjeevani.opd.in](https://www.esanjeevani.opd.in) par",MEDIQ / KGMU Lucknow,https://kgmu.org/,Supported,legacy300_benchmark,Clinician_Curated,test
+TEST_282,Achha mujhe hyperhidrosis ke liye dikhana hai to kis din aana thik rahega?,Hinglish,achha mujhe hyperhidrosis ke liye dikhana hai to kis din aana thik rahega,Achha mujhe hyperhidrosis ke l,grp_4af5d93a29,,"त्वचा रोग विभाग (Department of Dermatology) में **हाइपरहाइड्रोसिस (Hyperhidrosis)** या अन्य समस्याओं के लिए परामर्श लेने हेतु आप निम्नलिखित दिनों में आ सकते हैं:
+
+*   **उपलब्धता:** न्यू OPD ब्लॉक की तीसरी मंजिल पर स्थित त्वचा रोग विभाग (Room No. 303, 304) में **मंगलवार (Tuesday), बुधवार (Wednesday),",MEDIQ / KGMU Lucknow,https://kgmu.org/,Refuted,legacy300_benchmark,Clinician_Curated,validation
+TEST_283,Darmalozist slod not a open dikha raha hai,Hinglish,darmalozist slod not a open dikha raha hai,Darmalozist slod not a open di,grp_a463dd10ef,,"नमस्ते। मैं आपकी सहायता करने में सक्षम हूँ।
+
+यदि आप **Dermatology (त्वचा रोग विभाग)** के OPD के बारे में पूछ रहे हैं, तो कृपया ध्यान दें कि त्वचा रोग विभाग (Dermatology) का OPD **मंगलवार, बुधवार और शनिवार** को खुलता है।
+
+यदि आप आज (सोमवार, गुरुवार या शुक्रवार) के लिए स्लॉट देख रहे हैं, तो वह उपलब्ध ",MEDIQ / KGMU Lucknow,https://kgmu.org/,Uncertain,legacy300_benchmark,Clinician_Curated,validation
+TEST_284,Likh raha hai slot not a open,Hinglish,likh raha hai slot not a open,Likh raha hai slot not a open,grp_23669053df,,"अगर आपको **""Slot Not Open""** या **""No Slots Available""** दिखाई दे रहा है, तो इसके मुख्य कारण ये हो सकते हैं:
+
+1.  **विभाग का दिन:** जैसा कि मैंने पहले बताया, **Dermatology (त्वचा रोग विभाग)** OPD में केवल **मंगलवार, बुधवार और शनिवार** को ही मरीज देखे जाते हैं। यदि आप किसी और दिन के लिए देख रहे हैं, ",MEDIQ / KGMU Lucknow,https://kgmu.org/,Supported,legacy300_benchmark,Clinician_Curated,test
+TEST_285,Slot kitne din pahle khulta hai,Hinglish,slot kitne din pahle khulta hai,Slot kitne din pahle khulta ha,grp_2346b1a916,,"KGMU में ऑनलाइन अपॉइंटमेंट के लिए स्लॉट आमतौर पर **7 से 15 दिन पहले** खुलते हैं। 
+
+हालाँकि, इसकी कुछ मुख्य बातें ध्यान में रखें:
+
+1. **समय:** ORS पोर्टल (www.ors.gov.in) पर स्लॉट **मध्यरात्रि (12:00 AM)** के बाद अगले दिन के लिए अपडेट होते हैं। इसलिए, यदि आप बहुत पहले प्रयास कर रहे हैं और स्लॉट नहीं ",MEDIQ / KGMU Lucknow,https://kgmu.org/,Refuted,legacy300_benchmark,Clinician_Curated,test
+TEST_286,Me dr sumit rungta ko dikhana chata hu to sir kab milenge,Hinglish,me dr sumit rungta ko dikhana chata hu to sir kab milenge,Me dr sumit rungta ko dikhana ,grp_0224b48349,,"डॉ. सुमित रुंगटा (अतिरिक्त प्रोफेसर एवं विभागाध्यक्ष, मेडिकल गैस्ट्रोएंटरोलॉजी) से परामर्श करने के लिए आपको OPD में अपॉइंटमेंट लेना होगा।
+
+**महत्वपूर्ण जानकारी:**
+*   **OPD का स्थान:** मेडिकल गैस्ट्रोएंटरोलॉजी विभाग, नई OPD बिल्डिंग, तीसरी मंजिल (Room No. 312)।
+*   **OPD के दिन:** सोमवार, मंगलवार, श",MEDIQ / KGMU Lucknow,https://kgmu.org/,Refuted,legacy300_benchmark,Clinician_Curated,test
+TEST_287,Mujhe lari ki opd online booking chahiye,Hinglish,mujhe lari ki opd online booking chahiye,Mujhe lari ki opd online booki,grp_7a4b525fc0,,"LARI Cardiology (Cardiology Department) ki OPD booking ke liye aap niche diye gaye tareekon ka istemal kar sakte hain:
+
+**Online Booking:**
+1.  **Website:** [www.ors.gov.in](https://ors.gov.in) par jaakar aap online appointment book kar sakte hain.
+    *   *Step:* State (Uttar Pradesh) select karein",MEDIQ / KGMU Lucknow,https://kgmu.org/,Supported,legacy300_benchmark,Clinician_Curated,validation
+TEST_288,Kgmu me blood report kitne din baad ata hai,Hinglish,kgmu me blood report kitne din baad ata hai,Kgmu me blood report kitne din,grp_f7d331f108,,"King George's Medical University (KGMU) mein blood report aane ka samay vibhinn karako par nirbhar karta hai, jaise ki test ka prakar aur laboratory mein us samay kitna kaam hai. Aamtaur par, buniyadi blood tests ke liye reports 24 se 48 ghante mein mil jati hain. Kuchh vishesh ya complex tests mein",MEDIQ / KGMU Lucknow,https://kgmu.org/,Uncertain,legacy300_benchmark,Clinician_Curated,validation
+TEST_289,"Kgmu hospital me cbc ,lft ,kft ,pt,inr ka report kitne din Tak ata hai",Hinglish,kgmu hospital me cbc lft kft pt inr ka report kitne din tak ata hai,"Kgmu hospital me cbc ,lft ,kft",grp_07a9bd20d3,,"KGMU hospital mein CBC (Complete Blood Count), LFT (Liver Function Test), KFT (Kidney Function Test), PT (Prothrombin Time), aur INR (International Normalized Ratio) jaisi common blood tests ki reports aam taur par **24 se 48 ghante** ke andar aa jati hain.
+
+Kuchh mamlon mein, agar laboratory mein k",MEDIQ / KGMU Lucknow,https://kgmu.org/,Refuted,legacy300_benchmark,Clinician_Curated,validation
+TEST_290,Daramlozist me slot opne kyu nhi ho Raha hai,Hinglish,daramlozist me slot opne kyu nhi ho raha hai,Daramlozist me slot opne kyu n,grp_5f041a238c,,"Dermatology (Daramlozist) mein slot na dikhne ke kuch mukhya kaaran ho sakte hain:
+
+1. **Daily Capacity Full:** KGMU mein har department ki ek nishchit capacity hoti hai (125 new + 175 old patients daily). Agar us din ke liye sabhi slots book ho chuke hain, toh aapko portal par slots nahi dikhenge.
+",MEDIQ / KGMU Lucknow,https://kgmu.org/,Refuted,legacy300_benchmark,Clinician_Curated,test
+TEST_291,Vishal punia sir kis din opd me baithate hai,Hinglish,vishal punia sir kis din opd me baithate hai,Vishal punia sir kis din opd m,grp_ec436af0e7,,"Dr. Vishal Pooniya is currently on study leave. Therefore, he is not available in the OPD at this time.",MEDIQ / KGMU Lucknow,https://kgmu.org/,Refuted,legacy300_benchmark,Clinician_Curated,test
+TEST_292,Kgmu Ma bpt aur mpt course hai,Hinglish,kgmu ma bpt aur mpt course hai,Kgmu Ma bpt aur mpt course hai,grp_3ce24d020f,,"KGMU में BPT (Bachelor of Physiotherapy) और MPT (Master of Physiotherapy) कोर्स उपलब्ध हैं। ये कोर्स **Faculty of Paramedical Sciences** के अंतर्गत आते हैं।
+
+आप इन कोर्सेज और प्रवेश प्रक्रिया से संबंधित विस्तृत जानकारी KGMU की आधिकारिक वेबसाइट के माध्यम से प्राप्त कर सकते हैं:
+[https://www.kgmu.org/",MEDIQ / KGMU Lucknow,https://kgmu.org/,Uncertain,legacy300_benchmark,Clinician_Curated,test
+TEST_293,Mujhe bachlor of physiotherapist ke bare me janna hai,Hinglish,mujhe bachlor of physiotherapist ke bare me janna hai,Mujhe bachlor of physiotherapi,grp_66b373cb44,,"Bachelor of Physiotherapy (BPT) ek 4.5 saal ka undergraduate course hai (4 saal ki padhai aur 6 mahine ki compulsory internship). KGMU mein physiotherapy se sambandhit vibhag **Department of Physical Medicine & Rehabilitation (PMR)** hai.
+
+Aap is course aur department ke baare mein adhik jaankari ni",MEDIQ / KGMU Lucknow,https://kgmu.org/,Refuted,legacy300_benchmark,Clinician_Curated,validation
+TEST_294,OPD ki parchi banvani hai,Hinglish,opd ki parchi banvani hai,OPD ki parchi banvani hai,grp_41c745e3e3,,"OPD ki parchi (registration) banwane ke liye aap niche diye gaye tareekon mein se kisi ek ka chunav kar sakte hain:
+
+1. **Online Appointment (Sabse behtar):**
+   * Website: [www.ors.gov.in](https://ors.gov.in) par jaakar aap apni appointment book kar sakte hain. 
+   * Mobile App: 'ABHA' ya 'Health C",MEDIQ / KGMU Lucknow,https://kgmu.org/,Refuted,legacy300_benchmark,Clinician_Curated,validation
+TEST_295,Kgmu se bds krne pr kitan paisa lgega,Hinglish,kgmu se bds krne pr kitan paisa lgega,Kgmu se bds krne pr kitan pais,grp_a6d3c314b1,,"KGMU (King George's Medical University) mein BDS course mein admission NEET-UG ke score ke aadhar par hota hai. 
+
+Fees aur hostel se sambandhit jankari niche di gayi hai:
+
+1. **Course Fees:** KGMU ek government university hai, isliye yahan ki fees private colleges ke mukable kafi kam hoti hai. Haala",MEDIQ / KGMU Lucknow,https://kgmu.org/,Refuted,legacy300_benchmark,Clinician_Curated,validation
+TEST_296,Larri me appointment lena hai,Hinglish,larri me appointment lena hai,Larri me appointment lena hai,grp_d6df2c3e1e,,"Lari Cardiology (LARI) mein appointment lene ke liye aap niche diye gaye tareekon ka istemal kar sakte hain:
+
+1.  **Online Portal (Sabse behtar):** [www.ors.gov.in](https://www.ors.gov.in) par login karke aap appointment book kar sakte hain.
+2.  **Phone dwara:** Aap 0522-2258880 ya 0522-3539333 par ",MEDIQ / KGMU Lucknow,https://kgmu.org/,Uncertain,legacy300_benchmark,Clinician_Curated,validation
+TEST_297,Kya koi vacancy hai staff nurse ki gnm ke liye ek sal ka experience ke sath,Hinglish,kya koi vacancy hai staff nurse ki gnm ke liye ek sal ka experience ke sath,Kya koi vacancy hai staff nurs,grp_8ac422e41f,,"KGMU mein kisi bhi prakar ki bharti (recruitment) ya vacancies ki jaankari ke liye, aapko hamari official website **www.kgmu.org** par ""Career"" ya ""Recruitment"" section ko regular check karna chahiye.
+
+Hamari website par sabhi official notifications, eligibility criteria, aur apply karne ki process ",MEDIQ / KGMU Lucknow,https://kgmu.org/,Refuted,legacy300_benchmark,Clinician_Curated,test
+TEST_298,Uspe to abhi koi vacancy nahi hai,Hinglish,uspe to abhi koi vacancy nahi hai,Uspe to abhi koi vacancy nahi ,grp_c786ec1a38,,"Agar KGMU ki official website ([www.kgmu.org](https://www.kgmu.org)) par filhal koi notification nahi hai, toh iska matlab hai ki abhi koi formal recruitment process nahi chal rahi hai.
+
+**Kuch zaroori sujhav:**
+
+1. **Website check karte rahein:** KGMU mein jab bhi vacancies aati hain, wo hamesha of",MEDIQ / KGMU Lucknow,https://kgmu.org/,Refuted,legacy300_benchmark,Clinician_Curated,test
+TEST_299,Wo doctor kab kab beth te hai,Hinglish,wo doctor kab kab beth te hai,Wo doctor kab kab beth te hai,grp_e6794585be,,"The Department of **Medical Gastroenterology** OPD at KGMU operates on the **Third Floor** of the New OPD Block.
+
+The doctors in this department are available on the following days:
+*   **Monday, Tuesday, Friday, and Saturday.**
+
+**Important Reminders:**
+*   **Timing:** The OPD functions from **9:00",MEDIQ / KGMU Lucknow,https://kgmu.org/,Supported,legacy300_benchmark,Clinician_Curated,test
+TEST_300,Abhi form nhi aya h kya,Hinglish,abhi form nhi aya h kya,Abhi form nhi aya h kya,grp_0611e81ef7,,"Abhi ke liye, 2024-25 session ke admission forms ki exact date ke liye aapko KGMU ki official website par **""News & Notices""** section ko check karna hoga.
+
+Aam taur par, Operation Theatre (OT) Technician aur anya Paramedical courses ke forms **May, June ya July** ke mahine mein nikalte hain. 
+
+**Ka",MEDIQ / KGMU Lucknow,https://kgmu.org/,Refuted,legacy300_benchmark,Clinician_Curated,validation

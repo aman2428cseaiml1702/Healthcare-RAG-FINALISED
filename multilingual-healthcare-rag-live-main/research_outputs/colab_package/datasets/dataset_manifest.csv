@@ -1,0 +1,4 @@
+file,rows,description
+datasets/train.csv,10749,"Leak-free gold-evidence NLI training pairs (HealthVer-Train, NLI4CT-Train, Hinglish corpus, 4,108 MT HI/Hinglish minus E5>=0.92 overlaps)"
+datasets/validation.csv,593,Deduplicated multilingual gold-evidence validation split (standardized_300 val + HealthVer-Dev)
+datasets/test.csv,344,Gold-evidence evaluation splits: exploratory_test (N=142) + corpus_derived_test (N=202; previously inspected corpus subset)

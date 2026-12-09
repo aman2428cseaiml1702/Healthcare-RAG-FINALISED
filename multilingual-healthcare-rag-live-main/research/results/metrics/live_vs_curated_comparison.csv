@@ -1,0 +1,4 @@
+mode,status,note
+Curated-Only,Executed,See final_four_model_comparison.csv
+Live-Only,Unavailable (Offline Sandbox),Run outside sandbox with network access
+Combined (Curated + Live),Unavailable (Offline Sandbox),Run outside sandbox with network access

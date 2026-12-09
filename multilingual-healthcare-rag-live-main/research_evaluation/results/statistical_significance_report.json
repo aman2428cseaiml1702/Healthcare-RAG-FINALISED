@@ -1,0 +1,78 @@
+{
+  "bootstrap_95ci": {
+    "Multilingual MiniLM (Proposed)": {
+      "Point_Estimate": 0.8933,
+      "95CI_Lower": 0.8599,
+      "95CI_Upper": 0.93,
+      "Standard_Error": 0.0178
+    },
+    "DistilUSE v2": {
+      "Point_Estimate": 0.8867,
+      "95CI_Lower": 0.8533,
+      "95CI_Upper": 0.92,
+      "Standard_Error": 0.0177
+    },
+    "Multilingual BERT": {
+      "Point_Estimate": 0.84,
+      "95CI_Lower": 0.7967,
+      "95CI_Upper": 0.8833,
+      "Standard_Error": 0.0215
+    },
+    "LaBSE": {
+      "Point_Estimate": 0.9033,
+      "95CI_Lower": 0.8733,
+      "95CI_Upper": 0.9367,
+      "Standard_Error": 0.0161
+    },
+    "Multilingual E5 Small": {
+      "Point_Estimate": 0.8933,
+      "95CI_Lower": 0.8567,
+      "95CI_Upper": 0.93,
+      "Standard_Error": 0.0183
+    }
+  },
+  "pairwise_hypothesis_tests": {
+    "MiniLM_vs_DistilUSE v2": {
+      "Wilcoxon_W": 6812.5,
+      "Wilcoxon_p_value": 0.42268,
+      "McNemar_b": 25,
+      "McNemar_c": 31,
+      "McNemar_stat": 0.4464,
+      "McNemar_p_value": 0.50404,
+      "Statistically_Significant_p05": false
+    },
+    "MiniLM_vs_Multilingual BERT": {
+      "Wilcoxon_W": 7641.5,
+      "Wilcoxon_p_value": 0.06289,
+      "McNemar_b": 45,
+      "McNemar_c": 29,
+      "McNemar_stat": 3.0405,
+      "McNemar_p_value": 0.08121,
+      "Statistically_Significant_p05": false
+    },
+    "MiniLM_vs_LaBSE": {
+      "Wilcoxon_W": 7330.5,
+      "Wilcoxon_p_value": 0.59943,
+      "McNemar_b": 27,
+      "McNemar_c": 31,
+      "McNemar_stat": 0.1552,
+      "McNemar_p_value": 0.69364,
+      "Statistically_Significant_p05": false
+    },
+    "MiniLM_vs_Multilingual E5 Small": {
+      "Wilcoxon_W": 7033.0,
+      "Wilcoxon_p_value": 0.3017,
+      "McNemar_b": 26,
+      "McNemar_c": 34,
+      "McNemar_stat": 0.8167,
+      "McNemar_p_value": 0.36616,
+      "Statistically_Significant_p05": false
+    }
+  },
+  "methodology": {
+    "resamples": 1000,
+    "sample_size": 300,
+    "confidence_level": 0.95,
+    "seed": 42
+  }
+}

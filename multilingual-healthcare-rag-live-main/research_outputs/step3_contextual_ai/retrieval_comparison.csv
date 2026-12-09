@@ -1,0 +1,4 @@
+configuration,hit_at_1,hit_at_5,mrr,ndcg_at_5
+B. Hybrid BM25+E5 Dedup (Baseline),0.0993,0.1987,0.1404,0.1531
+C. Contextual Query Reformulation,0.0897,0.1931,0.1294,0.1416
+D. Full Contextual AI + Reranking,0.0897,0.1862,0.1257,0.1382

@@ -1,0 +1,11 @@
+\begin{tabular}{lllrrlllr}
+\toprule
+Model Key & Architecture Name & HuggingFace ID & Embedding Dim & Parameter Count (M) & Pooling Strategy & Query Prefix & Passage Prefix & Raw Index Size (MiB) \\
+\midrule
+MiniLM & Multilingual MiniLM (Proposed) & sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2 & 384 & 117.700000 & Mean & None & None & 12.740000 \\
+DistilUSE & DistilUSE v2 & sentence-transformers/distiluse-base-multilingual-cased-v2 & 512 & 135.200000 & Mean & None & None & 16.980000 \\
+mBERT & Multilingual BERT & google-bert/bert-base-multilingual-cased & 768 & 177.900000 & Attention-Mask Aware Mean & None & None & 25.470000 \\
+LaBSE & LaBSE & sentence-transformers/LaBSE & 768 & 470.900000 & Mean & None & None & 25.470000 \\
+E5-Small & Multilingual E5 Small & intfloat/multilingual-e5-small & 384 & 117.600000 & Mean & 'query: ' & 'passage: ' & 12.740000 \\
+\bottomrule
+\end{tabular}

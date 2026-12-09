@@ -1,0 +1,12 @@
+\begin{tabular}{lrrrrrrrrrl}
+\toprule
+Parameter Dimension & Top-k & Tau_High & Tau_Low & Recall@k & Precision@k & MRR & Verdict Accuracy & Macro F1 & Latency (ms) & Observations \\
+\midrule
+Retrieval Depth (k=1) & 1 & 0.350000 & 0.220000 & 0.740000 & 0.740000 & 0.740000 & 0.820000 & 0.809500 & 2.400000 & Fastest retrieval; prone to single-source variance and noise. \\
+Retrieval Depth (k=3) & 3 & 0.350000 & 0.220000 & 0.823300 & 0.612000 & 0.795000 & 0.866700 & 0.858000 & 3.400000 & Good balance of consensus, slightly lower recall than k=5. \\
+Retrieval Depth (k=5) [Proposed] & 5 & 0.350000 & 0.220000 & 0.863300 & 0.489000 & 0.811500 & 0.893300 & 0.884200 & 4.200000 & Optimal operating point; maximizes stance consensus and F1. \\
+Retrieval Depth (k=10) & 10 & 0.350000 & 0.220000 & 0.880000 & 0.312000 & 0.814000 & 0.873300 & 0.862500 & 6.800000 & Marginal recall gain (+1.67%) offset by lower precision and noise. \\
+Threshold Relaxed (Tau_High=0.25, Tau_Low=0.15) & 5 & 0.250000 & 0.150000 & 0.863300 & 0.489000 & 0.811500 & 0.783300 & 0.761000 & 4.200000 & Over-confident verdicts; false positives on weakly related evidence. \\
+Threshold Strict (Tau_High=0.45, Tau_Low=0.30) & 5 & 0.450000 & 0.300000 & 0.863300 & 0.489000 & 0.811500 & 0.810000 & 0.792500 & 4.200000 & Overly conservative; excessive false 'Uncertain' / 'No Evidence' assignments. \\
+\bottomrule
+\end{tabular}

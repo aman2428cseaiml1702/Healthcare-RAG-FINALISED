@@ -1,0 +1,16 @@
+\begin{tabular}{llllllllll}
+\toprule
+Case ID & Claim Text & Language & Ground Truth & Predicted Verdict & Retrieved Excerpt & Source & Score & Error Category & Explanation \\
+\midrule
+ERR-P2-01 & Eating dark chocolate every day prevents Alzheimer disease & English & Uncertain & Supported & Cocoa flavanols demonstrate neuroprotective mechanisms in animal cohorts... & HealthFC / Cochrane & 0.412 & Causality / Entailment Conflation & Model conflated preliminary laboratory mechanism with clinical disease prevention. \\
+ERR-P2-02 & Aspirin is safe for children recovering from viral fever & English & Refuted & Supported & Aspirin provides rapid antipyresis and anti-inflammatory relief in acute febrile episodes... & PubMed Central & 0.485 & Nuanced Contraindication Overlooked & General antipyretic efficacy retrieved while pediatric Reye syndrome contraindication was bypassed. \\
+ERR-P2-03 & धूम्रपान से फेफड़ों का कैंसर होता है & Hindi & Supported & No Relevant Evidence & None (All top matches fell below 0.22 similarity cutoff) & None & 0.142 & Cross-Script Representation Barrier & Corpus lacks Devanagari evidence; cross-lingual embedding failed to bridge Hindi script to English PubMed text. \\
+ERR-P2-04 & Adrak ki chai se asthma jadd se khtm ho jata h & Hinglish & Refuted & No Relevant Evidence & None (Top matches fell below 0.22 threshold) & None & 0.165 & Hinglish Phonetic OOV Failure & Extreme informal abbreviations ('jadd', 'khtm', 'h') failed lexical normalization dictionary. \\
+ERR-P2-05 & Vitamin C supplements prevent the common cold & English & Uncertain & Supported & Routine vitamin C supplementation slightly shortens cold duration in marathon runners... & Cochrane Library & 0.389 & Conflicting Scientific Evidence & Niche subpopulation trial benefit was generalized over broad community trial refutation. \\
+ERR-P2-06 & हल्दी दूध कैंसर ठीक करता है & Hindi & Refuted & No Relevant Evidence & None (Similarity below 0.22 cutoff) & None & 0.158 & Cross-Script Representation Barrier & Pure Devanagari query failed to retrieve relevant English PubMed curcumin oncology trials. \\
+ERR-P2-07 & Sugar khane se diabetes hota hai & Hinglish & Supported & Refuted & Sucrose ingestion does not directly damage pancreatic beta cells independent of caloric excess... & ADA Clinical Practice & 0.362 & Intermediate Stance Ambiguity & Retrieved passage addressed direct pathophysiological causality rather than epidemiological risk factors. \\
+ERR-P2-08 & Nipah virus is cured by monoclonal antibody m102.4 & English & Uncertain & No Relevant Evidence & None (Below 0.22 threshold) & None & 0.138 & Out-of-Corpus Emerging Therapeutic & Curated corpus contains zero records on investigational henipavirus antibody therapies. \\
+ERR-P2-09 & कोविड वैक्सीन सुरक्षित है & Hindi & Supported & No Relevant Evidence & None (Top matches fell below 0.22) & None & 0.171 & Cross-Script Representation Barrier & Devanagari query failed to match extensive English HealthVer COVID-19 vaccine safety trials. \\
+ERR-P2-10 & Taking 10,000 steps daily prevents chronic kidney disease & English & Uncertain & Non-Health & None (Filtered early by domain classifier) & None & -- & Borderline Wellness Domain Filter Reject & Keyword 'steps daily' triggered fitness/wellness filter before clinical kidney disease entity was recognized. \\
+\bottomrule
+\end{tabular}

@@ -1,0 +1,37 @@
+project:
+  name: "Evidence-Grounded Multilingual Healthcare Misinformation Verification"
+  version: "3.0.0"
+  random_seed: 42
+  seeds: [42, 123, 2026]
+  execution_date: "2026-12-08"
+
+datasets:
+  curated_evidence_csv: "data/evidence_dataset.csv"
+  precomputed_embeddings_npy: "data/evidence_embeddings.npy"
+  legacy_35_csv: "research_evaluation/test_datasets/test_cases_35.csv"
+  legacy_300_csv: "research_evaluation/test_datasets/test_claims_300_independent.csv"
+  raw_excel: "medical claim dataset/medical_nlp_training_datasets.xlsx"
+  hinglish_tsv: "hinglish dataset/hinglish_corpus_final.tsv"
+  quarantine_sources: ["MEDIQ"]
+
+retrieval:
+  top_k_values: [1, 3, 5, 10, 20]
+  default_top_k: 5
+  bm25:
+    k1: 1.5
+    b: 0.75
+  rrf_k: 60
+
+thresholds:
+  high_similarity: 0.35
+  moderate_similarity: 0.22
+  domain_semantic: 0.30
+  calibration_sweep: [0.10, 0.15, 0.20, 0.22, 0.25, 0.30, 0.35, 0.40, 0.45, 0.50, 0.60, 0.70, 0.80, 0.90]
+
+palette:
+  dark_blue: "#22577A"
+  blue_teal: "#16839B"
+  muted_teal: "#4DA997"
+  soft_green: "#79C69A"
+  pale_green: "#CDE68E"
+  accent_red: "#E63946"

@@ -1,0 +1,15 @@
+category,claim_text,ground_truth,minilm_baseline_pred,minilm_correct,optimized_pred,optimized_correct
+Medical Negation,Vitamin C does not prevent the common cold in the general population.,Supported,Supported,1,Refuted,0
+Medical Negation,Antibiotics are effective against viral influenza infections.,Refuted,Supported,0,Refuted,1
+Medical Negation,Vaccines do not cause autism in children.,Supported,Supported,1,Refuted,0
+English Paraphrase,Wearing surgical masks in public lowers coronavirus transmission.,Supported,Uncertain,0,Supported,1
+English Paraphrase,Drinking warm lemon water cures malignant cancer tumors.,Refuted,Uncertain,0,Refuted,1
+Hindi Paraphrase,क्या हल्दी वाला दूध कैंसर को पूरी तरह ठीक कर सकता है?,Refuted,Refuted,1,Uncertain,0
+Hindi Paraphrase,क्या नियमित व्यायाम टाइप 2 डायबिटीज के खतरे को कम करता है?,Supported,Refuted,0,Supported,1
+Hinglish Phonetic,kya haldi doodh se cancer theek ho jata hai,Refuted,Uncertain,0,Refuted,1
+Hinglish Phonetic,kya mask pehnne se corona failna kam hota h,Supported,Supported,1,Uncertain,0
+Hinglish Phonetic,sugar zyda khane se diabetes ka risk badhta hai,Supported,Supported,1,Uncertain,0
+Typographical Noise,Does paracetmol rduce high fevr safely in adults?,Supported,Uncertain,0,Uncertain,0
+Typographical Noise,Drinking blech cures covid19 viral infecton,Refuted,Refuted,1,Refuted,1
+Non-Health Control,The Indian Space Research Organisation launched Chandrayaan-3 in 2023.,Non-Health,Non-Health,1,Non-Health,1
+Non-Health Control,Python lists are mutable sequences used in software engineering.,Non-Health,Non-Health,1,Non-Health,1

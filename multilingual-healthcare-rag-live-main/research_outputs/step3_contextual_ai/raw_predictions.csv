@@ -1,0 +1,423 @@
+configuration,claim_id,language,ground_truth,predicted,confidence,latency_ms
+A. Optimized Baseline (BM25+E5 Dedup + Zero-Shot mDeBERTa),TEST_003,English,Supported,Uncertain,0.9423828125,3445.63
+A. Optimized Baseline (BM25+E5 Dedup + Zero-Shot mDeBERTa),TEST_004,English,Refuted,Refuted,0.79345703125,3239.53
+A. Optimized Baseline (BM25+E5 Dedup + Zero-Shot mDeBERTa),TEST_005,English,Supported,Uncertain,0.7431640625,3252.98
+A. Optimized Baseline (BM25+E5 Dedup + Zero-Shot mDeBERTa),TEST_006,English,Uncertain,Uncertain,0.94140625,3248.83
+A. Optimized Baseline (BM25+E5 Dedup + Zero-Shot mDeBERTa),TEST_007,English,Refuted,Refuted,0.4736328125,3247.21
+A. Optimized Baseline (BM25+E5 Dedup + Zero-Shot mDeBERTa),TEST_009,English,Refuted,Refuted,0.87060546875,3240.66
+A. Optimized Baseline (BM25+E5 Dedup + Zero-Shot mDeBERTa),TEST_010,English,Supported,Supported,0.7158203125,3243.02
+A. Optimized Baseline (BM25+E5 Dedup + Zero-Shot mDeBERTa),TEST_011,English,Refuted,Refuted,0.99365234375,3253.01
+A. Optimized Baseline (BM25+E5 Dedup + Zero-Shot mDeBERTa),TEST_012,English,Supported,Uncertain,0.93505859375,3244.0
+A. Optimized Baseline (BM25+E5 Dedup + Zero-Shot mDeBERTa),TEST_016,Hindi,Refuted,Uncertain,0.99267578125,3271.85
+A. Optimized Baseline (BM25+E5 Dedup + Zero-Shot mDeBERTa),TEST_020,Hindi,Refuted,Supported,0.82861328125,3251.55
+A. Optimized Baseline (BM25+E5 Dedup + Zero-Shot mDeBERTa),TEST_021,Hinglish,Refuted,Uncertain,0.806640625,3255.07
+A. Optimized Baseline (BM25+E5 Dedup + Zero-Shot mDeBERTa),TEST_023,Hinglish,Supported,Supported,0.625,3265.68
+A. Optimized Baseline (BM25+E5 Dedup + Zero-Shot mDeBERTa),TEST_024,Hinglish,Refuted,Refuted,0.8642578125,3263.83
+A. Optimized Baseline (BM25+E5 Dedup + Zero-Shot mDeBERTa),TEST_025,Hinglish,Supported,Uncertain,0.9521484375,3241.66
+A. Optimized Baseline (BM25+E5 Dedup + Zero-Shot mDeBERTa),TEST_029,English,Non-Health,Non-Health,1.0,58.56
+A. Optimized Baseline (BM25+E5 Dedup + Zero-Shot mDeBERTa),TEST_041,Hindi,Uncertain,Refuted,0.99853515625,3262.04
+A. Optimized Baseline (BM25+E5 Dedup + Zero-Shot mDeBERTa),TEST_043,Hindi,Uncertain,Non-Health,1.0,60.12
+A. Optimized Baseline (BM25+E5 Dedup + Zero-Shot mDeBERTa),TEST_045,Hindi,Refuted,Supported,0.99755859375,3616.62
+A. Optimized Baseline (BM25+E5 Dedup + Zero-Shot mDeBERTa),TEST_046,Hindi,Supported,Supported,0.99169921875,3246.25
+A. Optimized Baseline (BM25+E5 Dedup + Zero-Shot mDeBERTa),TEST_049,Hindi,Supported,Refuted,0.90673828125,3268.67
+A. Optimized Baseline (BM25+E5 Dedup + Zero-Shot mDeBERTa),TEST_053,Hindi,Refuted,Supported,0.9970703125,3248.34
+A. Optimized Baseline (BM25+E5 Dedup + Zero-Shot mDeBERTa),TEST_054,Hindi,Uncertain,Uncertain,0.489990234375,3249.02
+A. Optimized Baseline (BM25+E5 Dedup + Zero-Shot mDeBERTa),TEST_056,Hindi,Uncertain,Refuted,0.88427734375,3253.58
+A. Optimized Baseline (BM25+E5 Dedup + Zero-Shot mDeBERTa),TEST_136,Hinglish,Refuted,Refuted,0.36181640625,3252.28
+A. Optimized Baseline (BM25+E5 Dedup + Zero-Shot mDeBERTa),TEST_139,Hinglish,Uncertain,Uncertain,0.984375,3244.42
+A. Optimized Baseline (BM25+E5 Dedup + Zero-Shot mDeBERTa),TEST_141,Hinglish,Refuted,Uncertain,0.97216796875,3265.6
+A. Optimized Baseline (BM25+E5 Dedup + Zero-Shot mDeBERTa),TEST_142,Hinglish,Supported,Uncertain,0.92578125,3263.84
+A. Optimized Baseline (BM25+E5 Dedup + Zero-Shot mDeBERTa),TEST_143,Hinglish,Uncertain,Uncertain,0.92041015625,3254.47
+A. Optimized Baseline (BM25+E5 Dedup + Zero-Shot mDeBERTa),TEST_144,Hinglish,Supported,Uncertain,0.88671875,3251.43
+B. Hybrid BM25+E5 Dedup + Colab Fine-Tuned mDeBERTa,TEST_003,English,Supported,Refuted,0.947684109210968,627.82
+B. Hybrid BM25+E5 Dedup + Colab Fine-Tuned mDeBERTa,TEST_004,English,Refuted,Refuted,0.9821187257766724,421.73
+B. Hybrid BM25+E5 Dedup + Colab Fine-Tuned mDeBERTa,TEST_005,English,Supported,Supported,0.9918932914733888,435.17
+B. Hybrid BM25+E5 Dedup + Colab Fine-Tuned mDeBERTa,TEST_006,English,Uncertain,Supported,0.7881076335906982,431.02
+B. Hybrid BM25+E5 Dedup + Colab Fine-Tuned mDeBERTa,TEST_007,English,Refuted,Supported,0.9485180377960204,429.4
+B. Hybrid BM25+E5 Dedup + Colab Fine-Tuned mDeBERTa,TEST_009,English,Refuted,Uncertain,0.9976202845573424,422.86
+B. Hybrid BM25+E5 Dedup + Colab Fine-Tuned mDeBERTa,TEST_010,English,Supported,Supported,0.996273636817932,425.22
+B. Hybrid BM25+E5 Dedup + Colab Fine-Tuned mDeBERTa,TEST_011,English,Refuted,Refuted,0.9824712872505188,435.2
+B. Hybrid BM25+E5 Dedup + Colab Fine-Tuned mDeBERTa,TEST_012,English,Supported,Supported,0.9157924056053162,426.19
+B. Hybrid BM25+E5 Dedup + Colab Fine-Tuned mDeBERTa,TEST_016,Hindi,Refuted,Supported,0.8651687502861023,454.04
+B. Hybrid BM25+E5 Dedup + Colab Fine-Tuned mDeBERTa,TEST_020,Hindi,Refuted,Refuted,0.6621336340904236,433.75
+B. Hybrid BM25+E5 Dedup + Colab Fine-Tuned mDeBERTa,TEST_021,Hinglish,Refuted,Refuted,0.6576173901557922,437.26
+B. Hybrid BM25+E5 Dedup + Colab Fine-Tuned mDeBERTa,TEST_023,Hinglish,Supported,Supported,0.5120041370391846,447.87
+B. Hybrid BM25+E5 Dedup + Colab Fine-Tuned mDeBERTa,TEST_024,Hinglish,Refuted,Refuted,0.9435356855392456,446.02
+B. Hybrid BM25+E5 Dedup + Colab Fine-Tuned mDeBERTa,TEST_025,Hinglish,Supported,Uncertain,0.8778708577156067,423.85
+B. Hybrid BM25+E5 Dedup + Colab Fine-Tuned mDeBERTa,TEST_029,English,Non-Health,Non-Health,1.0,58.56
+B. Hybrid BM25+E5 Dedup + Colab Fine-Tuned mDeBERTa,TEST_041,Hindi,Uncertain,Uncertain,0.916435480117798,444.24
+B. Hybrid BM25+E5 Dedup + Colab Fine-Tuned mDeBERTa,TEST_043,Hindi,Uncertain,Non-Health,1.0,60.12
+B. Hybrid BM25+E5 Dedup + Colab Fine-Tuned mDeBERTa,TEST_045,Hindi,Refuted,Uncertain,0.9025770425796508,798.82
+B. Hybrid BM25+E5 Dedup + Colab Fine-Tuned mDeBERTa,TEST_046,Hindi,Supported,Supported,0.9473892450332642,428.44
+B. Hybrid BM25+E5 Dedup + Colab Fine-Tuned mDeBERTa,TEST_049,Hindi,Supported,Uncertain,0.9648523926734924,450.86
+B. Hybrid BM25+E5 Dedup + Colab Fine-Tuned mDeBERTa,TEST_053,Hindi,Refuted,Supported,0.9767647385597228,430.53
+B. Hybrid BM25+E5 Dedup + Colab Fine-Tuned mDeBERTa,TEST_054,Hindi,Uncertain,Uncertain,0.733081042766571,431.21
+B. Hybrid BM25+E5 Dedup + Colab Fine-Tuned mDeBERTa,TEST_056,Hindi,Uncertain,Refuted,0.9438462257385254,435.77
+B. Hybrid BM25+E5 Dedup + Colab Fine-Tuned mDeBERTa,TEST_136,Hinglish,Refuted,Refuted,0.8836862444877625,434.47
+B. Hybrid BM25+E5 Dedup + Colab Fine-Tuned mDeBERTa,TEST_139,Hinglish,Uncertain,Uncertain,0.9807277917861938,426.61
+B. Hybrid BM25+E5 Dedup + Colab Fine-Tuned mDeBERTa,TEST_141,Hinglish,Refuted,Refuted,0.9663830399513244,447.8
+B. Hybrid BM25+E5 Dedup + Colab Fine-Tuned mDeBERTa,TEST_142,Hinglish,Supported,Uncertain,0.4720452129840851,446.03
+B. Hybrid BM25+E5 Dedup + Colab Fine-Tuned mDeBERTa,TEST_143,Hinglish,Uncertain,Uncertain,0.984718382358551,436.67
+B. Hybrid BM25+E5 Dedup + Colab Fine-Tuned mDeBERTa,TEST_144,Hinglish,Supported,Uncertain,0.5647105574607849,433.63
+C. Contextual Query Reformulation + Fine-Tuned NLI,TEST_003,English,Supported,Refuted,0.6633968353271484,646.61
+C. Contextual Query Reformulation + Fine-Tuned NLI,TEST_004,English,Refuted,Refuted,0.9798595309257508,538.52
+C. Contextual Query Reformulation + Fine-Tuned NLI,TEST_005,English,Supported,Supported,0.9853936433792114,546.6
+C. Contextual Query Reformulation + Fine-Tuned NLI,TEST_006,English,Uncertain,Uncertain,0.5993199348449707,1979.49
+C. Contextual Query Reformulation + Fine-Tuned NLI,TEST_007,English,Refuted,Uncertain,0.5201627016067505,6989.08
+C. Contextual Query Reformulation + Fine-Tuned NLI,TEST_009,English,Refuted,Refuted,0.9655386209487916,551.11
+C. Contextual Query Reformulation + Fine-Tuned NLI,TEST_010,English,Supported,Supported,0.9969305396080016,556.08
+C. Contextual Query Reformulation + Fine-Tuned NLI,TEST_011,English,Refuted,Refuted,0.9852801561355592,534.82
+C. Contextual Query Reformulation + Fine-Tuned NLI,TEST_012,English,Supported,Uncertain,0.8605671525001526,661.94
+C. Contextual Query Reformulation + Fine-Tuned NLI,TEST_029,English,Non-Health,Non-Health,1.0,188.26
+C. Contextual Query Reformulation + Fine-Tuned NLI,TEST_016,Hindi,Refuted,Refuted,0.9309983849525452,567.2
+C. Contextual Query Reformulation + Fine-Tuned NLI,TEST_020,Hindi,Refuted,Refuted,0.8441455960273743,545.04
+C. Contextual Query Reformulation + Fine-Tuned NLI,TEST_041,Hindi,Uncertain,Uncertain,0.9925881028175354,585.96
+C. Contextual Query Reformulation + Fine-Tuned NLI,TEST_043,Hindi,Uncertain,Non-Health,1.0,18.52
+C. Contextual Query Reformulation + Fine-Tuned NLI,TEST_045,Hindi,Refuted,Refuted,0.858339786529541,620.27
+C. Contextual Query Reformulation + Fine-Tuned NLI,TEST_046,Hindi,Supported,Uncertain,0.9908470511436462,564.16
+C. Contextual Query Reformulation + Fine-Tuned NLI,TEST_049,Hindi,Supported,Uncertain,0.9048768877983092,555.64
+C. Contextual Query Reformulation + Fine-Tuned NLI,TEST_053,Hindi,Refuted,Supported,0.8361448049545288,572.41
+C. Contextual Query Reformulation + Fine-Tuned NLI,TEST_054,Hindi,Uncertain,Supported,0.7664408683776855,539.03
+C. Contextual Query Reformulation + Fine-Tuned NLI,TEST_056,Hindi,Uncertain,Supported,0.9795382618904114,7278.18
+C. Contextual Query Reformulation + Fine-Tuned NLI,TEST_021,Hinglish,Refuted,Refuted,0.9309983849525452,543.77
+C. Contextual Query Reformulation + Fine-Tuned NLI,TEST_023,Hinglish,Supported,Supported,0.9908486604690552,554.7
+C. Contextual Query Reformulation + Fine-Tuned NLI,TEST_024,Hinglish,Refuted,Refuted,0.8441455960273743,550.51
+C. Contextual Query Reformulation + Fine-Tuned NLI,TEST_025,Hinglish,Supported,Supported,0.9845608472824096,4193.96
+C. Contextual Query Reformulation + Fine-Tuned NLI,TEST_136,Hinglish,Refuted,Refuted,0.942475438117981,2453.79
+C. Contextual Query Reformulation + Fine-Tuned NLI,TEST_139,Hinglish,Uncertain,Refuted,0.9892142415046692,3016.87
+C. Contextual Query Reformulation + Fine-Tuned NLI,TEST_141,Hinglish,Refuted,Refuted,0.989644169807434,1984.56
+C. Contextual Query Reformulation + Fine-Tuned NLI,TEST_142,Hinglish,Supported,Uncertain,0.9875389337539672,5098.45
+C. Contextual Query Reformulation + Fine-Tuned NLI,TEST_143,Hinglish,Uncertain,Supported,0.6524873971939087,2786.9
+C. Contextual Query Reformulation + Fine-Tuned NLI,TEST_144,Hinglish,Supported,Refuted,0.6144359111785889,2361.91
+D. Full Contextual AI Pipeline + Evidence Reranking,TEST_003,English,Supported,Refuted,0.6633968353271484,18430.68
+D. Full Contextual AI Pipeline + Evidence Reranking,TEST_004,English,Refuted,Refuted,0.9798595309257508,19118.52
+D. Full Contextual AI Pipeline + Evidence Reranking,TEST_005,English,Supported,Supported,0.9853936433792114,12684.51
+D. Full Contextual AI Pipeline + Evidence Reranking,TEST_006,English,Uncertain,Uncertain,0.5993199348449707,19134.43
+D. Full Contextual AI Pipeline + Evidence Reranking,TEST_007,English,Refuted,Uncertain,0.5201627016067505,17036.48
+D. Full Contextual AI Pipeline + Evidence Reranking,TEST_009,English,Refuted,Refuted,0.9655386209487916,15009.53
+D. Full Contextual AI Pipeline + Evidence Reranking,TEST_010,English,Supported,Supported,0.9969305396080016,12940.75
+D. Full Contextual AI Pipeline + Evidence Reranking,TEST_011,English,Refuted,Refuted,0.9852801561355592,13786.06
+D. Full Contextual AI Pipeline + Evidence Reranking,TEST_012,English,Supported,Uncertain,0.8605671525001526,14896.85
+D. Full Contextual AI Pipeline + Evidence Reranking,TEST_029,English,Non-Health,Non-Health,1.0,188.26
+D. Full Contextual AI Pipeline + Evidence Reranking,TEST_016,Hindi,Refuted,Refuted,0.9309983849525452,15832.45
+D. Full Contextual AI Pipeline + Evidence Reranking,TEST_020,Hindi,Refuted,Refuted,0.8441455960273743,22416.03
+D. Full Contextual AI Pipeline + Evidence Reranking,TEST_041,Hindi,Uncertain,Uncertain,0.9925881028175354,12014.11
+D. Full Contextual AI Pipeline + Evidence Reranking,TEST_043,Hindi,Uncertain,Non-Health,1.0,18.52
+D. Full Contextual AI Pipeline + Evidence Reranking,TEST_045,Hindi,Refuted,Refuted,0.858339786529541,18190.94
+D. Full Contextual AI Pipeline + Evidence Reranking,TEST_046,Hindi,Supported,Uncertain,0.9908470511436462,10175.37
+D. Full Contextual AI Pipeline + Evidence Reranking,TEST_049,Hindi,Supported,Uncertain,0.9048768877983092,10922.74
+D. Full Contextual AI Pipeline + Evidence Reranking,TEST_053,Hindi,Refuted,Supported,0.8361448049545288,16817.48
+D. Full Contextual AI Pipeline + Evidence Reranking,TEST_054,Hindi,Uncertain,Supported,0.7664408683776855,14937.73
+D. Full Contextual AI Pipeline + Evidence Reranking,TEST_056,Hindi,Uncertain,Supported,0.9795382618904114,28492.06
+D. Full Contextual AI Pipeline + Evidence Reranking,TEST_021,Hinglish,Refuted,Refuted,0.9309983849525452,28179.53
+D. Full Contextual AI Pipeline + Evidence Reranking,TEST_023,Hinglish,Supported,Supported,0.9908486604690552,11877.48
+D. Full Contextual AI Pipeline + Evidence Reranking,TEST_024,Hinglish,Refuted,Refuted,0.8441455960273743,29239.18
+D. Full Contextual AI Pipeline + Evidence Reranking,TEST_025,Hinglish,Supported,Supported,0.9845608472824096,19468.58
+D. Full Contextual AI Pipeline + Evidence Reranking,TEST_136,Hinglish,Refuted,Refuted,0.942475438117981,17671.99
+D. Full Contextual AI Pipeline + Evidence Reranking,TEST_139,Hinglish,Uncertain,Refuted,0.9892142415046692,24860.21
+D. Full Contextual AI Pipeline + Evidence Reranking,TEST_141,Hinglish,Refuted,Refuted,0.989644169807434,27738.35
+D. Full Contextual AI Pipeline + Evidence Reranking,TEST_142,Hinglish,Supported,Uncertain,0.9875389337539672,27282.65
+D. Full Contextual AI Pipeline + Evidence Reranking,TEST_143,Hinglish,Uncertain,Supported,0.6524873971939087,18720.55
+D. Full Contextual AI Pipeline + Evidence Reranking,TEST_144,Hinglish,Supported,Refuted,0.6144359111785889,18818.15
+C. Contextual Query Reformulation + Fine-Tuned NLI,TEST_003,English,Supported,Refuted,0.6633968353271484,705.62
+C. Contextual Query Reformulation + Fine-Tuned NLI,TEST_004,English,Refuted,Refuted,0.9798595309257507,612.29
+C. Contextual Query Reformulation + Fine-Tuned NLI,TEST_005,English,Supported,Supported,0.985393762588501,606.66
+C. Contextual Query Reformulation + Fine-Tuned NLI,TEST_006,English,Uncertain,Uncertain,0.5993219017982483,610.92
+C. Contextual Query Reformulation + Fine-Tuned NLI,TEST_007,English,Refuted,Uncertain,0.5201627016067505,595.41
+C. Contextual Query Reformulation + Fine-Tuned NLI,TEST_009,English,Refuted,Refuted,0.9655386209487915,591.9
+C. Contextual Query Reformulation + Fine-Tuned NLI,TEST_010,English,Supported,Supported,0.9969305396080017,617.64
+C. Contextual Query Reformulation + Fine-Tuned NLI,TEST_011,English,Refuted,Refuted,0.9852801561355591,601.02
+C. Contextual Query Reformulation + Fine-Tuned NLI,TEST_012,English,Supported,Uncertain,0.8605671525001526,598.11
+C. Contextual Query Reformulation + Fine-Tuned NLI,TEST_016,Hindi,Refuted,Refuted,0.9309983849525452,604.2
+C. Contextual Query Reformulation + Fine-Tuned NLI,TEST_020,Hindi,Refuted,Refuted,0.8441455960273743,600.83
+C. Contextual Query Reformulation + Fine-Tuned NLI,TEST_021,Hinglish,Refuted,Refuted,0.9309983849525452,591.67
+C. Contextual Query Reformulation + Fine-Tuned NLI,TEST_023,Hinglish,Supported,Supported,0.9908486604690552,597.27
+C. Contextual Query Reformulation + Fine-Tuned NLI,TEST_024,Hinglish,Refuted,Refuted,0.8441455960273743,601.11
+C. Contextual Query Reformulation + Fine-Tuned NLI,TEST_025,Hinglish,Supported,Supported,0.9845608472824097,604.35
+C. Contextual Query Reformulation + Fine-Tuned NLI,TEST_029,English,Non-Health,Non-Health,1.0,19.74
+C. Contextual Query Reformulation + Fine-Tuned NLI,TEST_033,English,Non-Health,Non-Health,1.0,2234.52
+C. Contextual Query Reformulation + Fine-Tuned NLI,TEST_035,English,Non-Health,Non-Health,1.0,1663.32
+C. Contextual Query Reformulation + Fine-Tuned NLI,TEST_036,English,No Relevant Evidence,Refuted,0.38757118582725525,2435.23
+C. Contextual Query Reformulation + Fine-Tuned NLI,TEST_037,English,Refuted,Refuted,0.9049981832504272,8539.09
+C. Contextual Query Reformulation + Fine-Tuned NLI,TEST_039,English,Uncertain,Refuted,0.9927083849906921,22544.19
+C. Contextual Query Reformulation + Fine-Tuned NLI,TEST_040,English,No Relevant Evidence,Refuted,0.9814629554748535,18992.02
+C. Contextual Query Reformulation + Fine-Tuned NLI,TEST_041,Hindi,Uncertain,Uncertain,0.9925881028175354,624.75
+C. Contextual Query Reformulation + Fine-Tuned NLI,TEST_043,Hindi,Uncertain,Non-Health,1.0,20.45
+C. Contextual Query Reformulation + Fine-Tuned NLI,TEST_045,Hindi,Refuted,Refuted,0.858339786529541,658.9
+C. Contextual Query Reformulation + Fine-Tuned NLI,TEST_046,Hindi,Supported,Uncertain,0.9908470511436462,615.57
+C. Contextual Query Reformulation + Fine-Tuned NLI,TEST_049,Hindi,Supported,Uncertain,0.9048768877983093,615.4
+C. Contextual Query Reformulation + Fine-Tuned NLI,TEST_053,Hindi,Refuted,Supported,0.8361448049545288,589.32
+C. Contextual Query Reformulation + Fine-Tuned NLI,TEST_054,Hindi,Uncertain,Supported,0.7664408683776855,590.64
+C. Contextual Query Reformulation + Fine-Tuned NLI,TEST_056,Hindi,Uncertain,Supported,0.9795382618904114,623.48
+C. Contextual Query Reformulation + Fine-Tuned NLI,TEST_057,Hindi,Refuted,Supported,0.9280951023101807,2683.49
+C. Contextual Query Reformulation + Fine-Tuned NLI,TEST_058,Hindi,Refuted,Refuted,0.7691217064857483,2679.09
+C. Contextual Query Reformulation + Fine-Tuned NLI,TEST_060,Hindi,Refuted,Uncertain,0.48605310916900635,5906.97
+C. Contextual Query Reformulation + Fine-Tuned NLI,TEST_062,Hindi,Refuted,Supported,0.5820072889328003,4672.35
+C. Contextual Query Reformulation + Fine-Tuned NLI,TEST_063,Hindi,Supported,Supported,0.9112519025802612,1874.62
+C. Contextual Query Reformulation + Fine-Tuned NLI,TEST_064,Hindi,Supported,Refuted,0.8672376871109009,22692.38
+C. Contextual Query Reformulation + Fine-Tuned NLI,TEST_069,Hindi,Uncertain,Refuted,0.8936328887939453,2750.44
+C. Contextual Query Reformulation + Fine-Tuned NLI,TEST_072,Hindi,Refuted,Supported,0.7416112422943115,2779.91
+C. Contextual Query Reformulation + Fine-Tuned NLI,TEST_074,Hindi,Refuted,Supported,0.6783670783042908,22676.3
+C. Contextual Query Reformulation + Fine-Tuned NLI,TEST_075,Hindi,Uncertain,Supported,0.9850607514381409,2363.01
+C. Contextual Query Reformulation + Fine-Tuned NLI,TEST_080,Hindi,Supported,Refuted,0.8075776696205139,3142.09
+C. Contextual Query Reformulation + Fine-Tuned NLI,TEST_081,Hindi,Uncertain,Uncertain,0.9489895105361938,2654.17
+C. Contextual Query Reformulation + Fine-Tuned NLI,TEST_082,Hindi,Refuted,Supported,0.8874803185462952,2514.27
+C. Contextual Query Reformulation + Fine-Tuned NLI,TEST_084,Hindi,Supported,Non-Health,1.0,2244.56
+C. Contextual Query Reformulation + Fine-Tuned NLI,TEST_085,Hindi,Refuted,Refuted,0.5468273758888245,16938.28
+C. Contextual Query Reformulation + Fine-Tuned NLI,TEST_087,Hindi,Refuted,Supported,0.3853450417518616,2075.25
+C. Contextual Query Reformulation + Fine-Tuned NLI,TEST_088,Hindi,Refuted,Supported,0.5676864385604858,2504.61
+C. Contextual Query Reformulation + Fine-Tuned NLI,TEST_091,Hindi,Refuted,Supported,0.90999835729599,13389.75
+C. Contextual Query Reformulation + Fine-Tuned NLI,TEST_092,Hindi,Supported,Uncertain,0.8706444501876831,3645.94
+C. Contextual Query Reformulation + Fine-Tuned NLI,TEST_094,Hindi,Refuted,Uncertain,0.8881668448448181,6802.99
+C. Contextual Query Reformulation + Fine-Tuned NLI,TEST_095,Hindi,Refuted,Non-Health,1.0,44570.41
+C. Contextual Query Reformulation + Fine-Tuned NLI,TEST_096,Hindi,Refuted,Uncertain,0.9140357375144958,3448.82
+C. Contextual Query Reformulation + Fine-Tuned NLI,TEST_097,Hindi,Refuted,Supported,0.9914366602897644,3713.29
+C. Contextual Query Reformulation + Fine-Tuned NLI,TEST_109,Hindi,Supported,Uncertain,0.9782779216766357,4295.35
+C. Contextual Query Reformulation + Fine-Tuned NLI,TEST_114,Hindi,Refuted,Supported,0.49860677123069763,5212.29
+C. Contextual Query Reformulation + Fine-Tuned NLI,TEST_116,Hindi,Uncertain,Uncertain,0.9825022220611572,6135.3
+C. Contextual Query Reformulation + Fine-Tuned NLI,TEST_117,Hindi,Refuted,Uncertain,0.9246814250946045,45023.62
+C. Contextual Query Reformulation + Fine-Tuned NLI,TEST_119,Hindi,Refuted,Uncertain,0.9883100986480713,15809.73
+C. Contextual Query Reformulation + Fine-Tuned NLI,TEST_120,Hindi,Refuted,Uncertain,0.6268455982208252,25152.59
+C. Contextual Query Reformulation + Fine-Tuned NLI,TEST_121,Hindi,Supported,Supported,0.5178643465042114,9124.82
+C. Contextual Query Reformulation + Fine-Tuned NLI,TEST_122,Hindi,Refuted,Refuted,0.9865540862083435,11725.49
+C. Contextual Query Reformulation + Fine-Tuned NLI,TEST_123,Hindi,Refuted,Uncertain,0.9638168811798096,2921.11
+C. Contextual Query Reformulation + Fine-Tuned NLI,TEST_125,Hindi,Uncertain,Refuted,0.8884673714637756,6318.56
+C. Contextual Query Reformulation + Fine-Tuned NLI,TEST_126,Hindi,Refuted,Refuted,0.997999370098114,4813.24
+C. Contextual Query Reformulation + Fine-Tuned NLI,TEST_127,Hindi,Supported,Uncertain,0.9947457313537598,4569.11
+C. Contextual Query Reformulation + Fine-Tuned NLI,TEST_130,Hindi,Uncertain,Supported,0.9758055210113525,10108.57
+C. Contextual Query Reformulation + Fine-Tuned NLI,TEST_135,Hindi,Uncertain,Uncertain,0.47738200426101685,5862.89
+C. Contextual Query Reformulation + Fine-Tuned NLI,TEST_136,Hinglish,Refuted,Refuted,0.9424751996994019,599.31
+C. Contextual Query Reformulation + Fine-Tuned NLI,TEST_139,Hinglish,Uncertain,Refuted,0.9892143607139587,594.85
+C. Contextual Query Reformulation + Fine-Tuned NLI,TEST_141,Hinglish,Refuted,Refuted,0.9896441698074341,593.62
+C. Contextual Query Reformulation + Fine-Tuned NLI,TEST_142,Hinglish,Supported,Uncertain,0.9875389337539673,593.62
+C. Contextual Query Reformulation + Fine-Tuned NLI,TEST_143,Hinglish,Uncertain,Supported,0.6524873971939087,589.33
+C. Contextual Query Reformulation + Fine-Tuned NLI,TEST_144,Hinglish,Supported,Refuted,0.6144359111785889,598.37
+C. Contextual Query Reformulation + Fine-Tuned NLI,TEST_145,Hinglish,Uncertain,Refuted,0.9872576594352722,2673.25
+C. Contextual Query Reformulation + Fine-Tuned NLI,TEST_146,Hinglish,Supported,Uncertain,0.9971187114715576,3181.49
+C. Contextual Query Reformulation + Fine-Tuned NLI,TEST_148,Hinglish,Refuted,Refuted,0.570419192314148,2717.53
+C. Contextual Query Reformulation + Fine-Tuned NLI,TEST_149,Hinglish,Supported,Refuted,0.8294833302497864,33317.58
+C. Contextual Query Reformulation + Fine-Tuned NLI,TEST_150,Hinglish,Supported,Refuted,0.9926546812057495,10998.65
+C. Contextual Query Reformulation + Fine-Tuned NLI,TEST_151,Hinglish,Refuted,Uncertain,0.9057667851448059,7156.59
+C. Contextual Query Reformulation + Fine-Tuned NLI,TEST_152,Hinglish,Supported,Refuted,0.8869775533676147,23190.37
+C. Contextual Query Reformulation + Fine-Tuned NLI,TEST_153,Hinglish,Refuted,Supported,0.5313998460769653,27510.53
+C. Contextual Query Reformulation + Fine-Tuned NLI,TEST_154,Hinglish,Supported,Refuted,0.9693709015846252,10103.18
+C. Contextual Query Reformulation + Fine-Tuned NLI,TEST_155,Hinglish,Supported,Supported,0.9818710088729858,1646.83
+C. Contextual Query Reformulation + Fine-Tuned NLI,TEST_159,English,Refuted,Supported,0.9915477633476257,10879.97
+C. Contextual Query Reformulation + Fine-Tuned NLI,TEST_160,English,Supported,Supported,0.9966631531715393,2552.38
+C. Contextual Query Reformulation + Fine-Tuned NLI,TEST_165,English,Refuted,Refuted,0.9835530519485474,12139.81
+C. Contextual Query Reformulation + Fine-Tuned NLI,TEST_169,English,Uncertain,Supported,0.9895687699317932,15401.85
+C. Contextual Query Reformulation + Fine-Tuned NLI,TEST_171,English,Supported,Refuted,0.9866932034492493,3487.06
+C. Contextual Query Reformulation + Fine-Tuned NLI,TEST_172,English,Supported,Uncertain,0.62737637758255,4300.84
+C. Contextual Query Reformulation + Fine-Tuned NLI,TEST_173,English,Supported,Supported,0.9911162853240967,18846.0
+C. Contextual Query Reformulation + Fine-Tuned NLI,TEST_174,English,Supported,Supported,0.9938977360725403,8874.47
+C. Contextual Query Reformulation + Fine-Tuned NLI,TEST_175,English,Supported,Supported,0.9824228286743164,7392.47
+C. Contextual Query Reformulation + Fine-Tuned NLI,TEST_176,English,Supported,Supported,0.9970812201499939,7229.96
+C. Contextual Query Reformulation + Fine-Tuned NLI,TEST_177,English,Refuted,Supported,0.9970479607582092,2192.12
+C. Contextual Query Reformulation + Fine-Tuned NLI,TEST_178,English,Uncertain,Supported,0.9046218395233154,2406.7
+C. Contextual Query Reformulation + Fine-Tuned NLI,TEST_179,English,Uncertain,Supported,0.6055550575256348,3608.63
+C. Contextual Query Reformulation + Fine-Tuned NLI,TEST_187,English,Supported,Supported,0.9983043670654297,8625.4
+C. Contextual Query Reformulation + Fine-Tuned NLI,TEST_188,English,Supported,Supported,0.9956849813461304,5911.06
+C. Contextual Query Reformulation + Fine-Tuned NLI,TEST_190,English,Supported,Supported,0.9901295304298401,2189.21
+C. Contextual Query Reformulation + Fine-Tuned NLI,TEST_192,English,Supported,Supported,0.9813413619995117,24443.41
+C. Contextual Query Reformulation + Fine-Tuned NLI,TEST_193,English,Uncertain,Supported,0.9916511178016663,10379.06
+C. Contextual Query Reformulation + Fine-Tuned NLI,TEST_194,English,Uncertain,Supported,0.842905580997467,6269.25
+C. Contextual Query Reformulation + Fine-Tuned NLI,TEST_195,English,Uncertain,Supported,0.9474091529846191,10496.89
+C. Contextual Query Reformulation + Fine-Tuned NLI,TEST_196,English,Supported,Supported,0.9908323884010315,7788.79
+C. Contextual Query Reformulation + Fine-Tuned NLI,TEST_197,English,Supported,Supported,0.9974822402000427,8469.29
+C. Contextual Query Reformulation + Fine-Tuned NLI,TEST_198,English,Refuted,Supported,0.9688132405281067,6398.3
+C. Contextual Query Reformulation + Fine-Tuned NLI,TEST_200,English,Uncertain,Uncertain,0.9942629933357239,4587.68
+C. Contextual Query Reformulation + Fine-Tuned NLI,TEST_202,English,Supported,Supported,0.9917750358581543,4828.78
+C. Contextual Query Reformulation + Fine-Tuned NLI,TEST_203,English,Supported,Supported,0.9753196239471436,4853.12
+C. Contextual Query Reformulation + Fine-Tuned NLI,TEST_204,English,Refuted,Supported,0.4381226897239685,4173.19
+C. Contextual Query Reformulation + Fine-Tuned NLI,TEST_205,English,Uncertain,Supported,0.9663918614387512,4554.99
+C. Contextual Query Reformulation + Fine-Tuned NLI,TEST_206,English,Supported,Supported,0.9957975149154663,4525.45
+C. Contextual Query Reformulation + Fine-Tuned NLI,TEST_208,English,Supported,Supported,0.916965663433075,4145.74
+C. Contextual Query Reformulation + Fine-Tuned NLI,TEST_209,English,Refuted,Uncertain,0.9487634897232056,5163.58
+C. Contextual Query Reformulation + Fine-Tuned NLI,TEST_212,English,Refuted,Supported,0.9929143190383911,4867.94
+C. Contextual Query Reformulation + Fine-Tuned NLI,TEST_213,English,Uncertain,Supported,0.9710912704467773,5130.78
+C. Contextual Query Reformulation + Fine-Tuned NLI,TEST_214,English,Supported,Supported,0.9249933958053589,4840.41
+C. Contextual Query Reformulation + Fine-Tuned NLI,TEST_222,English,Refuted,Supported,0.987393856048584,4811.97
+C. Contextual Query Reformulation + Fine-Tuned NLI,TEST_223,English,Refuted,Supported,0.9783264398574829,4821.6
+C. Contextual Query Reformulation + Fine-Tuned NLI,TEST_228,Hinglish,Supported,Uncertain,0.8861804604530334,4858.84
+C. Contextual Query Reformulation + Fine-Tuned NLI,TEST_229,Hinglish,Refuted,Refuted,0.9915646314620972,6014.95
+C. Contextual Query Reformulation + Fine-Tuned NLI,TEST_230,Hinglish,Uncertain,Uncertain,0.9297784566879272,4525.15
+C. Contextual Query Reformulation + Fine-Tuned NLI,TEST_235,Hinglish,Uncertain,Supported,0.40106239914894104,4885.54
+C. Contextual Query Reformulation + Fine-Tuned NLI,TEST_238,Hinglish,Refuted,Uncertain,0.67741858959198,4524.95
+C. Contextual Query Reformulation + Fine-Tuned NLI,TEST_241,Hinglish,Refuted,Uncertain,0.9513970017433167,4543.85
+C. Contextual Query Reformulation + Fine-Tuned NLI,TEST_243,Hinglish,Uncertain,Refuted,0.942812979221344,4879.82
+C. Contextual Query Reformulation + Fine-Tuned NLI,TEST_244,Hinglish,Refuted,Supported,0.8649072051048279,4510.87
+C. Contextual Query Reformulation + Fine-Tuned NLI,TEST_249,Hinglish,Refuted,Uncertain,0.9928663969039917,4520.31
+C. Contextual Query Reformulation + Fine-Tuned NLI,TEST_250,Hinglish,Refuted,Refuted,0.8334032297134399,4162.09
+C. Contextual Query Reformulation + Fine-Tuned NLI,TEST_255,Hinglish,Refuted,Supported,0.7861174941062927,4837.44
+C. Contextual Query Reformulation + Fine-Tuned NLI,TEST_257,Hinglish,Refuted,Uncertain,0.9370471239089966,5194.38
+C. Contextual Query Reformulation + Fine-Tuned NLI,TEST_259,Hinglish,Refuted,Refuted,0.44066691398620605,5167.75
+C. Contextual Query Reformulation + Fine-Tuned NLI,TEST_260,Hinglish,Refuted,Refuted,0.6372654438018799,4833.69
+C. Contextual Query Reformulation + Fine-Tuned NLI,TEST_261,Hinglish,Supported,Supported,0.9503020644187927,4170.1
+C. Contextual Query Reformulation + Fine-Tuned NLI,TEST_262,Hinglish,Uncertain,Refuted,0.7729657888412476,4179.08
+C. Contextual Query Reformulation + Fine-Tuned NLI,TEST_266,Hinglish,Uncertain,Uncertain,0.8994557857513428,4505.41
+C. Contextual Query Reformulation + Fine-Tuned NLI,TEST_267,Hinglish,Refuted,Refuted,0.42824816703796387,4840.69
+C. Contextual Query Reformulation + Fine-Tuned NLI,TEST_270,Hinglish,Supported,Uncertain,0.6898909211158752,5188.44
+C. Contextual Query Reformulation + Fine-Tuned NLI,TEST_271,Hinglish,Refuted,Uncertain,0.65434730052948,4814.8
+C. Contextual Query Reformulation + Fine-Tuned NLI,TEST_276,Hinglish,Uncertain,Uncertain,0.9710582494735718,4513.92
+C. Contextual Query Reformulation + Fine-Tuned NLI,TEST_277,Hinglish,Refuted,Uncertain,0.9922423362731934,4800.96
+C. Contextual Query Reformulation + Fine-Tuned NLI,TEST_282,Hinglish,Refuted,Uncertain,0.9960991144180298,4809.21
+C. Contextual Query Reformulation + Fine-Tuned NLI,TEST_283,Hinglish,Uncertain,Supported,0.7721763253211975,4494.02
+C. Contextual Query Reformulation + Fine-Tuned NLI,TEST_287,Hinglish,Supported,Uncertain,0.9692758917808533,4492.73
+C. Contextual Query Reformulation + Fine-Tuned NLI,TEST_288,Hinglish,Uncertain,Uncertain,0.8193638920783997,4178.21
+C. Contextual Query Reformulation + Fine-Tuned NLI,TEST_289,Hinglish,Refuted,Uncertain,0.8883002996444702,4891.08
+C. Contextual Query Reformulation + Fine-Tuned NLI,TEST_293,Hinglish,Refuted,Uncertain,0.9591168761253357,4482.14
+C. Contextual Query Reformulation + Fine-Tuned NLI,TEST_294,Hinglish,Refuted,Uncertain,0.6137703657150269,4852.13
+C. Contextual Query Reformulation + Fine-Tuned NLI,TEST_295,Hinglish,Refuted,Uncertain,0.8516986966133118,4479.22
+C. Contextual Query Reformulation + Fine-Tuned NLI,TEST_296,Hinglish,Uncertain,Refuted,0.6916358470916748,4820.57
+C. Contextual Query Reformulation + Fine-Tuned NLI,TEST_300,Hinglish,Refuted,Refuted,0.8218870759010315,4481.53
+D. Full Contextual AI Pipeline + Evidence Reranking,TEST_003,English,Supported,Refuted,0.9134827256202698,22431.61
+D. Full Contextual AI Pipeline + Evidence Reranking,TEST_004,English,Refuted,Refuted,0.9798595309257507,3180.82
+D. Full Contextual AI Pipeline + Evidence Reranking,TEST_005,English,Supported,Supported,0.985393762588501,25991.21
+D. Full Contextual AI Pipeline + Evidence Reranking,TEST_006,English,Uncertain,Refuted,0.9958089590072632,8153.85
+D. Full Contextual AI Pipeline + Evidence Reranking,TEST_007,English,Refuted,Supported,0.8312312364578247,4740.43
+D. Full Contextual AI Pipeline + Evidence Reranking,TEST_009,English,Refuted,Refuted,0.9856799840927124,4588.7
+D. Full Contextual AI Pipeline + Evidence Reranking,TEST_010,English,Supported,Supported,0.9981774091720581,2723.23
+D. Full Contextual AI Pipeline + Evidence Reranking,TEST_011,English,Refuted,Refuted,0.9852801561355591,2551.26
+D. Full Contextual AI Pipeline + Evidence Reranking,TEST_012,English,Supported,Refuted,0.9187709093093872,2889.94
+D. Full Contextual AI Pipeline + Evidence Reranking,TEST_016,Hindi,Refuted,Uncertain,0.9859052300453186,3152.98
+D. Full Contextual AI Pipeline + Evidence Reranking,TEST_020,Hindi,Refuted,Refuted,0.9352390766143799,3053.98
+D. Full Contextual AI Pipeline + Evidence Reranking,TEST_021,Hinglish,Refuted,Refuted,0.9309983849525452,31107.5
+D. Full Contextual AI Pipeline + Evidence Reranking,TEST_023,Hinglish,Supported,Supported,0.9908486604690552,48092.98
+D. Full Contextual AI Pipeline + Evidence Reranking,TEST_024,Hinglish,Refuted,Refuted,0.9352390766143799,2184.38
+D. Full Contextual AI Pipeline + Evidence Reranking,TEST_025,Hinglish,Supported,Supported,0.9912665486335754,10120.89
+D. Full Contextual AI Pipeline + Evidence Reranking,TEST_029,English,Non-Health,Non-Health,1.0,19.74
+D. Full Contextual AI Pipeline + Evidence Reranking,TEST_033,English,Non-Health,Non-Health,1.0,2234.52
+D. Full Contextual AI Pipeline + Evidence Reranking,TEST_035,English,Non-Health,Non-Health,1.0,1663.32
+D. Full Contextual AI Pipeline + Evidence Reranking,TEST_036,English,No Relevant Evidence,Refuted,0.38757118582725525,31254.92
+D. Full Contextual AI Pipeline + Evidence Reranking,TEST_037,English,Refuted,Refuted,0.6493228077888489,10602.28
+D. Full Contextual AI Pipeline + Evidence Reranking,TEST_039,English,Uncertain,Uncertain,0.9703473448753357,26512.44
+D. Full Contextual AI Pipeline + Evidence Reranking,TEST_040,English,No Relevant Evidence,Refuted,0.9361966252326965,21327.62
+D. Full Contextual AI Pipeline + Evidence Reranking,TEST_041,Hindi,Uncertain,Uncertain,0.9925881028175354,26835.24
+D. Full Contextual AI Pipeline + Evidence Reranking,TEST_043,Hindi,Uncertain,Non-Health,1.0,20.45
+D. Full Contextual AI Pipeline + Evidence Reranking,TEST_045,Hindi,Refuted,Uncertain,0.7044955492019653,3343.97
+D. Full Contextual AI Pipeline + Evidence Reranking,TEST_046,Hindi,Supported,Refuted,0.9628458023071289,3277.38
+D. Full Contextual AI Pipeline + Evidence Reranking,TEST_049,Hindi,Supported,Uncertain,0.9194009900093079,5940.68
+D. Full Contextual AI Pipeline + Evidence Reranking,TEST_053,Hindi,Refuted,Supported,0.8361448049545288,40891.61
+D. Full Contextual AI Pipeline + Evidence Reranking,TEST_054,Hindi,Uncertain,Supported,0.7664408683776855,26436.86
+D. Full Contextual AI Pipeline + Evidence Reranking,TEST_056,Hindi,Uncertain,Supported,0.9795382618904114,2965.64
+D. Full Contextual AI Pipeline + Evidence Reranking,TEST_057,Hindi,Refuted,Supported,0.9888517260551453,5386.03
+D. Full Contextual AI Pipeline + Evidence Reranking,TEST_058,Hindi,Refuted,Uncertain,0.8435434699058533,9871.47
+D. Full Contextual AI Pipeline + Evidence Reranking,TEST_060,Hindi,Refuted,Uncertain,0.6410885453224182,31371.43
+D. Full Contextual AI Pipeline + Evidence Reranking,TEST_062,Hindi,Refuted,Supported,0.5820072889328003,14781.01
+D. Full Contextual AI Pipeline + Evidence Reranking,TEST_063,Hindi,Supported,Uncertain,0.8827913999557495,7252.34
+D. Full Contextual AI Pipeline + Evidence Reranking,TEST_064,Hindi,Supported,Refuted,0.41785627603530884,25478.07
+D. Full Contextual AI Pipeline + Evidence Reranking,TEST_069,Hindi,Uncertain,Refuted,0.5033679604530334,25407.79
+D. Full Contextual AI Pipeline + Evidence Reranking,TEST_072,Hindi,Refuted,Uncertain,0.9113681316375732,5226.97
+D. Full Contextual AI Pipeline + Evidence Reranking,TEST_074,Hindi,Refuted,Uncertain,0.9951238036155701,24710.41
+D. Full Contextual AI Pipeline + Evidence Reranking,TEST_075,Hindi,Uncertain,Supported,0.9850607514381409,12902.22
+D. Full Contextual AI Pipeline + Evidence Reranking,TEST_080,Hindi,Supported,Supported,0.8163402080535889,5235.85
+D. Full Contextual AI Pipeline + Evidence Reranking,TEST_081,Hindi,Uncertain,Uncertain,0.9489895105361938,11874.83
+D. Full Contextual AI Pipeline + Evidence Reranking,TEST_082,Hindi,Refuted,Supported,0.8874803185462952,8596.53
+D. Full Contextual AI Pipeline + Evidence Reranking,TEST_084,Hindi,Supported,Non-Health,1.0,2244.56
+D. Full Contextual AI Pipeline + Evidence Reranking,TEST_085,Hindi,Refuted,Refuted,0.5468273758888245,45507.32
+D. Full Contextual AI Pipeline + Evidence Reranking,TEST_087,Hindi,Refuted,Supported,0.3853450417518616,4523.54
+D. Full Contextual AI Pipeline + Evidence Reranking,TEST_088,Hindi,Refuted,Uncertain,0.9924584031105042,4407.88
+D. Full Contextual AI Pipeline + Evidence Reranking,TEST_091,Hindi,Refuted,Uncertain,0.9857185482978821,23673.64
+D. Full Contextual AI Pipeline + Evidence Reranking,TEST_092,Hindi,Supported,Uncertain,0.8706444501876831,40837.06
+D. Full Contextual AI Pipeline + Evidence Reranking,TEST_094,Hindi,Refuted,Uncertain,0.796558678150177,9742.22
+D. Full Contextual AI Pipeline + Evidence Reranking,TEST_095,Hindi,Refuted,Non-Health,1.0,44570.41
+D. Full Contextual AI Pipeline + Evidence Reranking,TEST_096,Hindi,Refuted,Uncertain,0.8785960078239441,10740.58
+D. Full Contextual AI Pipeline + Evidence Reranking,TEST_097,Hindi,Refuted,Supported,0.9687147736549377,14613.95
+D. Full Contextual AI Pipeline + Evidence Reranking,TEST_109,Hindi,Supported,Uncertain,0.9782779216766357,33722.67
+D. Full Contextual AI Pipeline + Evidence Reranking,TEST_114,Hindi,Refuted,Uncertain,0.9759892225265503,9964.19
+D. Full Contextual AI Pipeline + Evidence Reranking,TEST_116,Hindi,Uncertain,Uncertain,0.9825022220611572,13027.44
+D. Full Contextual AI Pipeline + Evidence Reranking,TEST_117,Hindi,Refuted,Uncertain,0.6651033759117126,50979.84
+D. Full Contextual AI Pipeline + Evidence Reranking,TEST_119,Hindi,Refuted,Uncertain,0.8537077903747559,18176.0
+D. Full Contextual AI Pipeline + Evidence Reranking,TEST_120,Hindi,Refuted,Uncertain,0.6268455982208252,30457.09
+D. Full Contextual AI Pipeline + Evidence Reranking,TEST_121,Hindi,Supported,Uncertain,0.4232552647590637,11434.14
+D. Full Contextual AI Pipeline + Evidence Reranking,TEST_122,Hindi,Refuted,Refuted,0.5777274370193481,14374.94
+D. Full Contextual AI Pipeline + Evidence Reranking,TEST_123,Hindi,Refuted,Uncertain,0.9638168811798096,9489.59
+D. Full Contextual AI Pipeline + Evidence Reranking,TEST_125,Hindi,Uncertain,Uncertain,0.9042266011238098,9451.36
+D. Full Contextual AI Pipeline + Evidence Reranking,TEST_126,Hindi,Refuted,Refuted,0.997999370098114,8768.05
+D. Full Contextual AI Pipeline + Evidence Reranking,TEST_127,Hindi,Supported,Uncertain,0.9947457313537598,22282.59
+D. Full Contextual AI Pipeline + Evidence Reranking,TEST_130,Hindi,Uncertain,Supported,0.9071379899978638,13071.64
+D. Full Contextual AI Pipeline + Evidence Reranking,TEST_135,Hindi,Uncertain,Uncertain,0.8624404668807983,11003.88
+D. Full Contextual AI Pipeline + Evidence Reranking,TEST_136,Hinglish,Refuted,Refuted,0.9424751996994019,9228.46
+D. Full Contextual AI Pipeline + Evidence Reranking,TEST_139,Hinglish,Uncertain,Refuted,0.8287003636360168,5028.01
+D. Full Contextual AI Pipeline + Evidence Reranking,TEST_141,Hinglish,Refuted,Refuted,0.966366708278656,3075.57
+D. Full Contextual AI Pipeline + Evidence Reranking,TEST_142,Hinglish,Supported,Uncertain,0.9933719635009766,5653.19
+D. Full Contextual AI Pipeline + Evidence Reranking,TEST_143,Hinglish,Uncertain,Uncertain,0.6738488078117371,31265.55
+D. Full Contextual AI Pipeline + Evidence Reranking,TEST_144,Hinglish,Supported,Uncertain,0.9882291555404663,2929.54
+D. Full Contextual AI Pipeline + Evidence Reranking,TEST_145,Hinglish,Uncertain,Refuted,0.8628960847854614,5326.37
+D. Full Contextual AI Pipeline + Evidence Reranking,TEST_146,Hinglish,Supported,Refuted,0.9710360765457153,9339.81
+D. Full Contextual AI Pipeline + Evidence Reranking,TEST_148,Hinglish,Refuted,Uncertain,0.9773358106613159,15904.29
+D. Full Contextual AI Pipeline + Evidence Reranking,TEST_149,Hinglish,Supported,Refuted,0.9311109185218811,35656.97
+D. Full Contextual AI Pipeline + Evidence Reranking,TEST_150,Hinglish,Supported,Refuted,0.9926546812057495,18763.02
+D. Full Contextual AI Pipeline + Evidence Reranking,TEST_151,Hinglish,Refuted,Refuted,0.9949201941490173,29942.74
+D. Full Contextual AI Pipeline + Evidence Reranking,TEST_152,Hinglish,Supported,Supported,0.6914348602294922,30133.22
+D. Full Contextual AI Pipeline + Evidence Reranking,TEST_153,Hinglish,Refuted,Supported,0.9082044959068298,32699.7
+D. Full Contextual AI Pipeline + Evidence Reranking,TEST_154,Hinglish,Supported,Refuted,0.9693709015846252,12460.94
+D. Full Contextual AI Pipeline + Evidence Reranking,TEST_155,Hinglish,Supported,Supported,0.9818710088729858,31315.52
+D. Full Contextual AI Pipeline + Evidence Reranking,TEST_159,English,Refuted,Supported,0.9915477633476257,13513.17
+D. Full Contextual AI Pipeline + Evidence Reranking,TEST_160,English,Supported,Supported,0.9966631531715393,4656.71
+D. Full Contextual AI Pipeline + Evidence Reranking,TEST_165,English,Refuted,Refuted,0.9835530519485474,26392.8
+D. Full Contextual AI Pipeline + Evidence Reranking,TEST_169,English,Uncertain,Supported,0.9964369535446167,18869.07
+D. Full Contextual AI Pipeline + Evidence Reranking,TEST_171,English,Supported,Refuted,0.9866932034492493,5863.64
+D. Full Contextual AI Pipeline + Evidence Reranking,TEST_172,English,Supported,Uncertain,0.62737637758255,24072.09
+D. Full Contextual AI Pipeline + Evidence Reranking,TEST_173,English,Supported,Supported,0.9827452301979065,32757.35
+D. Full Contextual AI Pipeline + Evidence Reranking,TEST_174,English,Supported,Supported,0.9938977360725403,51784.63
+D. Full Contextual AI Pipeline + Evidence Reranking,TEST_175,English,Supported,Supported,0.9824228286743164,34356.52
+D. Full Contextual AI Pipeline + Evidence Reranking,TEST_176,English,Supported,Supported,0.9970812201499939,15052.79
+D. Full Contextual AI Pipeline + Evidence Reranking,TEST_177,English,Refuted,Supported,0.9970479607582092,8896.01
+D. Full Contextual AI Pipeline + Evidence Reranking,TEST_178,English,Uncertain,Supported,0.9046218395233154,14777.05
+D. Full Contextual AI Pipeline + Evidence Reranking,TEST_179,English,Uncertain,Supported,0.9159833192825317,8546.57
+D. Full Contextual AI Pipeline + Evidence Reranking,TEST_187,English,Supported,Supported,0.9983043670654297,11656.47
+D. Full Contextual AI Pipeline + Evidence Reranking,TEST_188,English,Supported,Supported,0.9956849813461304,8581.31
+D. Full Contextual AI Pipeline + Evidence Reranking,TEST_190,English,Supported,Supported,0.9787752628326416,4516.03
+D. Full Contextual AI Pipeline + Evidence Reranking,TEST_192,English,Supported,Supported,0.9813413619995117,43980.48
+D. Full Contextual AI Pipeline + Evidence Reranking,TEST_193,English,Uncertain,Supported,0.9916511178016663,15363.74
+D. Full Contextual AI Pipeline + Evidence Reranking,TEST_194,English,Uncertain,Supported,0.6503270864486694,23877.07
+D. Full Contextual AI Pipeline + Evidence Reranking,TEST_195,English,Uncertain,Supported,0.9474091529846191,24541.13
+D. Full Contextual AI Pipeline + Evidence Reranking,TEST_196,English,Supported,Supported,0.9908323884010315,11221.06
+D. Full Contextual AI Pipeline + Evidence Reranking,TEST_197,English,Supported,Supported,0.9971659779548645,24269.59
+D. Full Contextual AI Pipeline + Evidence Reranking,TEST_198,English,Refuted,Supported,0.9688132405281067,8876.57
+D. Full Contextual AI Pipeline + Evidence Reranking,TEST_200,English,Uncertain,Uncertain,0.9942629933357239,8872.75
+D. Full Contextual AI Pipeline + Evidence Reranking,TEST_202,English,Supported,Supported,0.9917750358581543,8752.7
+D. Full Contextual AI Pipeline + Evidence Reranking,TEST_203,English,Supported,Supported,0.9753196239471436,8802.55
+D. Full Contextual AI Pipeline + Evidence Reranking,TEST_204,English,Refuted,Supported,0.4381226897239685,8443.54
+D. Full Contextual AI Pipeline + Evidence Reranking,TEST_205,English,Uncertain,Supported,0.9663918614387512,8189.7
+D. Full Contextual AI Pipeline + Evidence Reranking,TEST_206,English,Supported,Supported,0.9957975149154663,8481.86
+D. Full Contextual AI Pipeline + Evidence Reranking,TEST_208,English,Supported,Supported,0.916965663433075,7774.84
+D. Full Contextual AI Pipeline + Evidence Reranking,TEST_209,English,Refuted,Uncertain,0.9487634897232056,9101.19
+D. Full Contextual AI Pipeline + Evidence Reranking,TEST_212,English,Refuted,Supported,0.9929143190383911,8838.75
+D. Full Contextual AI Pipeline + Evidence Reranking,TEST_213,English,Uncertain,Supported,0.9710912704467773,9754.17
+D. Full Contextual AI Pipeline + Evidence Reranking,TEST_214,English,Supported,Supported,0.9249933958053589,9105.29
+D. Full Contextual AI Pipeline + Evidence Reranking,TEST_222,English,Refuted,Supported,0.987393856048584,9374.37
+D. Full Contextual AI Pipeline + Evidence Reranking,TEST_223,English,Refuted,Supported,0.9783264398574829,8385.15
+D. Full Contextual AI Pipeline + Evidence Reranking,TEST_228,Hinglish,Supported,Uncertain,0.8861804604530334,9130.22
+D. Full Contextual AI Pipeline + Evidence Reranking,TEST_229,Hinglish,Refuted,Refuted,0.9915646314620972,10601.11
+D. Full Contextual AI Pipeline + Evidence Reranking,TEST_230,Hinglish,Uncertain,Uncertain,0.9891878962516785,8702.58
+D. Full Contextual AI Pipeline + Evidence Reranking,TEST_235,Hinglish,Uncertain,Supported,0.40106239914894104,9182.88
+D. Full Contextual AI Pipeline + Evidence Reranking,TEST_238,Hinglish,Refuted,Uncertain,0.67741858959198,8142.19
+D. Full Contextual AI Pipeline + Evidence Reranking,TEST_241,Hinglish,Refuted,Uncertain,0.9513970017433167,8515.25
+D. Full Contextual AI Pipeline + Evidence Reranking,TEST_243,Hinglish,Uncertain,Refuted,0.942812979221344,8812.78
+D. Full Contextual AI Pipeline + Evidence Reranking,TEST_244,Hinglish,Refuted,Supported,0.8649072051048279,8103.29
+D. Full Contextual AI Pipeline + Evidence Reranking,TEST_249,Hinglish,Refuted,Uncertain,0.9928663969039917,8780.54
+D. Full Contextual AI Pipeline + Evidence Reranking,TEST_250,Hinglish,Refuted,Refuted,0.8334032297134399,8381.54
+D. Full Contextual AI Pipeline + Evidence Reranking,TEST_255,Hinglish,Refuted,Supported,0.7861174941062927,8802.11
+D. Full Contextual AI Pipeline + Evidence Reranking,TEST_257,Hinglish,Refuted,Uncertain,0.9370471239089966,9470.01
+D. Full Contextual AI Pipeline + Evidence Reranking,TEST_259,Hinglish,Refuted,Refuted,0.44066691398620605,8768.94
+D. Full Contextual AI Pipeline + Evidence Reranking,TEST_260,Hinglish,Refuted,Refuted,0.6372654438018799,9066.93
+D. Full Contextual AI Pipeline + Evidence Reranking,TEST_261,Hinglish,Supported,Supported,0.9503020644187927,8424.59
+D. Full Contextual AI Pipeline + Evidence Reranking,TEST_262,Hinglish,Uncertain,Refuted,0.7729657888412476,8116.71
+D. Full Contextual AI Pipeline + Evidence Reranking,TEST_266,Hinglish,Uncertain,Uncertain,0.8994557857513428,8765.45
+D. Full Contextual AI Pipeline + Evidence Reranking,TEST_267,Hinglish,Refuted,Refuted,0.42824816703796387,9119.19
+D. Full Contextual AI Pipeline + Evidence Reranking,TEST_270,Hinglish,Supported,Uncertain,0.6898909211158752,9185.83
+D. Full Contextual AI Pipeline + Evidence Reranking,TEST_271,Hinglish,Refuted,Uncertain,0.65434730052948,9064.34
+D. Full Contextual AI Pipeline + Evidence Reranking,TEST_276,Hinglish,Uncertain,Uncertain,0.9710582494735718,8489.99
+D. Full Contextual AI Pipeline + Evidence Reranking,TEST_277,Hinglish,Refuted,Uncertain,0.9922423362731934,9086.02
+D. Full Contextual AI Pipeline + Evidence Reranking,TEST_282,Hinglish,Refuted,Uncertain,0.9960991144180298,9034.33
+D. Full Contextual AI Pipeline + Evidence Reranking,TEST_283,Hinglish,Uncertain,Supported,0.7721763253211975,8717.77
+D. Full Contextual AI Pipeline + Evidence Reranking,TEST_287,Hinglish,Supported,Uncertain,0.9692758917808533,8747.03
+D. Full Contextual AI Pipeline + Evidence Reranking,TEST_288,Hinglish,Uncertain,Uncertain,0.8193638920783997,8378.67
+D. Full Contextual AI Pipeline + Evidence Reranking,TEST_289,Hinglish,Refuted,Uncertain,0.8883002996444702,8784.61
+D. Full Contextual AI Pipeline + Evidence Reranking,TEST_293,Hinglish,Refuted,Uncertain,0.9591168761253357,8410.68
+D. Full Contextual AI Pipeline + Evidence Reranking,TEST_294,Hinglish,Refuted,Uncertain,0.6137703657150269,9403.11
+D. Full Contextual AI Pipeline + Evidence Reranking,TEST_295,Hinglish,Refuted,Uncertain,0.8516986966133118,8379.68
+D. Full Contextual AI Pipeline + Evidence Reranking,TEST_296,Hinglish,Uncertain,Refuted,0.6916358470916748,8765.87
+D. Full Contextual AI Pipeline + Evidence Reranking,TEST_300,Hinglish,Refuted,Refuted,0.8218870759010315,8747.25

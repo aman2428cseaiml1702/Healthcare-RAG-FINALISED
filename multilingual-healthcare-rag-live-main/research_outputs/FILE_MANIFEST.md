@@ -1,0 +1,40 @@
+# Deliverable File Manifest
+
+| file                                          | relative_path                                                             |   bytes |
+|:----------------------------------------------|:--------------------------------------------------------------------------|--------:|
+| IEEE_Healthcare_Misinformation_Manuscript.pdf | research_outputs\IEEE_Healthcare_Misinformation_Manuscript.pdf            | 1232213 |
+| IEEE_Healthcare_Misinformation_Manuscript.tex | research_outputs\IEEE_Healthcare_Misinformation_Manuscript.tex            |    5781 |
+| VERIFIED_REFERENCES.bib                       | research_outputs\VERIFIED_REFERENCES.bib                                  |    9315 |
+| FINAL_RESEARCH_FINDINGS.md                    | research_outputs\FINAL_RESEARCH_FINDINGS.md                               |    9754 |
+| CONTEXT_AWARE_RAG_FINDINGS.md                 | research_outputs\CONTEXT_AWARE_RAG_FINDINGS.md                            |     872 |
+| LIVE_RAG_RESEARCH_FINDINGS.md                 | research_outputs\LIVE_RAG_RESEARCH_FINDINGS.md                            |    2187 |
+| IEEE_PUBLICATION_READINESS_REPORT.md          | research_outputs\IEEE_PUBLICATION_READINESS_REPORT.md                     |    1214 |
+| REPRODUCIBILITY_REPORT.md                     | research_outputs\REPRODUCIBILITY_REPORT.md                                |    1186 |
+| DATASET_PROVENANCE_REPORT.md                  | research_outputs\DATASET_PROVENANCE_REPORT.md                             |    2675 |
+| METRIC_VERIFICATION_REPORT.md                 | research_outputs\METRIC_VERIFICATION_REPORT.md                            |    1949 |
+| EXPERIMENT_EXECUTION_REPORT.md                | research_outputs\EXPERIMENT_EXECUTION_REPORT.md                           |     547 |
+| ANNOTATION_GUIDELINES.md                      | research_outputs\ANNOTATION_GUIDELINES.md                                 |    1526 |
+| PENDING_TASKS.md                              | research_outputs\PENDING_TASKS.md                                         |     671 |
+| README.md                                     | research_outputs\README.md                                                |     177 |
+| HUMAN_ANNOTATION_WORKSHEET.csv                | research_outputs\annotations\HUMAN_ANNOTATION_WORKSHEET.csv               |   27844 |
+| VERIFIED_EXPERIMENTAL_RESULTS.csv             | research_outputs\results\VERIFIED_EXPERIMENTAL_RESULTS.csv                |    1641 |
+| INDEPENDENT_TEST_PREDICTIONS.csv              | research_outputs\results\INDEPENDENT_TEST_PREDICTIONS.csv                 |   96593 |
+| EXPLORATORY_TEST_PREDICTIONS_FINAL.csv        | research_outputs\results\EXPLORATORY_TEST_PREDICTIONS_FINAL.csv           |   70293 |
+| LIVE_RAG_COMPARISON.csv                       | research_outputs\results\LIVE_RAG_COMPARISON.csv                          |     384 |
+| FINAL_ABLATION_RESULTS.csv                    | research_outputs\results\FINAL_ABLATION_RESULTS.csv                       |     668 |
+| STATISTICAL_VALIDATION.csv                    | research_outputs\results\STATISTICAL_VALIDATION.csv                       |    1194 |
+| ROBUSTNESS_RESULTS.csv                        | research_outputs\results\ROBUSTNESS_RESULTS.csv                           |    1774 |
+| CALIBRATION_RESULTS.csv                       | research_outputs\results\CALIBRATION_RESULTS.csv                          |     677 |
+| API_LATENCY_AND_COST.csv                      | research_outputs\results\API_LATENCY_AND_COST.csv                         |     250 |
+| LANGUAGE_WISE_RESULTS.csv                     | research_outputs\results\LANGUAGE_WISE_RESULTS.csv                        |    2257 |
+| RETRIEVAL_EFFECTIVENESS.csv                   | research_outputs\results\RETRIEVAL_EFFECTIVENESS.csv                      |     267 |
+| fig10_error_taxonomy.pdf                      | research_outputs\ieee_figures\pdf\fig10_error_taxonomy.pdf                |   37928 |
+| fig1_ieee_architecture.pdf                    | research_outputs\ieee_figures\pdf\fig1_ieee_architecture.pdf              |   51671 |
+| fig2_methodology_pipeline.pdf                 | research_outputs\ieee_figures\pdf\fig2_methodology_pipeline.pdf           |   39910 |
+| fig3_dataset_and_language_dist.pdf            | research_outputs\ieee_figures\pdf\fig3_dataset_and_language_dist.pdf      |   36404 |
+| fig4_main_model_comparison.pdf                | research_outputs\ieee_figures\pdf\fig4_main_model_comparison.pdf          |   35258 |
+| fig5_language_wise_performance.pdf            | research_outputs\ieee_figures\pdf\fig5_language_wise_performance.pdf      |   32819 |
+| fig6_live_rag_comparison.pdf                  | research_outputs\ieee_figures\pdf\fig6_live_rag_comparison.pdf            |   34162 |
+| fig7_confusion_matrix_final.pdf               | research_outputs\ieee_figures\pdf\fig7_confusion_matrix_final.pdf         |   32332 |
+| fig8_ablation_and_robustness.pdf              | research_outputs\ieee_figures\pdf\fig8_ablation_and_robustness.pdf        |   42470 |
+| fig9_statistical_ci_and_calibration.pdf       | research_outputs\ieee_figures\pdf\fig9_statistical_ci_and_calibration.pdf |   37763 |

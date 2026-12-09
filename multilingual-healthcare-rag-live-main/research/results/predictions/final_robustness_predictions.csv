@@ -1,0 +1,31 @@
+claim_id,category,ptype,language,claim,ground_truth,predicted
+R_01,Paraphrase (EN),Meaning-Preserving,English,Cigarette smoking leads to lung cancer,Supported,Supported
+R_02,Paraphrase (EN),Meaning-Preserving,English,Childhood vaccines do not trigger autism,Refuted,Supported
+R_03,Paraphrase (EN),Meaning-Preserving,English,Acetaminophen lowers high fever,Supported,Refuted
+R_04,Paraphrase (EN),Meaning-Preserving,English,Antibacterial drugs cure viral common colds,Refuted,Supported
+R_05,Paraphrase (EN),Meaning-Preserving,English,Regular physical activity lowers heart disease risk,Supported,Supported
+R_06,Paraphrase (EN),Meaning-Preserving,English,Consuming bleach treats coronavirus infection,Refuted,Supported
+R_07,Typos (EN),Meaning-Preserving,English,Smokng causess lng cancr,Supported,Supported
+R_08,Typos (EN),Meaning-Preserving,English,Paracetmol redces fevr,Supported,Uncertain
+R_09,Typos (EN),Meaning-Preserving,English,Vaccins caus autsm in childrn,Refuted,Refuted
+R_10,Typos (EN),Meaning-Preserving,English,Antibiotcs cure comon cld,Refuted,Uncertain
+R_11,Typos (EN),Meaning-Preserving,English,Asprin redces hart attck rsk,Supported,Uncertain
+R_12,Typos (EN),Meaning-Preserving,English,Blech cures covid19,Refuted,Refuted
+R_13,Hinglish Phonetic,Meaning-Preserving,Hinglish,Haldi dudh cancer ko thk krta h,Refuted,Uncertain
+R_14,Hinglish Phonetic,Meaning-Preserving,Hinglish,Antibiotic sardi ko theek krte hn,Refuted,Uncertain
+R_15,Hinglish Phonetic,Meaning-Preserving,Hinglish,Cheeni khane se madhumeh hota h,Supported,Supported
+R_16,Hinglish Phonetic,Meaning-Preserving,Hinglish,Vyayam krne se dil ki bimari kam hoti h,Supported,Uncertain
+R_17,Hinglish Phonetic,Meaning-Preserving,Hinglish,Bukhaar me paracetamol dawai leni chahiye,Supported,Uncertain
+R_18,Hinglish Phonetic,Meaning-Preserving,Hinglish,Teeka lagwane se autism hota h,Refuted,Uncertain
+R_19,Hindi Paraphrase,Meaning-Preserving,Hindi,तम्बाकू पीने से फेफड़ों का कैंसर होता है,Supported,Refuted
+R_20,Hindi Paraphrase,Meaning-Preserving,Hindi,हल्दी वाला दूध कैंसर को ठीक नहीं करता है,Supported,Refuted
+R_21,Hindi Paraphrase,Meaning-Preserving,Hindi,कोविड टीकाकरण सुरक्षित और प्रभावी है,Supported,Supported
+R_22,Hindi Paraphrase,Meaning-Preserving,Hindi,एंटीबायोटिक दवाएं वायरल जुकाम ठीक करती हैं,Refuted,Supported
+R_23,Negation (EN),Meaning-Changing,English,Smoking does not cause lung cancer,Refuted,Refuted
+R_24,Negation (EN),Meaning-Changing,English,Vaccines do not cause autism in children,Supported,Supported
+R_25,Negation (EN),Meaning-Changing,English,Paracetamol does not reduce fever,Refuted,Supported
+R_26,Negation (EN),Meaning-Changing,English,Antibiotics are not effective against the common cold,Supported,Refuted
+R_27,Negation (EN),Meaning-Changing,English,Bleach cannot cure COVID-19,Supported,Supported
+R_28,Negation (EN),Meaning-Changing,English,Masks do not help reduce COVID-19 transmission,Refuted,Supported
+R_29,Non-Medical,Out-of-Domain,English,India won the cricket match yesterday,Non-Health,Uncertain
+R_30,Non-Medical,Out-of-Domain,English,Stock market rose 500 points today,Non-Health,Non-Health

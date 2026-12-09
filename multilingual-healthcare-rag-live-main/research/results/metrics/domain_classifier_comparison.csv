@@ -1,0 +1,7 @@
+classifier,val_accuracy,val_macro_f1,test_accuracy,test_macro_precision,test_macro_recall,test_macro_f1,test_frr,test_tp,test_fn,test_fp,test_tn,test_acc_english,test_acc_hindi,test_acc_hinglish
+Legacy Keyword Classifier,0.5364,0.3846,0.4698,0.5407,0.7218,0.3826,0.5563,63,79,0,7,0.9375,0.2642,0.2292
+TF-IDF + LogisticRegression,0.7483,0.4525,0.6913,0.5278,0.6343,0.4798,0.3028,99,43,3,4,0.9375,0.5472,0.6042
+TF-IDF + LinearSVC,0.894,0.5274,0.7919,0.5151,0.5513,0.4982,0.1831,116,26,5,2,0.8958,0.6226,0.875
+MiniLM Semantic (tau=0.35),0.9735,0.7932,0.9329,0.685,0.829,0.732,0.0563,134,8,2,5,0.9583,0.8679,0.9792
+MiniLM Embedding + LogReg,0.7152,0.4762,0.6443,0.5583,0.8134,0.4898,0.3732,89,53,0,7,1.0,0.6226,0.3125
+Hybrid Keyword + MiniLM (tau=0.35),0.9735,0.7932,0.9329,0.685,0.829,0.732,0.0563,134,8,2,5,0.9583,0.8679,0.9792

@@ -1,0 +1,8 @@
+model,name,model_id,dimensions,prefixes,indexing,theoretical_vector_bytes
+model_1_minilm,Multilingual MiniLM (Proposed),sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2,384.0000,,"FAISS IndexFlatIP, float32",10281984.0000
+model_2_distiluse,DistilUSE v2,sentence-transformers/distiluse-base-multilingual-cased-v2,512.0000,,"FAISS IndexFlatIP, float32",13709312.0000
+model_3_mbert,Multilingual BERT,google-bert/bert-base-multilingual-cased,768.0000,,"FAISS IndexFlatIP, float32",20563968.0000
+model_4_labse,LaBSE,sentence-transformers/LaBSE,768.0000,,"FAISS IndexFlatIP, float32",20563968.0000
+model_5_e5_small,Multilingual E5 Small,intfloat/multilingual-e5-small,384.0000,query:  / passage:,"FAISS IndexFlatIP, float32",10281984.0000
+TF-IDF,Word and character TF-IDF,,,,Sparse document matrices,
+BM25,BM25Okapi,,,,"Token frequency tables, k1=1.5, b=0.75",

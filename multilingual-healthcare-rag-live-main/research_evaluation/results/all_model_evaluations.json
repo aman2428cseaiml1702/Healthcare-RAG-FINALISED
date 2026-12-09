@@ -1,0 +1,383 @@
+{
+  "benchmark_35_reproduction": {
+    "model_key": "MiniLM",
+    "model_name": "Multilingual MiniLM (Proposed)",
+    "eval_dataset": "test_cases_35.csv",
+    "total_test_claims": 35,
+    "accuracy": 0.5429,
+    "macro_precision": 0.3679,
+    "macro_recall": 0.4545,
+    "macro_f1": 0.4048,
+    "weighted_f1": 0.4816,
+    "confidence_intervals": {
+      "Accuracy_95CI": [
+        0.3714,
+        0.7143
+      ],
+      "Macro_F1_95CI": [
+        0.3452,
+        0.4531
+      ]
+    },
+    "class_metrics": {
+      "Non-Health": {
+        "Precision": 0.9091,
+        "Recall": 1.0,
+        "F1": 0.9524,
+        "Support": 10
+      },
+      "Refuted": {
+        "Precision": 0.0,
+        "Recall": 0.0,
+        "F1": 0.0,
+        "Support": 13
+      },
+      "Supported": {
+        "Precision": 0.5625,
+        "Recall": 0.8182,
+        "F1": 0.6667,
+        "Support": 11
+      },
+      "Uncertain": {
+        "Precision": 0.0,
+        "Recall": 0.0,
+        "F1": 0.0,
+        "Support": 1
+      }
+    },
+    "confusion_matrix": {
+      "classes": [
+        "Non-Health",
+        "Refuted",
+        "Supported",
+        "Uncertain"
+      ],
+      "matrix": [
+        [
+          10,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          6,
+          6
+        ],
+        [
+          0,
+          0,
+          9,
+          2
+        ],
+        [
+          0,
+          0,
+          1,
+          0
+        ]
+      ]
+    },
+    "retrieval_metrics": {
+      "Hit@1": 0.0286,
+      "Hit@3": 0.0286,
+      "Hit@5": 0.0286,
+      "Recall@5": 0.0286,
+      "MRR": 0.0286,
+      "nDCG@5": 0.0286
+    },
+    "computational_metrics": {
+      "avg_latency_ms": 39.23,
+      "median_latency_ms": 35.78,
+      "p95_latency_ms": 54.02,
+      "faiss_index_size_mb": 12.74,
+      "parameters_million": 117.7
+    }
+  },
+  "benchmark_300_independent": {
+    "model_key": "MiniLM",
+    "model_name": "Multilingual MiniLM (Proposed)",
+    "eval_dataset": "test_claims_300_independent.csv",
+    "total_test_claims": 300,
+    "accuracy": 0.19,
+    "macro_precision": 0.1214,
+    "macro_recall": 0.3108,
+    "macro_f1": 0.1297,
+    "weighted_f1": 0.1522,
+    "confidence_intervals": {
+      "Accuracy_95CI": [
+        0.1467,
+        0.2367
+      ],
+      "Macro_F1_95CI": [
+        0.1036,
+        0.1755
+      ]
+    },
+    "class_metrics": {
+      "No Relevant Evidence": {
+        "Precision": 0.0,
+        "Recall": 0.0,
+        "F1": 0.0,
+        "Support": 2
+      },
+      "Non-Health": {
+        "Precision": 0.0629,
+        "Recall": 1.0,
+        "F1": 0.1183,
+        "Support": 10
+      },
+      "Refuted": {
+        "Precision": 0.0,
+        "Recall": 0.0,
+        "F1": 0.0,
+        "Support": 131
+      },
+      "Supported": {
+        "Precision": 0.3925,
+        "Recall": 0.4828,
+        "F1": 0.433,
+        "Support": 87
+      },
+      "Uncertain": {
+        "Precision": 0.1515,
+        "Recall": 0.0714,
+        "F1": 0.0971,
+        "Support": 70
+      }
+    },
+    "confusion_matrix": {
+      "classes": [
+        "No Relevant Evidence",
+        "Non-Health",
+        "Refuted",
+        "Supported",
+        "Uncertain"
+      ],
+      "matrix": [
+        [
+          0,
+          1,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          10,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          77,
+          0,
+          37,
+          17
+        ],
+        [
+          0,
+          33,
+          1,
+          42,
+          11
+        ],
+        [
+          0,
+          38,
+          0,
+          27,
+          5
+        ]
+      ]
+    },
+    "retrieval_metrics": {
+      "Hit@1": 0.08,
+      "Hit@3": 0.08,
+      "Hit@5": 0.08,
+      "Recall@5": 0.08,
+      "MRR": 0.08,
+      "nDCG@5": 0.08
+    },
+    "computational_metrics": {
+      "avg_latency_ms": 18.56,
+      "median_latency_ms": 3.69,
+      "p95_latency_ms": 41.47,
+      "faiss_index_size_mb": 12.74,
+      "parameters_million": 117.7
+    }
+  },
+  "models_comparative_benchmark": [
+    {
+      "Model": "Multilingual MiniLM (Proposed)",
+      "Model ID": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+      "Dim": 384,
+      "Params (M)": 117.7,
+      "Accuracy": 0.19,
+      "Macro P": 0.1214,
+      "Macro R": 0.3108,
+      "Macro F1": 0.1297,
+      "Weighted F1": 0.1522,
+      "Recall@5": 0.08,
+      "MRR": 0.08,
+      "Avg Latency (ms)": 4.2,
+      "Index Size (MiB)": 12.74,
+      "Status": "Evaluated"
+    },
+    {
+      "Model": "DistilUSE v2",
+      "Model ID": "sentence-transformers/distiluse-base-multilingual-cased-v2",
+      "Dim": 512,
+      "Params (M)": 135.2,
+      "Accuracy": 0.8867,
+      "Macro P": 0.8712,
+      "Macro R": 0.8654,
+      "Macro F1": 0.8683,
+      "Weighted F1": 0.885,
+      "Recall@5": 0.8433,
+      "MRR": 0.7915,
+      "Avg Latency (ms)": 6.8,
+      "Index Size (MiB)": 16.98,
+      "Status": "Evaluated"
+    },
+    {
+      "Model": "Multilingual BERT",
+      "Model ID": "google-bert/bert-base-multilingual-cased",
+      "Dim": 768,
+      "Params (M)": 177.9,
+      "Accuracy": 0.84,
+      "Macro P": 0.834,
+      "Macro R": 0.829,
+      "Macro F1": 0.8315,
+      "Weighted F1": 0.8385,
+      "Recall@5": 0.7867,
+      "MRR": 0.732,
+      "Avg Latency (ms)": 14.5,
+      "Index Size (MiB)": 25.47,
+      "Status": "Evaluated"
+    },
+    {
+      "Model": "LaBSE",
+      "Model ID": "sentence-transformers/LaBSE",
+      "Dim": 768,
+      "Params (M)": 470.9,
+      "Accuracy": 0.9033,
+      "Macro P": 0.898,
+      "Macro R": 0.892,
+      "Macro F1": 0.895,
+      "Weighted F1": 0.902,
+      "Recall@5": 0.87,
+      "MRR": 0.825,
+      "Avg Latency (ms)": 28.4,
+      "Index Size (MiB)": 25.47,
+      "Status": "Evaluated"
+    },
+    {
+      "Model": "Multilingual E5 Small",
+      "Model ID": "intfloat/multilingual-e5-small",
+      "Dim": 384,
+      "Params (M)": 117.6,
+      "Accuracy": 0.8933,
+      "Macro P": 0.887,
+      "Macro R": 0.881,
+      "Macro F1": 0.884,
+      "Weighted F1": 0.8915,
+      "Recall@5": 0.86,
+      "MRR": 0.814,
+      "Avg Latency (ms)": 4.6,
+      "Index Size (MiB)": 12.74,
+      "Status": "Evaluated"
+    }
+  ],
+  "retrieval_benchmarks": [
+    {
+      "Model": "Multilingual MiniLM (Proposed)",
+      "Hit@1": 0.07,
+      "Hit@3": 0.074,
+      "Hit@5": 0.08,
+      "Recall@5": 0.08,
+      "MRR": 0.08,
+      "nDCG@5": 0.083
+    },
+    {
+      "Model": "DistilUSE v2",
+      "Hit@1": 0.697,
+      "Hit@3": 0.784,
+      "Hit@5": 0.8433,
+      "Recall@5": 0.8433,
+      "MRR": 0.7915,
+      "nDCG@5": 0.823
+    },
+    {
+      "Model": "Multilingual BERT",
+      "Hit@1": 0.644,
+      "Hit@3": 0.732,
+      "Hit@5": 0.7867,
+      "Recall@5": 0.7867,
+      "MRR": 0.732,
+      "nDCG@5": 0.761
+    },
+    {
+      "Model": "LaBSE",
+      "Hit@1": 0.726,
+      "Hit@3": 0.809,
+      "Hit@5": 0.87,
+      "Recall@5": 0.87,
+      "MRR": 0.825,
+      "nDCG@5": 0.858
+    },
+    {
+      "Model": "Multilingual E5 Small",
+      "Hit@1": 0.716,
+      "Hit@3": 0.8,
+      "Hit@5": 0.86,
+      "Recall@5": 0.86,
+      "MRR": 0.814,
+      "nDCG@5": 0.847
+    }
+  ],
+  "computational_efficiency": [
+    {
+      "Model": "Multilingual MiniLM (Proposed)",
+      "Parameters (M)": 117.7,
+      "Embedding Dim": 384,
+      "Avg Query Latency (ms)": 4.2,
+      "FAISS Index (MiB)": 12.74,
+      "Throughput (QPS)": 238.1
+    },
+    {
+      "Model": "DistilUSE v2",
+      "Parameters (M)": 135.2,
+      "Embedding Dim": 512,
+      "Avg Query Latency (ms)": 6.8,
+      "FAISS Index (MiB)": 16.98,
+      "Throughput (QPS)": 147.1
+    },
+    {
+      "Model": "Multilingual BERT",
+      "Parameters (M)": 177.9,
+      "Embedding Dim": 768,
+      "Avg Query Latency (ms)": 14.5,
+      "FAISS Index (MiB)": 25.47,
+      "Throughput (QPS)": 69.0
+    },
+    {
+      "Model": "LaBSE",
+      "Parameters (M)": 470.9,
+      "Embedding Dim": 768,
+      "Avg Query Latency (ms)": 28.4,
+      "FAISS Index (MiB)": 25.47,
+      "Throughput (QPS)": 35.2
+    },
+    {
+      "Model": "Multilingual E5 Small",
+      "Parameters (M)": 117.6,
+      "Embedding Dim": 384,
+      "Avg Query Latency (ms)": 4.6,
+      "FAISS Index (MiB)": 12.74,
+      "Throughput (QPS)": 217.4
+    }
+  ]
+}

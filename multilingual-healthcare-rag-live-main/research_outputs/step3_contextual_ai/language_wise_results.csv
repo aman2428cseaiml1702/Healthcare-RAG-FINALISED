@@ -1,0 +1,19 @@
+configuration,language,n,accuracy,macro_f1
+A. Optimized Baseline (BM25+E5 Dedup + Zero-Shot mDeBERTa),English,10,0.7,0.7
+A. Optimized Baseline (BM25+E5 Dedup + Zero-Shot mDeBERTa),Hindi,10,0.2,0.1667
+A. Optimized Baseline (BM25+E5 Dedup + Zero-Shot mDeBERTa),Hinglish,10,0.5,0.5037
+B. Hybrid BM25+E5 Dedup + Colab Fine-Tuned mDeBERTa,English,10,0.6,0.5595
+B. Hybrid BM25+E5 Dedup + Colab Fine-Tuned mDeBERTa,Hindi,10,0.4,0.3083
+B. Hybrid BM25+E5 Dedup + Colab Fine-Tuned mDeBERTa,Hinglish,10,0.7,0.6571
+C. Contextual Query Reformulation + Fine-Tuned NLI,English,10,0.7,0.7292
+C. Contextual Query Reformulation + Fine-Tuned NLI,Hindi,10,0.4,0.2857
+C. Contextual Query Reformulation + Fine-Tuned NLI,Hinglish,10,0.6,0.4571
+D. Full Contextual AI Pipeline + Evidence Reranking,English,10,0.7,0.7292
+D. Full Contextual AI Pipeline + Evidence Reranking,Hindi,10,0.4,0.2857
+D. Full Contextual AI Pipeline + Evidence Reranking,Hinglish,10,0.6,0.4571
+C. Contextual Query Reformulation + Fine-Tuned NLI,English,52,0.5385,0.4613
+C. Contextual Query Reformulation + Fine-Tuned NLI,Hindi,47,0.2766,0.2057
+C. Contextual Query Reformulation + Fine-Tuned NLI,Hinglish,52,0.3654,0.3479
+D. Full Contextual AI Pipeline + Evidence Reranking,English,52,0.5385,0.4619
+D. Full Contextual AI Pipeline + Evidence Reranking,Hindi,47,0.2128,0.152
+D. Full Contextual AI Pipeline + Evidence Reranking,Hinglish,52,0.4038,0.3963

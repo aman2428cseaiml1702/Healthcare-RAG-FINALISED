@@ -1,0 +1,201 @@
+{
+  "dataset_name": "Unified Multilingual Clinical Evidence Knowledgebase",
+  "total_records": 8694,
+  "total_columns": 14,
+  "columns": [
+    "id",
+    "claim_topic",
+    "evidence_text",
+    "stance",
+    "source",
+    "source_tier",
+    "author_credentials",
+    "url",
+    "authors",
+    "clinical_explanation",
+    "full_abstract",
+    "article_title",
+    "date",
+    "language",
+    "claim_words",
+    "evidence_words",
+    "claim_chars",
+    "evidence_chars"
+  ],
+  "unique_claim_topics": 3703,
+  "exact_duplicates": 0,
+  "repeated_claim_topics": 4991,
+  "null_values": {
+    "id": 0,
+    "claim_topic": 0,
+    "evidence_text": 0,
+    "stance": 0,
+    "source": 0,
+    "source_tier": 0,
+    "author_credentials": 0,
+    "url": 0,
+    "authors": 0,
+    "clinical_explanation": 9,
+    "full_abstract": 0,
+    "article_title": 0,
+    "date": 0,
+    "language": 0,
+    "claim_words": 0,
+    "evidence_words": 0,
+    "claim_chars": 0,
+    "evidence_chars": 0
+  },
+  "vocabulary_metrics": {
+    "total_tokens": 717171,
+    "unique_vocabulary": 16494,
+    "lexical_diversity": 0.023,
+    "top_10_frequent_words": {
+      "the": 27532,
+      "of": 14037,
+      "to": 12843,
+      "and": 12314,
+      "in": 10797,
+      "19": 9606,
+      "covid": 9566,
+      "a": 7712,
+      "clinical": 7528,
+      "for": 7273
+    }
+  },
+  "stance_distribution": {
+    "counts": {
+      "supports": 3823,
+      "uncertain": 3318,
+      "refutes": 1553
+    },
+    "percentages": {
+      "supports": 43.97,
+      "uncertain": 38.16,
+      "refutes": 17.86
+    },
+    "imbalance_ratio": {
+      "supports": 2.462,
+      "uncertain": 2.137,
+      "refutes": 1.0
+    }
+  },
+  "source_distribution": {
+    "counts": {
+      "HealthVer Clinical Evidence (NCBI PMC / PubMed)": 5000,
+      "King George's Medical University Clinical Knowledge (MEDIQ)": 2000,
+      "Multilingual Hinglish Health Knowledgebase": 944,
+      "Medizin Transparent / Cochrane Evidence": 750
+    },
+    "percentages": {
+      "HealthVer Clinical Evidence (NCBI PMC / PubMed)": 57.51,
+      "King George's Medical University Clinical Knowledge (MEDIQ)": 23.0,
+      "Multilingual Hinglish Health Knowledgebase": 10.86,
+      "Medizin Transparent / Cochrane Evidence": 8.63
+    }
+  },
+  "language_distribution": {
+    "counts": {
+      "en": 7669,
+      "hinglish": 886,
+      "hi": 111,
+      "hi-en": 28
+    },
+    "percentages": {
+      "en": 88.21,
+      "hinglish": 10.19,
+      "hi": 1.28,
+      "hi-en": 0.32
+    }
+  },
+  "top_topics": {
+    "Does Vitamin D impact COVID-19 prevention and treatment?": 333,
+    "will SARS-CoV2 infected people develop immunity?": 322,
+    "how does the coronavirus respond to changes in the weather": 321,
+    "has social distancing had an impact on slowing the spread of COVID-19?": 297,
+    "Does Vitamin C impact COVID-19 prevention and treatment?": 253,
+    "Can face masks protect me from the coronavirus disease?": 207,
+    "what is the origin of COVID-19": 201,
+    "touching a contaminated surface will not make you sick": 186,
+    "Can taking medication to lower fever, such as paracetamol (tylenol) and ibuprofen (advil) worsen COVID-19?": 185,
+    "does hydroxychloroquine treat COVID-19?": 175,
+    "Can animals spread COVID-19?": 155,
+    "are there any drugs that work for SARS-CoV or SARS-CoV-2 in animals?": 131,
+    "what are the best masks for preventing infection by Covid-19?": 121,
+    "Can smoking help in preventing COVID-19?": 103,
+    "what hand sanitizers kill COVID-19?": 102,
+    "can bcg vaccine cure covid-19": 95,
+    "Can 5G technology cause COVID-19?": 93,
+    "How much impact do masks have on preventing the spread of the COVID-19?": 83,
+    "how do people die from the coronavirus?": 80,
+    "what kinds of complications related to COVID-19 are associated with diabetes": 74
+  },
+  "source_verdict_crosstab": {
+    "refutes": {
+      "HealthVer Clinical Evidence (NCBI PMC / PubMed)": 1151,
+      "King George's Medical University Clinical Knowledge (MEDIQ)": 266,
+      "Medizin Transparent / Cochrane Evidence": 125,
+      "Multilingual Hinglish Health Knowledgebase": 11
+    },
+    "supports": {
+      "HealthVer Clinical Evidence (NCBI PMC / PubMed)": 1863,
+      "King George's Medical University Clinical Knowledge (MEDIQ)": 1716,
+      "Medizin Transparent / Cochrane Evidence": 202,
+      "Multilingual Hinglish Health Knowledgebase": 42
+    },
+    "uncertain": {
+      "HealthVer Clinical Evidence (NCBI PMC / PubMed)": 1986,
+      "King George's Medical University Clinical Knowledge (MEDIQ)": 18,
+      "Medizin Transparent / Cochrane Evidence": 423,
+      "Multilingual Hinglish Health Knowledgebase": 891
+    }
+  },
+  "language_verdict_crosstab": {
+    "refutes": {
+      "en": 1540,
+      "hi": 1,
+      "hi-en": 1,
+      "hinglish": 11
+    },
+    "supports": {
+      "en": 3702,
+      "hi": 52,
+      "hi-en": 27,
+      "hinglish": 42
+    },
+    "uncertain": {
+      "en": 2427,
+      "hi": 58,
+      "hi-en": 0,
+      "hinglish": 833
+    }
+  },
+  "length_statistics": {
+    "claim_words": {
+      "mean": 9.129859673337934,
+      "std": 6.067096638105007,
+      "min": 1.0,
+      "q25": 6.0,
+      "median": 8.0,
+      "q75": 12.0,
+      "max": 237.0
+    },
+    "evidence_words": {
+      "mean": 77.25718886588452,
+      "std": 64.02037138193084,
+      "min": 7.0,
+      "q25": 46.0,
+      "median": 62.0,
+      "q75": 88.0,
+      "max": 738.0
+    },
+    "evidence_chars": {
+      "mean": 518.8508166551645,
+      "std": 437.78714591342435,
+      "min": 52.0,
+      "q25": 306.0,
+      "median": 416.0,
+      "q75": 593.0,
+      "max": 5103.0
+    }
+  }
+}

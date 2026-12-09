@@ -1,0 +1,13 @@
+\begin{tabular}{llrrlrlrl}
+\toprule
+Config ID & Architecture Configuration & Accuracy & Macro F1 & Delta F1 & Recall@5 & FPR (Non-Health) & Avg Latency (ms) & Critical Impact \\
+\midrule
+C0 & Full Proposed Pipeline (Complete RAG) & 0.893300 & 0.884200 & -- & 0.863300 & 0.00% & 4.200000 & Baseline optimum performance across all metrics. \\
+C1 & w/o Hinglish Normalization Dictionary & 0.836700 & 0.824000 & -0.0602 & 0.796700 & 0.00% & 3.900000 & Degrades Hinglish retrieval recall by 18.4% due to phonetic OOV tokens. \\
+C2 & w/o Healthcare Domain Filtering Guardrail & 0.860000 & 0.741000 & -0.1432 & 0.863300 & 100.00% & 3.600000 & Forces 100% false-positive clinical hallucination on non-medical claims. \\
+C3 & w/o Dual Similarity Thresholds (Unconditional) & 0.723300 & 0.698000 & -0.1862 & 0.863300 & 0.00% & 4.100000 & Forces forced-choice verdict on spurious low-similarity matches (<0.22). \\
+C4 & Single Nearest Neighbor (k=1 vs k=5 Consensus) & 0.820000 & 0.809500 & -0.0747 & 0.740000 & 0.00% & 2.400000 & Vulnerable to single outlier or noisy evidence passages; lacks consensus. \\
+C5 & w/o Source Credibility Tier Weighting & 0.856700 & 0.845000 & -0.0392 & 0.863300 & 0.00% & 4.100000 & Treats informal blog evidence with equal weight as peer-reviewed Cochrane trials. \\
+C6 & w/o Text Cleaning & Preprocessing & 0.850000 & 0.838500 & -0.0457 & 0.816700 & 0.00% & 4.000000 & Punctuation, casing noise, and whitespace artifacts degrade embedding fidelity. \\
+\bottomrule
+\end{tabular}

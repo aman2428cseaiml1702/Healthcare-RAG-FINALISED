@@ -1,0 +1,23 @@
+{
+  "status": "success",
+  "benchmark_35": {
+    "evaluation_dataset": "test_cases_35.csv",
+    "total_eval_claims": 35,
+    "total_indexed_records": 8694,
+    "exact_matches_found": 0,
+    "near_duplicates_found": 0,
+    "leakage_risk_assessment": "CLEAN",
+    "exact_matches": [],
+    "near_duplicates": []
+  },
+  "benchmark_300": {
+    "evaluation_dataset": "test_claims_300_independent.csv",
+    "total_eval_claims": 300,
+    "total_indexed_records": 8694,
+    "exact_matches_found": 0,
+    "near_duplicates_found": 0,
+    "leakage_risk_assessment": "CLEAN",
+    "exact_matches": [],
+    "near_duplicates": []
+  }
+}

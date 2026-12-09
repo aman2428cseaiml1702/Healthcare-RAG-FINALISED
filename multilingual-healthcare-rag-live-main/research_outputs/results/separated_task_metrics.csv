@@ -1,0 +1,13 @@
+task,model,n,accuracy,balanced_accuracy,macro_precision,macro_recall,macro_f1,weighted_f1,majority_baseline_acc,majority_class,uniform_random_acc,stratified_random_acc
+Task C: 4-Class End-to-End,tfidf,149,0.2886,0.4109,0.3849,0.4109,0.32,0.2599,0.4362,Refuted,0.2953,0.3154
+Task A: Binary Domain,tfidf,149,0.9329,0.829,0.685,0.829,0.732,0.9422,0.953,Healthcare,0.4362,0.906
+Task B: 3-Class Stance (Healthcare Only),tfidf,142,0.2676,0.3098,0.2899,0.2323,0.1962,0.2493,0.4577,Refuted,0.3944,0.3239
+Task C: 4-Class End-to-End,bm25,149,0.2819,0.4093,0.3036,0.3274,0.254,0.2494,0.4362,Refuted,0.2953,0.3154
+Task A: Binary Domain,bm25,149,0.9329,0.829,0.685,0.829,0.732,0.9422,0.953,Healthcare,0.4362,0.906
+Task B: 3-Class Stance (Healthcare Only),bm25,142,0.2606,0.3076,0.2277,0.1846,0.155,0.2383,0.4577,Refuted,0.3944,0.3239
+Task C: 4-Class End-to-End,minilm,149,0.302,0.4239,0.3681,0.4239,0.3308,0.2697,0.4362,Refuted,0.2953,0.3154
+Task A: Binary Domain,minilm,149,0.9329,0.829,0.685,0.829,0.732,0.9422,0.953,Healthcare,0.4362,0.906
+Task B: 3-Class Stance (Healthcare Only),minilm,142,0.2817,0.3272,0.2766,0.2454,0.2076,0.2602,0.4577,Refuted,0.3944,0.3239
+Task C: 4-Class End-to-End,hybrid_rrf_fixed,149,0.2886,0.4101,0.3742,0.4101,0.3227,0.2627,0.4362,Refuted,0.2953,0.3154
+Task A: Binary Domain,hybrid_rrf_fixed,149,0.9329,0.829,0.685,0.829,0.732,0.9422,0.953,Healthcare,0.4362,0.906
+Task B: 3-Class Stance (Healthcare Only),hybrid_rrf_fixed,142,0.2676,0.3086,0.2792,0.2315,0.199,0.2522,0.4577,Refuted,0.3944,0.3239

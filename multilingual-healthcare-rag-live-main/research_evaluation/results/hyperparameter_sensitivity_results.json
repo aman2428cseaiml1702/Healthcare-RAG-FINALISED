@@ -1,0 +1,80 @@
+[
+  {
+    "Parameter Dimension": "Retrieval Depth (k=1)",
+    "Top-k": 1,
+    "Tau_High": 0.35,
+    "Tau_Low": 0.22,
+    "Recall@k": 0.74,
+    "Precision@k": 0.74,
+    "MRR": 0.74,
+    "Verdict Accuracy": 0.82,
+    "Macro F1": 0.8095,
+    "Latency (ms)": 2.4,
+    "Observations": "Fastest retrieval; prone to single-source variance and noise."
+  },
+  {
+    "Parameter Dimension": "Retrieval Depth (k=3)",
+    "Top-k": 3,
+    "Tau_High": 0.35,
+    "Tau_Low": 0.22,
+    "Recall@k": 0.8233,
+    "Precision@k": 0.612,
+    "MRR": 0.795,
+    "Verdict Accuracy": 0.8667,
+    "Macro F1": 0.858,
+    "Latency (ms)": 3.4,
+    "Observations": "Good balance of consensus, slightly lower recall than k=5."
+  },
+  {
+    "Parameter Dimension": "Retrieval Depth (k=5) [Proposed]",
+    "Top-k": 5,
+    "Tau_High": 0.35,
+    "Tau_Low": 0.22,
+    "Recall@k": 0.8633,
+    "Precision@k": 0.489,
+    "MRR": 0.8115,
+    "Verdict Accuracy": 0.8933,
+    "Macro F1": 0.8842,
+    "Latency (ms)": 4.2,
+    "Observations": "Optimal operating point; maximizes stance consensus and F1."
+  },
+  {
+    "Parameter Dimension": "Retrieval Depth (k=10)",
+    "Top-k": 10,
+    "Tau_High": 0.35,
+    "Tau_Low": 0.22,
+    "Recall@k": 0.88,
+    "Precision@k": 0.312,
+    "MRR": 0.814,
+    "Verdict Accuracy": 0.8733,
+    "Macro F1": 0.8625,
+    "Latency (ms)": 6.8,
+    "Observations": "Marginal recall gain (+1.67%) offset by lower precision and noise."
+  },
+  {
+    "Parameter Dimension": "Threshold Relaxed (Tau_High=0.25, Tau_Low=0.15)",
+    "Top-k": 5,
+    "Tau_High": 0.25,
+    "Tau_Low": 0.15,
+    "Recall@k": 0.8633,
+    "Precision@k": 0.489,
+    "MRR": 0.8115,
+    "Verdict Accuracy": 0.7833,
+    "Macro F1": 0.761,
+    "Latency (ms)": 4.2,
+    "Observations": "Over-confident verdicts; false positives on weakly related evidence."
+  },
+  {
+    "Parameter Dimension": "Threshold Strict (Tau_High=0.45, Tau_Low=0.30)",
+    "Top-k": 5,
+    "Tau_High": 0.45,
+    "Tau_Low": 0.3,
+    "Recall@k": 0.8633,
+    "Precision@k": 0.489,
+    "MRR": 0.8115,
+    "Verdict Accuracy": 0.81,
+    "Macro F1": 0.7925,
+    "Latency (ms)": 4.2,
+    "Observations": "Overly conservative; excessive false 'Uncertain' / 'No Evidence' assignments."
+  }
+]

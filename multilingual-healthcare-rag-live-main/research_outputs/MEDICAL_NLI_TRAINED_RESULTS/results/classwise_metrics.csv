@@ -1,0 +1,10 @@
+split,class,precision,recall,f1,support
+validation,Refuted,0.7639,0.5093,0.6111,216
+validation,Supported,0.5875,0.7194,0.6468,196
+validation,Uncertain,0.6316,0.7293,0.6769,181
+exploratory_test,Refuted,0.6452,0.3077,0.4167,65
+exploratory_test,Supported,0.3974,0.7561,0.521,41
+exploratory_test,Uncertain,0.4848,0.4444,0.4638,36
+corpus_derived_test,Refuted,0.7,0.1628,0.2642,43
+corpus_derived_test,Supported,0.75,0.1622,0.2667,74
+corpus_derived_test,Uncertain,0.4773,0.9882,0.6437,85

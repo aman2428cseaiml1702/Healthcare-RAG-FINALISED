@@ -1,0 +1,7 @@
+benchmark,n,accuracy,balanced_accuracy,macro_precision,macro_recall,macro_f1,weighted_f1,ece_10bin,brier_score
+HealthVer Test Gold (N=450),450,0.6556,0.6556,0.6647,0.6556,0.6563,0.6563,0.1401,0.2156
+Exploratory Gold Evidence (N=149),149,0.5839,0.6582,0.6587,0.6582,0.6567,0.5836,0.2271,0.3028
+Exploratory End-to-End (N=149),149,0.396,0.4254,0.3014,0.4254,0.3327,0.3686,0.4789,0.4816
+Independent End-to-End (N=210),210,0.3381,0.4802,0.5004,0.4802,0.4563,0.3158,0.4289,0.4284
+"Exploratory Gold (EN=HealthVerNLI, HI/Hing=mDeBERTa)",149,0.4899,0.6328,0.6363,0.6328,0.5969,0.4753,0.3939,0.4135
+"Exploratory E2E (EN=HealthVerNLI, HI/Hing=mDeBERTa)",149,0.4094,0.4576,0.3845,0.4576,0.4032,0.4067,0.4936,0.5129

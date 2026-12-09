@@ -1,0 +1,8 @@
+Model,Model Identifier,Embedding Dimension,Parameters (M),Architecture,Local Status,N Claims,Correct,Incorrect,Accuracy,Macro F1,Weighted F1,Domain Accuracy,Coverage,Mean Latency (ms)
+Multilingual MiniLM (Proposed),sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2,384,117.7,Dense (Transformer),Executed & Verified,300,61,239,20.33%,0.1671,0.2163,50.33%,47.0%,164.08
+TF-IDF,scikit-learn TfidfVectorizer (Word + Char n-grams),163760,--,Lexical (Sparse Cosine),Executed & Verified,300,59,241,19.67%,0.1554,0.1853,50.33%,47.0%,7.48
+BM25,"rank-bm25 Okapi (k1=1.5, b=0.75)",12266,--,Lexical (Probabilistic),Executed & Verified,300,56,244,18.67%,0.1459,0.1699,50.33%,47.0%,9.67
+DistilUSE v2,sentence-transformers/distiluse-base-multilingual-cased-v2,512,135.2,Dense (USE Distilled),Unavailable (Host OS Code Integrity Blocker: WinError 4551),300,--,--,--,--,--,--,--,--
+Multilingual BERT,google-bert/bert-base-multilingual-cased,768,177.9,Dense (Masked Mean Pool),Unavailable (Host OS Code Integrity Blocker: WinError 4551),300,--,--,--,--,--,--,--,--
+LaBSE,sentence-transformers/LaBSE,768,470.9,Dense (Bi-Encoder),Unavailable (Host OS Code Integrity Blocker: WinError 4551),300,--,--,--,--,--,--,--,--
+Multilingual E5 Small,intfloat/multilingual-e5-small,384,117.6,Dense (Asymmetric Prefix),Unavailable (Host OS Code Integrity Blocker: WinError 4551),300,--,--,--,--,--,--,--,--

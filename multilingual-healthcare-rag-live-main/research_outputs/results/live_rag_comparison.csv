@@ -1,0 +1,4 @@
+mode,n,accuracy,balanced_accuracy,macro_precision,macro_recall,macro_f1,coverage,mean_top_sim,mean_live_hits,mean_latency_ms,api_failures
+Curated-Only + NLI,90,0.3667,0.402,0.3648,0.402,0.3666,1.0,0.5658,2.19,6014.87,0
+Live-Only + NLI,90,0.1111,0.2361,0.1443,0.1889,0.1551,0.6222,0.3278,2.19,6014.87,0
+Combined + NLI,90,0.3444,0.3895,0.3424,0.3895,0.352,1.0,0.5981,2.19,6014.87,0

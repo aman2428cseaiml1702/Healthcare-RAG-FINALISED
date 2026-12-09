@@ -1,0 +1,13 @@
+model,error_category,count,share_of_errors_pct
+minilm,Domain Gate False Rejection,8,7.69
+minilm,Domain Gate False Acceptance,2,1.92
+minilm,Excessive Uncertainty (Predicted Uncertain on Supported/Refuted),71,68.27
+minilm,Polarity / Stance Reversal (Supported<->Refuted),14,13.46
+minilm,Missing / Low-Similarity Abstention,0,0.0
+minilm,Other Misclassification,9,8.65
+hybrid_rrf_fixed,Domain Gate False Rejection,8,7.55
+hybrid_rrf_fixed,Domain Gate False Acceptance,2,1.89
+hybrid_rrf_fixed,Excessive Uncertainty (Predicted Uncertain on Supported/Refuted),73,68.87
+hybrid_rrf_fixed,Polarity / Stance Reversal (Supported<->Refuted),12,11.32
+hybrid_rrf_fixed,Missing / Low-Similarity Abstention,0,0.0
+hybrid_rrf_fixed,Other Misclassification,11,10.38

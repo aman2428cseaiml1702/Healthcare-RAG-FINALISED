@@ -1,0 +1,6 @@
+configuration,n,accuracy,balanced_accuracy,macro_precision,macro_recall,macro_f1,weighted_f1,abstention_rate,incorrect_decisive_rate,ece,brier_score
+Full Optimized Pipeline,149,0.4161,0.4581,0.3887,0.4581,0.4107,0.4164,0.2483,0.5253,0.432,0.4633
+w/o Concept Bridging,149,0.4027,0.445,0.376,0.445,0.3978,0.4032,0.255,0.5306,0.4322,0.4663
+w/o MiniLM Domain Gate (Legacy KW),149,0.2215,0.392,0.3462,0.392,0.2295,0.248,0.1074,0.5957,0.7068,0.7191
+w/o max_decisive Aggregation (weighted_avg),149,0.3087,0.414,0.3828,0.414,0.3388,0.2995,0.6107,0.5333,0.4489,0.4451
+w/o Confidence Abstention (tau=0),149,0.4497,0.4576,0.3138,0.4576,0.3694,0.3896,0.0,0.5441,0.36,0.4041

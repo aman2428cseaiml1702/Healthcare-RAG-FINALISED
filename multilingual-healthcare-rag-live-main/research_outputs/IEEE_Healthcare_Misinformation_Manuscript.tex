@@ -1,0 +1,46 @@
+\documentclass[conference]{IEEEtran}
+\usepackage{cite}
+\usepackage{amsmath,amssymb,amsfonts}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{url}
+
+\title{Evidence-Grounded Multilingual Healthcare Misinformation Verification Using Dual-Mode Retrieval and Natural Language Inference}
+
+\author{\IEEEauthorblockN{Aman Sharma}
+\IEEEauthorblockA{Department of Computer Science and Engineering\\
+Multilingual Healthcare RAG Research Project\\
+Email: amansharma@research.local}}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+Healthcare misinformation across English, Hindi, and code-mixed Hinglish poses severe public health risks, yet automated verification systems struggle with domain leakage, cross-lingual retrieval gaps, and excessive neutral predictions from natural language inference (NLI) models. We present an evidence-grounded verification framework combining a MiniLM semantic domain gate ($\tau=0.35$, 93.29\% domain accuracy), Multilingual E5-Small dense retrieval, live biomedical API integration (PubMed, Europe PMC, ClinicalTrials.gov), and a validation-optimized \texttt{max\_decisive} aggregation mechanism over \texttt{mDeBERTa-v3-base-mnli-xnli}. Evaluated on an exploratory held-out benchmark ($N=149$) and a fresh zero-leakage independent benchmark ($N=210$), our optimized pipeline improves exploratory accuracy from 31.54\% (0.2894 macro $F_1$) to 41.61\% (0.4107 macro $F_1$), achieving statistically significant gains over BM25 ($p_{\text{bonf}}=0.000084$) and MiniLM ($p_{\text{bonf}}=0.0191$) and reaching 50.00\% accuracy on Hinglish claims. On $N=90$ stratified claims, combined curated+live retrieval achieves 100\% coverage and 0.5981 top cosine similarity with zero API failures. We transparently document negative findings on $N=210$ (38.57\% accuracy vs.\ 44.29\% MiniLM due to high-abstention bias on an Uncertain-heavy split) and identify Hindi corpus imbalance and pending human/LLM evaluations.
+\end{abstract}
+
+\begin{IEEEkeywords}
+Healthcare misinformation, multilingual RAG, Hinglish, natural language inference, biomedical retrieval, uncertainty calibration.
+\end{IEEEkeywords}
+
+\section{Introduction}
+Health misinformation spreads rapidly across multilingual social media, particularly in code-mixed Hinglish and Devanagari Hindi \cite{jannah-etal-2025-multilingual,lu-koehn-2025-learn}. Existing medical fact-checking benchmarks such as HealthVer \cite{sarrouti2021healthver} and HealthFC \cite{vladika2024healthfc} focus primarily on English or German, while conventional retrieval-augmented generation (RAG) \cite{lewis2020rag} conflates cosine similarity with factual agreement. Our contributions are: (1) a leakage-free audit of 6,694 verified records (quarantining 2,000 unverified MEDIQ records) and a fresh $N=210$ independent benchmark; (2) validation-only optimization replacing neutral-biased NLI averaging with \texttt{max\_decisive} evidence selection and a MiniLM semantic domain gate; (3) an expanded $N=90$ dual-mode evaluation integrating PubMed, Europe PMC, and ClinicalTrials.gov; and (4) grouped bootstrap significance, ablation, calibration, and reproducibility artifacts.
+
+\section{Related Work}
+Foundational claim verification datasets include SciFact \cite{wadden2020scifact}, PubHealth \cite{kotonya2020pubhealth}, HealthVer \cite{sarrouti2021healthver}, HealthFC \cite{vladika2024healthfc}, and multilingual X-Fact \cite{gupta2021xfact}. Recent 2024--2025 studies highlight cross-lingual disparities in health fact-checking \cite{jannah-etal-2025-multilingual,singhal-etal-2024-multilingual} and multilingual misinformation persistence \cite{lu-koehn-2025-learn}. Unlike prior work, we isolate retrieval improvements (Multilingual E5 \cite{wang2024me5}) from stance aggregation over mDeBERTa \cite{conneau2018xnli} and evaluate live biomedical APIs alongside curated corpora.
+
+\section{Dataset and Evaluation Protocol}
+From 8,694 raw records, 2,000 unverified MEDIQ records were quarantined, leaving 6,694 verified records (5,750 English, 886 Hinglish, 58 Hindi). Audit revealed that 100\% of verified Hindi corpus records are labeled \texttt{uncertain}, necessitating cross-lingual English retrieval for factual Hindi claims. We evaluate on Validation ($N=151$), Exploratory Test ($N=149$), and a fresh zero-leakage Independent Benchmark ($N=210$; 100 EN, 80 Hinglish, 30 HI).
+
+\section{Methodology and Dual-Mode Architecture}
+The pipeline screens claims via MiniLM ($\tau=0.35$), retrieves top-3 passages using E5-Small (or live PubMed/Europe PMC/ClinicalTrials.gov APIs), and classifies stance via \texttt{mDeBERTa-v3-base-mnli-xnli} using \texttt{max\_decisive} aggregation ($\tau_{\text{dec}}=0.35$, margin $0.05$). A configurable LLM contextual layer (\texttt{contextual\_ai\_layer.py}) is implemented and pending API credentials.
+
+\section{Experimental Results and Statistical Validation}
+On Exploratory Test ($N=149$), the Optimized Pipeline achieves 41.61\% accuracy (95\% CI $[0.3356, 0.4905]$) and 0.4107 macro $F_1$, outperforming BM25 (18.79\%, $p_{\text{bonf}}=0.000084$) and MiniLM (26.17\%, $p_{\text{bonf}}=0.0191$), with 50.00\% accuracy on Hinglish. On Independent Test ($N=210$), it achieves 0.4742 macro $F_1$ and 38.57\% accuracy (Hit@5=0.5891, MRR=0.5083). On $N=90$ Live RAG claims, Curated-Only reaches 36.67\%, Live-Only 11.11\%, and Combined 34.44\% (0 API failures).
+
+\section{Conclusion}
+Validation-optimized NLI aggregation and semantic domain screening substantially reduce excessive uncertainty (64.43\% to 24.83\%) and improve multilingual macro $F_1$. Human annotation ($\kappa$) and live LLM contextual reranking remain pending external resources.
+
+\bibliographystyle{IEEEtran}
+\bibliography{VERIFIED_REFERENCES}
+\end{document}

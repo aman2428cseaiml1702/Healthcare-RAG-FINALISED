@@ -1,0 +1,4 @@
+method,ece,brier_score
+Uncalibrated Cosine,0.2773,0.2625
+Platt Scaling (Val-Fitted),0.1214,0.2001
+Isotonic Regression (Val-Fitted),0.0871,0.1915

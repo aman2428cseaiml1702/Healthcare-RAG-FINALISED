@@ -1,0 +1,6 @@
+perturbation_type,category,n,correct,accuracy,macro_f1
+Meaning-Changing,Negation,5,2,0.4,0.3333
+Meaning-Preserving,Hinglish Variations,5,0,0.0,0.0
+Meaning-Preserving,Paraphrasing,5,2,0.4,0.2667
+Meaning-Preserving,Typos,5,1,0.2,0.1
+Out-of-Domain,Non-Medical,4,2,0.5,0.3333

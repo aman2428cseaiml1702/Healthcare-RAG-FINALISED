@@ -1,0 +1,25 @@
+split,model,language,n,accuracy,macro_precision,macro_recall,macro_f1
+Exploratory Test (N=149),BM25 Baseline,English,48,0.4792,0.5258,0.5549,0.5042
+Exploratory Test (N=149),BM25 Baseline,Hindi,53,0.0566,0.0536,0.0682,0.06
+Exploratory Test (N=149),BM25 Baseline,Hinglish,48,0.0417,0.2778,0.0528,0.0732
+Exploratory Test (N=149),E5 + mDeBERTa (Baseline),English,48,0.3125,0.4115,0.2725,0.2534
+Exploratory Test (N=149),E5 + mDeBERTa (Baseline),Hindi,53,0.283,0.3538,0.3325,0.2675
+Exploratory Test (N=149),E5 + mDeBERTa (Baseline),Hinglish,48,0.3542,0.325,0.3742,0.2673
+Exploratory Test (N=149),MiniLM Baseline,English,48,0.375,0.4846,0.4097,0.4388
+Exploratory Test (N=149),MiniLM Baseline,Hindi,53,0.2075,0.2679,0.1989,0.1622
+Exploratory Test (N=149),MiniLM Baseline,Hinglish,48,0.2083,0.2955,0.2395,0.1077
+Exploratory Test (N=149),Optimized Pipeline (MiniLM Gate + E5 + max_decisive NLI),English,48,0.4375,0.5545,0.473,0.486
+Exploratory Test (N=149),Optimized Pipeline (MiniLM Gate + E5 + max_decisive NLI),Hindi,53,0.3208,0.2359,0.2033,0.2152
+Exploratory Test (N=149),Optimized Pipeline (MiniLM Gate + E5 + max_decisive NLI),Hinglish,48,0.5,0.2977,0.2999,0.2865
+Independent Test (N=210),BM25 Baseline,English,100,0.4,0.3984,0.5089,0.4137
+Independent Test (N=210),BM25 Baseline,Hindi,30,0.6,0.25,0.15,0.1875
+Independent Test (N=210),BM25 Baseline,Hinglish,80,0.2125,0.2569,0.1442,0.1448
+Independent Test (N=210),E5 + mDeBERTa (Baseline),English,100,0.35,0.5573,0.3237,0.2701
+Independent Test (N=210),E5 + mDeBERTa (Baseline),Hindi,30,0.5,0.3333,0.1667,0.2222
+Independent Test (N=210),E5 + mDeBERTa (Baseline),Hinglish,80,0.25,0.2038,0.2964,0.2097
+Independent Test (N=210),MiniLM Baseline,English,100,0.45,0.5507,0.5246,0.5294
+Independent Test (N=210),MiniLM Baseline,Hindi,30,0.8667,0.25,0.2167,0.2321
+Independent Test (N=210),MiniLM Baseline,Hinglish,80,0.275,0.1646,0.1938,0.1311
+Independent Test (N=210),Optimized Pipeline (MiniLM Gate + E5 + max_decisive NLI),English,100,0.56,0.6292,0.625,0.6043
+Independent Test (N=210),Optimized Pipeline (MiniLM Gate + E5 + max_decisive NLI),Hindi,30,0.1,0.25,0.025,0.0455
+Independent Test (N=210),Optimized Pipeline (MiniLM Gate + E5 + max_decisive NLI),Hinglish,80,0.275,0.2424,0.2682,0.2063

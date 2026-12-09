@@ -1,0 +1,4 @@
+configuration,corpus_size,hit_at_1,hit_at_5,mrr,ndcg_at_5,val_accuracy,val_balanced_acc,val_macro_f1
+"1. Original Dense E5 (6,694)",6694,0.0464,0.1656,0.0923,0.1097,0.3907,0.4358,0.3502
+2. Deduplicated Dense E5 (3969),3969,0.0993,0.2053,0.1479,0.1612,0.3907,0.4373,0.3508
+3. BM25 + E5 Hybrid Dedup (3969),3969,0.1258,0.2185,0.1671,0.1786,0.4172,0.4507,0.3666

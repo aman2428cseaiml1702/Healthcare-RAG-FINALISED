@@ -1,0 +1,90 @@
+{
+  "status": "success",
+  "datasets": {
+    "test_cases_35": {
+      "dataset_filename": "test_cases_35.csv",
+      "total_records": 35,
+      "columns_present": [
+        "claim_id",
+        "claim",
+        "language",
+        "actual_verdict",
+        "medical_topic",
+        "ground_truth_source",
+        "ground_truth_evidence",
+        "source_url",
+        "annotation_status"
+      ],
+      "missing_required_columns": [],
+      "null_counts": {
+        "claim_id": 0,
+        "claim": 0,
+        "language": 0,
+        "actual_verdict": 0,
+        "medical_topic": 0,
+        "ground_truth_source": 0,
+        "ground_truth_evidence": 0,
+        "source_url": 0,
+        "annotation_status": 0
+      },
+      "empty_or_short_claims": 0,
+      "language_distribution": {
+        "English": 25,
+        "Hindi": 5,
+        "Hinglish": 5
+      },
+      "invalid_languages": [],
+      "verdict_distribution": {
+        "Refuted": 13,
+        "Supported": 11,
+        "Non-Health": 10,
+        "Uncertain": 1
+      },
+      "invalid_verdicts": [],
+      "validation_passed": true
+    },
+    "test_claims_300": {
+      "dataset_filename": "test_claims_300_independent.csv",
+      "total_records": 300,
+      "columns_present": [
+        "claim_id",
+        "claim",
+        "language",
+        "actual_verdict",
+        "medical_topic",
+        "ground_truth_source",
+        "ground_truth_evidence",
+        "source_url",
+        "annotation_status"
+      ],
+      "missing_required_columns": [],
+      "null_counts": {
+        "claim_id": 0,
+        "claim": 0,
+        "language": 0,
+        "actual_verdict": 0,
+        "medical_topic": 0,
+        "ground_truth_source": 0,
+        "ground_truth_evidence": 0,
+        "source_url": 0,
+        "annotation_status": 0
+      },
+      "empty_or_short_claims": 0,
+      "language_distribution": {
+        "English": 100,
+        "Hindi": 100,
+        "Hinglish": 100
+      },
+      "invalid_languages": [],
+      "verdict_distribution": {
+        "Refuted": 131,
+        "Supported": 87,
+        "Uncertain": 70,
+        "Non-Health": 10,
+        "No Relevant Evidence": 2
+      },
+      "invalid_verdicts": [],
+      "validation_passed": true
+    }
+  }
+}

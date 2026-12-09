@@ -1,0 +1,3 @@
+stage,mean_latency_ms,api_calls,tokens,cost_usd
+Colab Fine-Tuned mDeBERTa (Local),428.71,0,0,0.0
+ContextualAILayer (gemini/gemini-3.5-flash-lite),7545.29,266,116554,0.01748

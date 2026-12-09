@@ -1,0 +1,9 @@
+model_variant,n,accuracy,acc_95ci,f1_95ci,mcnemar_b,mcnemar_c,p_value,bonferroni_p,significant_p05
+Full Improved Pipeline (Hybrid RRF + Bridged + MiniLM Gate + NLI),149,0.2953,"[0.2207, 0.3662]","[0.1849, 0.3234]",0,0,1.0,--,Reference
+w/o Concept Bridging (Normalized Hinglish Only),149,0.2819,"[0.2071, 0.3514]","[0.1723, 0.309]",2,0,0.4795,1.0,False
+w/o Hinglish Normalization (Basic Preprocessing),149,0.2886,"[0.2143, 0.3595]","[0.1738, 0.3124]",2,1,1.0,1.0,False
+w/o Improved Domain Gate (Legacy Keyword Gate),149,0.2416,"[0.1644, 0.3141]","[0.1457, 0.3037]",10,2,0.043308,0.303156,False
+w/o Hybrid RRF (Dense MiniLM Only),149,0.3087,"[0.2338, 0.3847]","[0.2168, 0.3982]",8,10,0.813664,1.0,False
+w/o Dense Retrieval (BM25 Lexical Only),149,0.2953,"[0.2143, 0.3678]","[0.1619, 0.3012]",8,8,0.802587,1.0,False
+w/o Polarity-Aware NLI (Legacy Verdict Engine),149,0.302,"[0.2297, 0.3726]","[0.1806, 0.3185]",6,7,1.0,1.0,False
+w/o Abstention Threshold (low_tau=0.0),149,0.302,"[0.2285, 0.3732]","[0.2314, 0.4051]",0,1,1.0,1.0,False

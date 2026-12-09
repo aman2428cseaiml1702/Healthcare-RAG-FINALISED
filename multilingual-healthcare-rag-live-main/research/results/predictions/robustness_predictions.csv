@@ -1,0 +1,25 @@
+claim_id,claim_group_id,language,ground_truth,pred,confidence,latency_ms,perturbation_type,category
+ROB_001,rob_0,English,Supported,Supported,0.5756429433822632,37.41609980352223,Meaning-Preserving,Paraphrasing
+ROB_002,rob_1,English,Refuted,Uncertain,0.5388977527618408,32.13399997912347,Meaning-Preserving,Paraphrasing
+ROB_003,rob_2,English,Supported,Supported,0.46569857001304626,31.332800164818764,Meaning-Preserving,Paraphrasing
+ROB_004,rob_3,English,Supported,Uncertain,0.5879741907119751,33.97500002756715,Meaning-Preserving,Paraphrasing
+ROB_005,rob_4,English,Refuted,Uncertain,0.5439362525939941,40.59730004519224,Meaning-Preserving,Paraphrasing
+ROB_006,rob_5,English,Supported,Supported,0.5789049863815308,29.59779999218881,Meaning-Preserving,Typos
+ROB_007,rob_6,English,Supported,Uncertain,0.5577380061149597,26.125100208446383,Meaning-Preserving,Typos
+ROB_008,rob_7,English,Refuted,No Relevant Evidence,0.058875612914562225,35.2201999630779,Meaning-Preserving,Typos
+ROB_009,rob_8,English,Refuted,No Relevant Evidence,0.07406208664178848,34.37149990350008,Meaning-Preserving,Typos
+ROB_010,rob_9,English,Supported,Non-Health,1.0,18.778299912810326,Meaning-Preserving,Typos
+ROB_011,rob_10,Hinglish,Refuted,Uncertain,0.528031051158905,56.590700056403875,Meaning-Preserving,Hinglish Variations
+ROB_012,rob_11,Hinglish,Refuted,Uncertain,0.3381134867668152,42.81910019926727,Meaning-Preserving,Hinglish Variations
+ROB_013,rob_12,Hinglish,Supported,Uncertain,0.5929144620895386,38.153700064867735,Meaning-Preserving,Hinglish Variations
+ROB_014,rob_13,Hinglish,Supported,Uncertain,0.57243412733078,41.130000026896596,Meaning-Preserving,Hinglish Variations
+ROB_015,rob_14,Hinglish,Supported,Uncertain,0.5397676825523376,39.58119987510145,Meaning-Preserving,Hinglish Variations
+ROB_016,rob_15,English,Refuted,Refuted,0.6717784404754639,34.643900115042925,Meaning-Changing,Negation
+ROB_017,rob_16,English,Supported,Supported,0.691763699054718,38.50479982793331,Meaning-Changing,Negation
+ROB_018,rob_17,English,Refuted,Uncertain,0.6696613430976868,35.79430002719164,Meaning-Changing,Negation
+ROB_019,rob_18,English,Supported,Refuted,0.6044269800186157,43.627799954265356,Meaning-Changing,Negation
+ROB_020,rob_19,English,Supported,Uncertain,0.6172841787338257,35.90229991823435,Meaning-Changing,Negation
+ROB_021,rob_20,English,Non-Health,Uncertain,0.2772776484489441,30.86500009521842,Out-of-Domain,Non-Medical
+ROB_022,rob_21,English,Non-Health,Non-Health,1.0,18.980300053954124,Out-of-Domain,Non-Medical
+ROB_023,rob_22,English,Non-Health,Uncertain,0.34945201873779297,36.115100141614676,Out-of-Domain,Non-Medical
+ROB_024,rob_23,English,Non-Health,Non-Health,1.0,20.60619997791946,Out-of-Domain,Non-Medical

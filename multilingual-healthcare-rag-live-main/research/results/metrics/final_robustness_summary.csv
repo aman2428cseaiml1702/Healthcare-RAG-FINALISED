@@ -1,0 +1,7 @@
+perturbation_type,category,n,correct,incorrect,accuracy,macro_precision,macro_recall,macro_f1,weighted_f1
+Meaning-Changing,Negation (EN),6,3,3,0.5,0.5,0.5,0.4857,0.4857
+Meaning-Preserving,Hindi Paraphrase,4,1,3,0.25,0.25,0.1667,0.2,0.3
+Meaning-Preserving,Hinglish Phonetic,6,1,5,0.1667,0.3333,0.1111,0.1667,0.25
+Meaning-Preserving,Paraphrase (EN),6,2,4,0.3333,0.2,0.3333,0.25,0.25
+Meaning-Preserving,Typos (EN),6,3,3,0.5,0.6667,0.3333,0.4333,0.65
+Out-of-Domain,Non-Medical,2,1,1,0.5,0.5,0.25,0.3333,0.6667

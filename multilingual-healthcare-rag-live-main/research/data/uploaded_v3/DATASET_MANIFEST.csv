@@ -1,0 +1,7 @@
+dataset,train,validation,test,total,notes
+HealthVer,10590,1917,1823,14330,Original CSV splits
+NLI4CT,1700,200,500,2400,Gold_test duplicates test IDs; clinical trial JSON evidence included
+CliniFact,1427,374,440,2241,CSV and alternate instruction JSONL representations; do not double count
+HealthFC,,,,750,Original unsplit CSV
+SciFact,,,,0,Dataset missing from uploaded repository
+PUBHEALTH,,,,0,Claim splits absent; lexicon and documentation included; documented total 12279

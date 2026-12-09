@@ -1,0 +1,7 @@
+configuration,ece_10bin,brier_score
+A. Optimized Baseline (BM25+E5 Dedup + Zero-Shot mDeBERTa),0.5298,0.4992
+B. Hybrid BM25+E5 Dedup + Colab Fine-Tuned mDeBERTa,0.3556,0.3547
+C. Contextual Query Reformulation + Fine-Tuned NLI,0.3196,0.3166
+D. Full Contextual AI Pipeline + Evidence Reranking,0.3196,0.3166
+C. Contextual Query Reformulation + Fine-Tuned NLI,0.4683,0.462
+D. Full Contextual AI Pipeline + Evidence Reranking,0.4881,0.4778

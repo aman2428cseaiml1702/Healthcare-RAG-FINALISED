@@ -1,0 +1,3 @@
+split,model,hit_at_1,hit_at_5,mrr,ndcg_at_5
+Exploratory Test (N=149),Optimized Pipeline (MiniLM Gate + E5 + max_decisive NLI),0.0336,0.2013,0.0858,0.1141
+Independent Test (N=210),Optimized Pipeline (MiniLM Gate + E5 + max_decisive NLI),0.4554,0.5891,0.5083,0.5244

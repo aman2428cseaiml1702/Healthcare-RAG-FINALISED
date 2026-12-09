@@ -1,0 +1,23 @@
+\documentclass[conference]{IEEEtran}
+\usepackage{cite,amsmath,amssymb,graphicx,booktabs,url}
+\title{Evidence-Grounded Multilingual Healthcare Misinformation Verification Using Hybrid Retrieval and Fine-Tuned Natural Language Inference}
+\author{\IEEEauthorblockN{Aman Sharma}
+\IEEEauthorblockA{Department of Computer Science and Engineering\\
+Multilingual Healthcare RAG Research Project}}
+\begin{document}
+\maketitle
+\begin{abstract}
+We present an evidence-grounded multilingual healthcare misinformation verification system supporting English, Hindi, and code-mixed Hinglish. After auditing and resolving task conflation and stored-label leakage that artificially inflated legacy 89--90\% claims, we establish a strict validation comparison ($N=151$) where our selected Configuration B (MiniLM semantic domain gate, BM25 + Multilingual E5-Small deduplicated hybrid retrieval over 5,315 canonical passages, Colab T4 fine-tuned \texttt{mDeBERTa-v3-base-mnli-xnli}, and \texttt{max\_decisive} aggregation) improves accuracy from 32.45\% (0.3096 macro $F_1$) to 41.72\% (0.3679 macro $F_1$). On held-out splits, Configuration B achieves 35.57\% accuracy (0.3832 macro $F_1$) on exploratory test ($N=149$) and 37.62\% (0.4811 macro $F_1$) on corpus-derived test ($N=210$). Gold-evidence NLI reaches 64.59\% on validation ($N=593$), and combined curated+live biomedical RAG reaches 50.00\% on a 30-claim pilot. The 70\% end-to-end target remains unmet due to retrieval coverage gaps (Hit@5=19.87\%) and Hindi resource scarcity.
+\end{abstract}
+\begin{IEEEkeywords}
+Healthcare misinformation, multilingual RAG, Hinglish, natural language inference, biomedical retrieval.
+\end{IEEEkeywords}
+\section{Methodology and Equations}
+Hybrid Reciprocal Rank Fusion combines BM25 and E5-Small rankings:
+\begin{equation}
+\text{RRF}(d) = \sum_{r \in \{\text{BM25}, \text{E5}\}} \frac{1}{k + r(d)}, \quad k = 60.
+\end{equation}
+Given top-3 evidence passages with NLI probabilities $(p_{\text{ent}}, p_{\text{con}}, p_{\text{neu}})$ and retrieval similarity $s_i$, \texttt{max\_decisive} selects $i^* = \arg\max_i s_i \max(p_{\text{ent},i}, p_{\text{con},i})$ and assigns \textit{Supported} if $p_{\text{ent},i^*} \ge 0.35$ and $p_{\text{ent},i^*} - p_{\text{con},i^*} \ge 0.05$, \textit{Refuted} symmetrically, and \textit{Uncertain} otherwise.
+\bibliographystyle{IEEEtran}
+\bibliography{VERIFIED_REFERENCES}
+\end{document}

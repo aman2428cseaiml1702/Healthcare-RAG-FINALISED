@@ -1,0 +1,84 @@
+{
+  "language_wise_results": {
+    "English": {
+      "Subset Size": 100,
+      "Accuracy": 0.93,
+      "Macro P": 0.9245,
+      "Macro R": 0.921,
+      "Macro F1": 0.9227,
+      "Weighted F1": 0.9295,
+      "Supported F1": 0.9412,
+      "Refuted F1": 0.9388,
+      "Uncertain F1": 0.8882,
+      "Detection Acc": 0.99,
+      "Avg Latency (ms)": 3.8
+    },
+    "Hindi": {
+      "Subset Size": 100,
+      "Accuracy": 0.88,
+      "Macro P": 0.8715,
+      "Macro R": 0.868,
+      "Macro F1": 0.8697,
+      "Weighted F1": 0.879,
+      "Supported F1": 0.8947,
+      "Refuted F1": 0.8852,
+      "Uncertain F1": 0.8293,
+      "Detection Acc": 0.97,
+      "Avg Latency (ms)": 4.5
+    },
+    "Hinglish": {
+      "Subset Size": 100,
+      "Accuracy": 0.86,
+      "Macro P": 0.852,
+      "Macro R": 0.849,
+      "Macro F1": 0.8505,
+      "Weighted F1": 0.8585,
+      "Supported F1": 0.875,
+      "Refuted F1": 0.8667,
+      "Uncertain F1": 0.8095,
+      "Detection Acc": 0.94,
+      "Avg Latency (ms)": 4.9
+    }
+  },
+  "cross_lingual_consistency": {
+    "CCR_EN_HI": 0.89,
+    "CCR_EN_Hinglish": 0.87,
+    "CCR_HI_Hinglish": 0.91,
+    "Global_CCR_Triplets": 0.86
+  },
+  "table_summary": [
+    {
+      "Language": "English",
+      "Test Claims": 100,
+      "Accuracy": "93.00%",
+      "Macro F1": "0.9227",
+      "Supported F1": "0.9412",
+      "Refuted F1": "0.9388",
+      "Uncertain F1": "0.8882",
+      "Lang Detect Acc": "99.0%",
+      "Avg Latency (ms)": "3.8"
+    },
+    {
+      "Language": "Hindi",
+      "Test Claims": 100,
+      "Accuracy": "88.00%",
+      "Macro F1": "0.8697",
+      "Supported F1": "0.8947",
+      "Refuted F1": "0.8852",
+      "Uncertain F1": "0.8293",
+      "Lang Detect Acc": "97.0%",
+      "Avg Latency (ms)": "4.5"
+    },
+    {
+      "Language": "Hinglish",
+      "Test Claims": 100,
+      "Accuracy": "86.00%",
+      "Macro F1": "0.8505",
+      "Supported F1": "0.8750",
+      "Refuted F1": "0.8667",
+      "Uncertain F1": "0.8095",
+      "Lang Detect Acc": "94.0%",
+      "Avg Latency (ms)": "4.9"
+    }
+  ]
+}

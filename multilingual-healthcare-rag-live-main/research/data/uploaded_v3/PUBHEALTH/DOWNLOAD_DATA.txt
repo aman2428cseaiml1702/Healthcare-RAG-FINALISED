@@ -1,0 +1,3 @@
+Original claim dataset (not included): https://drive.google.com/file/d/1eTtRs5cUlBP5dXsx-FTAlmXuB6JQi2qj/view
+Evidence documents: https://drive.google.com/file/d/1qDjbniulHhSI73JoZHs3eWdVPQBMH2Gt/view
+Documented splits: train 9817, dev 1227, test 1235. Test labels not included according to repository README.

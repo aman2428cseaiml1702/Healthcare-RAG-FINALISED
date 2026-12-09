@@ -1,0 +1,90 @@
+{
+  "python_version": "3.11.6 (tags/v3.11.6:8b6ee5b, Oct  2 2023, 14:57:12) [MSC v.1935 64 bit (AMD64)]",
+  "platform": "Windows-10-10.0.26300-SP0",
+  "processor": "AMD64 Family 25 Model 80 Stepping 0, AuthenticAMD",
+  "libraries": {
+    "numpy": {
+      "available": true,
+      "version": "2.4.6",
+      "error": null
+    },
+    "pandas": {
+      "available": true,
+      "version": "2.2.2",
+      "error": null
+    },
+    "scipy": {
+      "available": true,
+      "version": "1.17.1",
+      "error": null
+    },
+    "sklearn": {
+      "available": true,
+      "version": "1.9.1",
+      "error": null
+    },
+    "faiss": {
+      "available": true,
+      "version": "1.15.1",
+      "error": null
+    },
+    "rank_bm25": {
+      "available": true,
+      "version": "unknown",
+      "error": null
+    },
+    "matplotlib": {
+      "available": true,
+      "version": "3.11.2",
+      "error": null
+    },
+    "seaborn": {
+      "available": true,
+      "version": "0.13.2",
+      "error": null
+    },
+    "yaml": {
+      "available": true,
+      "version": "6.0.3",
+      "error": null
+    },
+    "psutil": {
+      "available": true,
+      "version": "7.2.2",
+      "error": null
+    },
+    "transformers": {
+      "available": true,
+      "version": "5.20.2",
+      "error": null
+    },
+    "tokenizers": {
+      "available": true,
+      "version": "0.23.3",
+      "error": null
+    },
+    "safetensors": {
+      "available": true,
+      "version": "0.8.0",
+      "error": null
+    },
+    "torch": {
+      "available": true,
+      "version": "2.14.1+cpu",
+      "error": null
+    },
+    "sentence_transformers": {
+      "available": false,
+      "version": null,
+      "error": "TimeoutExpired: Command '['C:\\\\Users\\\\amans\\\\Downloads\\\\multilingual-healthcare-rag-live-main\\\\multilingual-healthcare-rag-live-main\\\\.venv\\\\Scripts\\\\python.exe', '-c', \"import sentence_transformers; print(getattr(sentence_transformers, '__version__', 'unknown'))\"]' timed out after 6 seconds"
+    }
+  },
+  "minilm_equivalence": {
+    "verified": true,
+    "samples_checked": 20,
+    "min_cosine": 0.999998,
+    "mean_cosine": 0.999999,
+    "max_cosine": 0.999999,
+    "all_above_0_99999": true
+  }
+}

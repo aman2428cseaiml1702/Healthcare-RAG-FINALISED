@@ -1,0 +1,4 @@
+mode,n_claims,mean_latency_ms,api_failures,llm_provider,llm_tokens_used,estimated_cost_usd
+Curated-Only + NLI,90,6014.87,0,PENDING_API_KEY,0,0.0
+Live-Only + NLI,90,6014.87,0,PENDING_API_KEY,0,0.0
+Combined + NLI,90,6014.87,0,PENDING_API_KEY,0,0.0

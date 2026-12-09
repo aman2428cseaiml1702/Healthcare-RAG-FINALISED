@@ -1,0 +1,76 @@
+digraph HealthcareRAGPipeline {
+    rankdir=TB;
+    fontname="Helvetica,Arial,sans-serif";
+    node [fontname="Helvetica,Arial,sans-serif", shape=rectangle, style="solid,filled", fillcolor=white, color=black, penwidth=1.2, fontsize=10];
+    edge [fontname="Helvetica,Arial,sans-serif", color=black, penwidth=1.0, arrowhead=vee, arrowsize=0.8, fontsize=9];
+
+    // Stage 1: Input
+    InputClaim [label="User Input Claim\n(English, Hindi, or Hinglish)", shape=box];
+
+    // Stage 2: Preprocessing
+    subgraph cluster_prep {
+        label = "Stage 1: Preprocessing & Language Normalization";
+        style = dashed;
+        color = black;
+        penwidth = 0.8;
+        LangDetect [label="Language Identification\n(Devanagari / Roman Script / Hinglish)"];
+        HinglishNorm [label="Phonetic & Morphological\nNormalization (Hinglish -> Standard Hindi)"];
+        TextClean [label="Text Sanitization\n(Regex Tokenizer, Lowercasing, Noise Strip)"];
+    }
+
+    // Stage 3: Domain Filter
+    subgraph cluster_domain {
+        label = "Stage 2: Clinical Domain Verification Guardrail";
+        style = dashed;
+        color = black;
+        penwidth = 0.8;
+        DomainFilter [label="Healthcare Domain Filter\n(Lexical & Semantic Entity Check)", shape=diamond, style=filled, fillcolor=white];
+        NonHealthReject [label="Non-Health Rejection\n(Early Exit: Risk=None)", shape=box];
+    }
+
+    // Stage 4: Dense Vector Retrieval
+    subgraph cluster_retrieval {
+        label = "Stage 3: Evidence Retrieval & Cascaded Architecture";
+        style = dashed;
+        color = black;
+        penwidth = 0.8;
+        Encoder [label="Multilingual MiniLM Encoder\n(paraphrase-multilingual-MiniLM-L12-v2, 384-D)"];
+        L2Norm [label="L2 Vector Normalization\n(||v||_2 = 1.0)"];
+        FAISSIndex [label="Curated Evidence FAISS IndexFlatIP\n(8,694 Records, PubMed / Cochrane / KGMU)"];
+        SimilarityCheck [label="Cosine Similarity Cutoff Filter\n(High >= 0.35, Moderate >= 0.22)", shape=diamond, style=filled, fillcolor=white];
+        LiveRetriever [label="Mode 2 Live Biomedical Egress\n(PubMed e-utilities, Europe PMC, ClinicalTrials.gov)"];
+    }
+
+    // Stage 5: Verdict & Risk
+    subgraph cluster_verdict {
+        label = "Stage 4: Verdict Arbitration & Clinical Risk Assessment";
+        style = dashed;
+        color = black;
+        penwidth = 0.8;
+        CredWeighting [label="Credibility Tier Weighting\n(Tier 1: Systematic Reviews > Tier 2: Fact-Checks)"];
+        VerdictEngine [label="Consensus Stance Arbitration\n(Supported / Refuted / Uncertain / No Evidence)"];
+        RiskEngine [label="Clinical Risk & Impact Scoring\n(Severity Level: High / Medium / Low / None)"];
+        OutputReport [label="Evidence-Grounded Clinical Report\n(Verdict, Risk Score, Cited References, Recommendation)"];
+    }
+
+    // Flow Connections
+    InputClaim -> LangDetect;
+    LangDetect -> HinglishNorm;
+    HinglishNorm -> TextClean;
+    TextClean -> DomainFilter;
+
+    DomainFilter -> NonHealthReject [label="No (Non-Health)"];
+    DomainFilter -> Encoder [label="Yes (Medical Claim)"];
+
+    Encoder -> L2Norm;
+    L2Norm -> FAISSIndex;
+    FAISSIndex -> SimilarityCheck;
+
+    SimilarityCheck -> CredWeighting [label="sim >= 0.22 (Mode 1 Match)"];
+    SimilarityCheck -> LiveRetriever [label="sim < 0.22 (Corpus Fallback)"];
+    LiveRetriever -> CredWeighting [label="Live Abstracts"];
+
+    CredWeighting -> VerdictEngine;
+    VerdictEngine -> RiskEngine;
+    RiskEngine -> OutputReport;
+}

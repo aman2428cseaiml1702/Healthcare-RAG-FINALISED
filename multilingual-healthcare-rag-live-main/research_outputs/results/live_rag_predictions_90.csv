@@ -1,0 +1,271 @@
+mode,claim_id,language,ground_truth,predicted,confidence,top_sim,latency_ms,n_live_hits
+Curated-Only + NLI,TEST_001,English,Supported,Uncertain,0.8779,0.6693,0.0,6
+Live-Only + NLI,TEST_001,English,Supported,Uncertain,0.8994,0.8142,0.0,6
+Combined + NLI,TEST_001,English,Supported,Uncertain,0.8994,0.8142,0.0,6
+Curated-Only + NLI,TEST_002,English,Refuted,Refuted,0.771,0.7012,0.0,4
+Live-Only + NLI,TEST_002,English,Refuted,Uncertain,0.7046,0.8044,0.0,4
+Combined + NLI,TEST_002,English,Refuted,Refuted,0.771,0.8044,0.0,4
+Curated-Only + NLI,TEST_008,English,Supported,Uncertain,0.7349,0.7046,0.0,7
+Live-Only + NLI,TEST_008,English,Supported,Uncertain,0.8481,0.616,0.0,7
+Combined + NLI,TEST_008,English,Supported,Uncertain,0.7349,0.7046,0.0,7
+Curated-Only + NLI,TEST_013,English,Refuted,Refuted,0.3794,0.6487,0.0,4
+Live-Only + NLI,TEST_013,English,Refuted,Uncertain,0.9316,0.6329,0.0,4
+Combined + NLI,TEST_013,English,Refuted,Refuted,0.3794,0.6487,0.0,4
+Curated-Only + NLI,TEST_014,English,Supported,Refuted,0.5693,0.747,0.0,6
+Live-Only + NLI,TEST_014,English,Supported,Uncertain,0.9697,0.6982,0.0,6
+Combined + NLI,TEST_014,English,Supported,Refuted,0.5693,0.747,0.0,6
+Curated-Only + NLI,TEST_015,English,Refuted,Refuted,0.9102,0.5228,0.0,4
+Live-Only + NLI,TEST_015,English,Refuted,Supported,0.7217,0.8779,0.0,4
+Combined + NLI,TEST_015,English,Refuted,Supported,0.7217,0.8779,0.0,4
+Curated-Only + NLI,TEST_026,English,Non-Health,Refuted,0.6611,0.3591,0.0,4
+Live-Only + NLI,TEST_026,English,Non-Health,Supported,0.896,0.7925,0.0,4
+Combined + NLI,TEST_026,English,Non-Health,Supported,0.896,0.7925,0.0,4
+Curated-Only + NLI,TEST_027,English,Non-Health,Non-Health,1.0,0.215369313955307,0.0,0
+Live-Only + NLI,TEST_027,English,Non-Health,Non-Health,1.0,0.215369313955307,0.0,0
+Combined + NLI,TEST_027,English,Non-Health,Non-Health,1.0,0.215369313955307,0.0,0
+Curated-Only + NLI,TEST_028,English,Non-Health,Refuted,0.6904,0.3965,0.0,0
+Live-Only + NLI,TEST_028,English,Non-Health,No Relevant Evidence,0.0,0.0,0.0,0
+Combined + NLI,TEST_028,English,Non-Health,Refuted,0.6904,0.3965,0.0,0
+Curated-Only + NLI,TEST_030,English,Non-Health,Non-Health,1.0,0.2677662968635559,0.0,0
+Live-Only + NLI,TEST_030,English,Non-Health,Non-Health,1.0,0.2677662968635559,0.0,0
+Combined + NLI,TEST_030,English,Non-Health,Non-Health,1.0,0.2677662968635559,0.0,0
+Curated-Only + NLI,TEST_031,English,Non-Health,Non-Health,1.0,0.28051361441612244,0.0,0
+Live-Only + NLI,TEST_031,English,Non-Health,Non-Health,1.0,0.28051361441612244,0.0,0
+Combined + NLI,TEST_031,English,Non-Health,Non-Health,1.0,0.28051361441612244,0.0,0
+Curated-Only + NLI,TEST_032,English,Non-Health,Non-Health,1.0,0.31689271330833435,0.0,0
+Live-Only + NLI,TEST_032,English,Non-Health,Non-Health,1.0,0.31689271330833435,0.0,0
+Combined + NLI,TEST_032,English,Non-Health,Non-Health,1.0,0.31689271330833435,0.0,0
+Curated-Only + NLI,TEST_034,English,Non-Health,Non-Health,1.0,0.21736136078834534,0.0,0
+Live-Only + NLI,TEST_034,English,Non-Health,Non-Health,1.0,0.21736136078834534,0.0,0
+Combined + NLI,TEST_034,English,Non-Health,Non-Health,1.0,0.21736136078834534,0.0,0
+Curated-Only + NLI,TEST_038,English,Refuted,Uncertain,0.8638,0.4981,23234.11,3
+Live-Only + NLI,TEST_038,English,Refuted,Supported,0.937,0.892,23234.11,3
+Combined + NLI,TEST_038,English,Refuted,Supported,0.937,0.892,23234.11,3
+Curated-Only + NLI,TEST_156,English,Refuted,Supported,0.8662,0.8116,12149.73,0
+Live-Only + NLI,TEST_156,English,Refuted,No Relevant Evidence,0.0,0.0,12149.73,0
+Combined + NLI,TEST_156,English,Refuted,Supported,0.8662,0.8116,12149.73,0
+Curated-Only + NLI,TEST_157,English,Uncertain,Supported,0.6621,0.7984,7660.3,5
+Live-Only + NLI,TEST_157,English,Uncertain,Refuted,0.3662,0.5366,7660.3,5
+Combined + NLI,TEST_157,English,Uncertain,Supported,0.6621,0.7984,7660.3,5
+Curated-Only + NLI,TEST_158,English,Supported,Uncertain,0.939,0.5867,5498.7,0
+Live-Only + NLI,TEST_158,English,Supported,No Relevant Evidence,0.0,0.0,5498.7,0
+Combined + NLI,TEST_158,English,Supported,Uncertain,0.939,0.5867,5498.7,0
+Curated-Only + NLI,TEST_161,English,Supported,Supported,0.9175,0.8905,12977.01,6
+Live-Only + NLI,TEST_161,English,Supported,Uncertain,0.9019,0.5163,12977.01,6
+Combined + NLI,TEST_161,English,Supported,Supported,0.9175,0.8905,12977.01,6
+Curated-Only + NLI,TEST_162,English,Refuted,Supported,0.7476,0.7633,16201.76,6
+Live-Only + NLI,TEST_162,English,Refuted,Supported,0.8911,0.8875,16201.76,6
+Combined + NLI,TEST_162,English,Refuted,Supported,0.8911,0.8875,16201.76,6
+Curated-Only + NLI,TEST_163,English,Uncertain,Supported,0.9805,0.7214,18793.51,3
+Live-Only + NLI,TEST_163,English,Uncertain,Supported,0.9834,0.8653,18793.51,3
+Combined + NLI,TEST_163,English,Uncertain,Supported,0.9834,0.8653,18793.51,3
+Curated-Only + NLI,TEST_164,English,Uncertain,Uncertain,0.7715,0.778,18770.95,3
+Live-Only + NLI,TEST_164,English,Uncertain,Uncertain,0.9668,0.7351,18770.95,3
+Combined + NLI,TEST_164,English,Uncertain,Uncertain,0.7715,0.778,18770.95,3
+Curated-Only + NLI,TEST_166,English,Uncertain,Supported,0.8174,0.7222,3686.33,2
+Live-Only + NLI,TEST_166,English,Uncertain,No Relevant Evidence,0.117,0.117,3686.33,2
+Combined + NLI,TEST_166,English,Uncertain,Supported,0.8174,0.7222,3686.33,2
+Curated-Only + NLI,TEST_167,English,Supported,Supported,0.4365,0.8308,4280.72,3
+Live-Only + NLI,TEST_167,English,Supported,Refuted,0.9229,0.7127,4280.72,3
+Combined + NLI,TEST_167,English,Supported,Supported,0.4365,0.8308,4280.72,3
+Curated-Only + NLI,TEST_168,English,Uncertain,Supported,0.8901,0.7009,11476.9,0
+Live-Only + NLI,TEST_168,English,Uncertain,No Relevant Evidence,0.0,0.0,11476.9,0
+Combined + NLI,TEST_168,English,Uncertain,Supported,0.8901,0.7009,11476.9,0
+Curated-Only + NLI,TEST_170,English,Supported,Supported,0.4502,0.8733,12457.32,6
+Live-Only + NLI,TEST_170,English,Supported,Uncertain,0.9756,0.6853,12457.32,6
+Combined + NLI,TEST_170,English,Supported,Supported,0.4502,0.8733,12457.32,6
+Curated-Only + NLI,TEST_180,English,Refuted,Supported,0.6938,0.8417,15994.47,6
+Live-Only + NLI,TEST_180,English,Refuted,Supported,0.9824,0.9143,15994.47,6
+Combined + NLI,TEST_180,English,Refuted,Supported,0.9824,0.9143,15994.47,6
+Curated-Only + NLI,TEST_181,English,Uncertain,Uncertain,0.9917,0.8302,19662.4,4
+Live-Only + NLI,TEST_181,English,Uncertain,Uncertain,0.8457,0.7371,19662.4,4
+Combined + NLI,TEST_181,English,Uncertain,Uncertain,0.9917,0.8302,19662.4,4
+Curated-Only + NLI,TEST_182,English,Supported,Supported,0.4441,0.8418,14487.98,6
+Live-Only + NLI,TEST_182,English,Supported,Refuted,0.5435,0.7145,14487.98,6
+Combined + NLI,TEST_182,English,Supported,Supported,0.4441,0.8418,14487.98,6
+Curated-Only + NLI,TEST_183,English,Refuted,Refuted,0.4568,0.8534,13103.54,6
+Live-Only + NLI,TEST_183,English,Refuted,Uncertain,0.874,0.7212,13103.54,6
+Combined + NLI,TEST_183,English,Refuted,Refuted,0.4568,0.8534,13103.54,6
+Curated-Only + NLI,TEST_184,English,Uncertain,Uncertain,0.96,0.7045,5068.83,0
+Live-Only + NLI,TEST_184,English,Uncertain,No Relevant Evidence,0.0,0.0,5068.83,0
+Combined + NLI,TEST_184,English,Uncertain,Uncertain,0.96,0.7045,5068.83,0
+Curated-Only + NLI,TEST_017,Hindi,Supported,Uncertain,0.6284,0.7769,0.0,3
+Live-Only + NLI,TEST_017,Hindi,Supported,Uncertain,0.6738,0.7404,0.0,3
+Combined + NLI,TEST_017,Hindi,Supported,Uncertain,0.6284,0.7769,0.0,3
+Curated-Only + NLI,TEST_018,Hindi,Refuted,Refuted,0.9116,0.8112,0.0,4
+Live-Only + NLI,TEST_018,Hindi,Refuted,Uncertain,0.9907,0.5625,0.0,4
+Combined + NLI,TEST_018,Hindi,Refuted,Refuted,0.9116,0.8112,0.0,4
+Curated-Only + NLI,TEST_019,Hindi,Supported,Uncertain,0.8994,0.606,0.0,4
+Live-Only + NLI,TEST_019,Hindi,Supported,Supported,0.4092,0.7713,0.0,4
+Combined + NLI,TEST_019,Hindi,Supported,Uncertain,0.8789,0.7713,0.0,4
+Curated-Only + NLI,TEST_042,Hindi,Refuted,Uncertain,0.8657,0.5732,0.0,4
+Live-Only + NLI,TEST_042,Hindi,Refuted,Uncertain,0.9849,0.3517,0.0,4
+Combined + NLI,TEST_042,Hindi,Refuted,Uncertain,0.8657,0.5732,0.0,4
+Curated-Only + NLI,TEST_044,Hindi,Refuted,Supported,0.9888,0.5428,0.0,4
+Live-Only + NLI,TEST_044,Hindi,Refuted,Uncertain,0.9829,0.245,0.0,4
+Combined + NLI,TEST_044,Hindi,Refuted,Supported,0.9888,0.5428,0.0,4
+Curated-Only + NLI,TEST_047,Hindi,Uncertain,Non-Health,1.0,0.26858046650886536,0.0,0
+Live-Only + NLI,TEST_047,Hindi,Uncertain,Non-Health,1.0,0.26858046650886536,0.0,0
+Combined + NLI,TEST_047,Hindi,Uncertain,Non-Health,1.0,0.26858046650886536,0.0,0
+Curated-Only + NLI,TEST_048,Hindi,Supported,Uncertain,0.8496,0.4884,0.0,4
+Live-Only + NLI,TEST_048,Hindi,Supported,Uncertain,0.938,0.2662,0.0,4
+Combined + NLI,TEST_048,Hindi,Supported,Uncertain,0.8496,0.4884,0.0,4
+Curated-Only + NLI,TEST_050,Hindi,Refuted,Refuted,0.9834,0.5989,0.0,4
+Live-Only + NLI,TEST_050,Hindi,Refuted,Uncertain,0.8101,0.2791,0.0,4
+Combined + NLI,TEST_050,Hindi,Refuted,Refuted,0.9834,0.5989,0.0,4
+Curated-Only + NLI,TEST_051,Hindi,Supported,Uncertain,0.4788,0.513,0.0,4
+Live-Only + NLI,TEST_051,Hindi,Supported,Uncertain,0.9399,0.2973,0.0,4
+Combined + NLI,TEST_051,Hindi,Supported,Uncertain,0.4788,0.513,0.0,4
+Curated-Only + NLI,TEST_052,Hindi,Refuted,Refuted,0.9922,0.4152,0.0,4
+Live-Only + NLI,TEST_052,Hindi,Refuted,Uncertain,0.9575,0.307,0.0,4
+Combined + NLI,TEST_052,Hindi,Refuted,Refuted,0.9922,0.4152,0.0,4
+Curated-Only + NLI,TEST_055,Hindi,Refuted,Non-Health,1.0,0.19271588325500488,0.0,0
+Live-Only + NLI,TEST_055,Hindi,Refuted,Non-Health,1.0,0.19271588325500488,0.0,0
+Combined + NLI,TEST_055,Hindi,Refuted,Non-Health,1.0,0.19271588325500488,0.0,0
+Curated-Only + NLI,TEST_059,Hindi,Uncertain,Non-Health,1.0,0.28826066851615906,0.0,0
+Live-Only + NLI,TEST_059,Hindi,Uncertain,Non-Health,1.0,0.28826066851615906,0.0,0
+Combined + NLI,TEST_059,Hindi,Uncertain,Non-Health,1.0,0.28826066851615906,0.0,0
+Curated-Only + NLI,TEST_061,Hindi,Refuted,Refuted,0.9136,0.6113,16770.95,3
+Live-Only + NLI,TEST_061,Hindi,Refuted,Uncertain,0.9854,0.3591,16770.95,3
+Combined + NLI,TEST_061,Hindi,Refuted,Refuted,0.9136,0.6113,16770.95,3
+Curated-Only + NLI,TEST_065,Hindi,Uncertain,Non-Health,1.0,0.27503323554992676,0.0,0
+Live-Only + NLI,TEST_065,Hindi,Uncertain,Non-Health,1.0,0.27503323554992676,0.0,0
+Combined + NLI,TEST_065,Hindi,Uncertain,Non-Health,1.0,0.27503323554992676,0.0,0
+Curated-Only + NLI,TEST_066,Hindi,Supported,Supported,0.5269,0.517,8629.92,3
+Live-Only + NLI,TEST_066,Hindi,Supported,Supported,0.9248,0.2811,8629.92,3
+Combined + NLI,TEST_066,Hindi,Supported,Supported,0.5269,0.517,8629.92,3
+Curated-Only + NLI,TEST_067,Hindi,Refuted,Refuted,0.8877,0.4295,11785.19,3
+Live-Only + NLI,TEST_067,Hindi,Refuted,No Relevant Evidence,0.1897,0.1897,11785.19,3
+Combined + NLI,TEST_067,Hindi,Refuted,Refuted,0.8877,0.4295,11785.19,3
+Curated-Only + NLI,TEST_068,Hindi,Supported,Non-Health,1.0,0.26488232612609863,0.0,0
+Live-Only + NLI,TEST_068,Hindi,Supported,Non-Health,1.0,0.26488232612609863,0.0,0
+Combined + NLI,TEST_068,Hindi,Supported,Non-Health,1.0,0.26488232612609863,0.0,0
+Curated-Only + NLI,TEST_070,Hindi,Supported,Non-Health,1.0,0.3289104402065277,0.0,0
+Live-Only + NLI,TEST_070,Hindi,Supported,Non-Health,1.0,0.3289104402065277,0.0,0
+Combined + NLI,TEST_070,Hindi,Supported,Non-Health,1.0,0.3289104402065277,0.0,0
+Curated-Only + NLI,TEST_071,Hindi,Refuted,Uncertain,0.9937,0.4504,9546.7,3
+Live-Only + NLI,TEST_071,Hindi,Refuted,No Relevant Evidence,0.1091,0.1091,9546.7,3
+Combined + NLI,TEST_071,Hindi,Refuted,Uncertain,0.9937,0.4504,9546.7,3
+Curated-Only + NLI,TEST_073,Hindi,Refuted,Refuted,0.4077,0.5895,15885.84,3
+Live-Only + NLI,TEST_073,Hindi,Refuted,Uncertain,0.9053,0.2589,15885.84,3
+Combined + NLI,TEST_073,Hindi,Refuted,Refuted,0.4077,0.5895,15885.84,3
+Curated-Only + NLI,TEST_076,Hindi,Uncertain,Refuted,0.9912,0.3907,11323.21,0
+Live-Only + NLI,TEST_076,Hindi,Uncertain,No Relevant Evidence,0.0,0.0,11323.21,0
+Combined + NLI,TEST_076,Hindi,Uncertain,Refuted,0.9912,0.3907,11323.21,0
+Curated-Only + NLI,TEST_077,Hindi,Supported,Refuted,0.5864,0.5675,9288.1,2
+Live-Only + NLI,TEST_077,Hindi,Supported,Uncertain,0.9648,0.4142,9288.1,2
+Combined + NLI,TEST_077,Hindi,Supported,Refuted,0.5864,0.5675,9288.1,2
+Curated-Only + NLI,TEST_078,Hindi,Supported,Refuted,0.9922,0.3777,12345.29,3
+Live-Only + NLI,TEST_078,Hindi,Supported,No Relevant Evidence,0.1326,0.1326,12345.29,3
+Combined + NLI,TEST_078,Hindi,Supported,Refuted,0.9922,0.3777,12345.29,3
+Curated-Only + NLI,TEST_079,Hindi,Uncertain,Refuted,0.8901,0.524,10639.33,3
+Live-Only + NLI,TEST_079,Hindi,Uncertain,No Relevant Evidence,0.0567,0.0567,10639.33,3
+Combined + NLI,TEST_079,Hindi,Uncertain,Refuted,0.8901,0.524,10639.33,3
+Curated-Only + NLI,TEST_083,Hindi,Refuted,Uncertain,0.9966,0.3938,13002.34,3
+Live-Only + NLI,TEST_083,Hindi,Refuted,Uncertain,0.9775,0.243,13002.34,3
+Combined + NLI,TEST_083,Hindi,Refuted,Uncertain,0.9966,0.3938,13002.34,3
+Curated-Only + NLI,TEST_086,Hindi,Refuted,Uncertain,0.9453,0.5569,9648.35,3
+Live-Only + NLI,TEST_086,Hindi,Refuted,Uncertain,0.9961,0.2339,9648.35,3
+Combined + NLI,TEST_086,Hindi,Refuted,Uncertain,0.9453,0.5569,9648.35,3
+Curated-Only + NLI,TEST_089,Hindi,Refuted,Supported,0.5791,0.5322,11250.49,3
+Live-Only + NLI,TEST_089,Hindi,Refuted,Uncertain,0.8936,0.2952,11250.49,3
+Combined + NLI,TEST_089,Hindi,Refuted,Supported,0.5791,0.5322,11250.49,3
+Curated-Only + NLI,TEST_090,Hindi,Refuted,Uncertain,0.9844,0.5166,17738.58,3
+Live-Only + NLI,TEST_090,Hindi,Refuted,Uncertain,0.9883,0.2609,17738.58,3
+Combined + NLI,TEST_090,Hindi,Refuted,Uncertain,0.9844,0.5166,17738.58,3
+Curated-Only + NLI,TEST_093,Hindi,Supported,Refuted,0.9248,0.4399,16716.96,3
+Live-Only + NLI,TEST_093,Hindi,Supported,Uncertain,0.9663,0.2505,16716.96,3
+Combined + NLI,TEST_093,Hindi,Supported,Refuted,0.9248,0.4399,16716.96,3
+Curated-Only + NLI,TEST_098,Hindi,Supported,Refuted,0.833,0.5518,14975.7,3
+Live-Only + NLI,TEST_098,Hindi,Supported,Supported,0.7134,0.5113,14975.7,3
+Combined + NLI,TEST_098,Hindi,Supported,Refuted,0.833,0.5518,14975.7,3
+Curated-Only + NLI,TEST_022,Hinglish,Refuted,Refuted,0.876,0.6872,0.0,4
+Live-Only + NLI,TEST_022,Hinglish,Refuted,Uncertain,0.7896,0.7944,0.0,4
+Combined + NLI,TEST_022,Hinglish,Refuted,Refuted,0.876,0.7944,0.0,4
+Curated-Only + NLI,TEST_137,Hinglish,Uncertain,Refuted,0.8223,0.5542,0.0,0
+Live-Only + NLI,TEST_137,Hinglish,Uncertain,No Relevant Evidence,0.0,0.0,0.0,0
+Combined + NLI,TEST_137,Hinglish,Uncertain,Refuted,0.8223,0.5542,0.0,0
+Curated-Only + NLI,TEST_138,Hinglish,Supported,Uncertain,0.9321,0.647,0.0,0
+Live-Only + NLI,TEST_138,Hinglish,Supported,No Relevant Evidence,0.0,0.0,0.0,0
+Combined + NLI,TEST_138,Hinglish,Supported,Uncertain,0.9321,0.647,0.0,0
+Curated-Only + NLI,TEST_140,Hinglish,Supported,Uncertain,0.9897,0.455,0.0,6
+Live-Only + NLI,TEST_140,Hinglish,Supported,Refuted,0.5386,0.7119,0.0,6
+Combined + NLI,TEST_140,Hinglish,Supported,Refuted,0.5386,0.7119,0.0,6
+Curated-Only + NLI,TEST_147,Hinglish,Refuted,Refuted,0.7891,0.5701,0.0,0
+Live-Only + NLI,TEST_147,Hinglish,Refuted,No Relevant Evidence,0.0,0.0,0.0,0
+Combined + NLI,TEST_147,Hinglish,Refuted,Refuted,0.7891,0.5701,0.0,0
+Curated-Only + NLI,TEST_226,Hinglish,Refuted,Refuted,0.9673,0.5054,0.0,4
+Live-Only + NLI,TEST_226,Hinglish,Refuted,Supported,0.9668,0.8044,0.0,4
+Combined + NLI,TEST_226,Hinglish,Refuted,Supported,0.9668,0.8044,0.0,4
+Curated-Only + NLI,TEST_227,Hinglish,Uncertain,Refuted,0.6714,0.7452,0.0,0
+Live-Only + NLI,TEST_227,Hinglish,Uncertain,No Relevant Evidence,0.0,0.0,0.0,0
+Combined + NLI,TEST_227,Hinglish,Uncertain,Refuted,0.6714,0.7452,0.0,0
+Curated-Only + NLI,TEST_231,Hinglish,Uncertain,Refuted,0.8687,0.6518,0.0,4
+Live-Only + NLI,TEST_231,Hinglish,Uncertain,Supported,0.9526,0.7886,0.0,4
+Combined + NLI,TEST_231,Hinglish,Uncertain,Supported,0.9526,0.7886,0.0,4
+Curated-Only + NLI,TEST_232,Hinglish,Refuted,Refuted,0.8198,0.5373,0.0,0
+Live-Only + NLI,TEST_232,Hinglish,Refuted,No Relevant Evidence,0.0,0.0,0.0,0
+Combined + NLI,TEST_232,Hinglish,Refuted,Refuted,0.8198,0.5373,0.0,0
+Curated-Only + NLI,TEST_233,Hinglish,Refuted,Refuted,0.9604,0.5397,0.0,0
+Live-Only + NLI,TEST_233,Hinglish,Refuted,No Relevant Evidence,0.0,0.0,0.0,0
+Combined + NLI,TEST_233,Hinglish,Refuted,Refuted,0.9604,0.5397,0.0,0
+Curated-Only + NLI,TEST_234,Hinglish,Uncertain,Supported,0.9478,0.6641,5351.37,0
+Live-Only + NLI,TEST_234,Hinglish,Uncertain,No Relevant Evidence,0.0,0.0,5351.37,0
+Combined + NLI,TEST_234,Hinglish,Uncertain,Supported,0.9478,0.6641,5351.37,0
+Curated-Only + NLI,TEST_236,Hinglish,Uncertain,Non-Health,1.0,0.3222286105155945,0.0,0
+Live-Only + NLI,TEST_236,Hinglish,Uncertain,Non-Health,1.0,0.3222286105155945,0.0,0
+Combined + NLI,TEST_236,Hinglish,Uncertain,Non-Health,1.0,0.3222286105155945,0.0,0
+Curated-Only + NLI,TEST_237,Hinglish,Refuted,Uncertain,0.854,0.4966,9411.3,0
+Live-Only + NLI,TEST_237,Hinglish,Refuted,No Relevant Evidence,0.0,0.0,9411.3,0
+Combined + NLI,TEST_237,Hinglish,Refuted,Uncertain,0.854,0.4966,9411.3,0
+Curated-Only + NLI,TEST_239,Hinglish,Refuted,Uncertain,0.8745,0.5217,11524.83,0
+Live-Only + NLI,TEST_239,Hinglish,Refuted,No Relevant Evidence,0.0,0.0,11524.83,0
+Combined + NLI,TEST_239,Hinglish,Refuted,Uncertain,0.8745,0.5217,11524.83,0
+Curated-Only + NLI,TEST_240,Hinglish,Uncertain,Refuted,0.9922,0.5837,7296.22,0
+Live-Only + NLI,TEST_240,Hinglish,Uncertain,No Relevant Evidence,0.0,0.0,7296.22,0
+Combined + NLI,TEST_240,Hinglish,Uncertain,Refuted,0.9922,0.5837,7296.22,0
+Curated-Only + NLI,TEST_242,Hinglish,Supported,Uncertain,0.8955,0.5865,6342.92,0
+Live-Only + NLI,TEST_242,Hinglish,Supported,No Relevant Evidence,0.0,0.0,6342.92,0
+Combined + NLI,TEST_242,Hinglish,Supported,Uncertain,0.8955,0.5865,6342.92,0
+Curated-Only + NLI,TEST_245,Hinglish,Refuted,Refuted,0.9263,0.4506,5236.11,1
+Live-Only + NLI,TEST_245,Hinglish,Refuted,No Relevant Evidence,0.1716,0.1716,5236.11,1
+Combined + NLI,TEST_245,Hinglish,Refuted,Refuted,0.9263,0.4506,5236.11,1
+Curated-Only + NLI,TEST_246,Hinglish,Refuted,Uncertain,0.9668,0.633,6244.93,0
+Live-Only + NLI,TEST_246,Hinglish,Refuted,No Relevant Evidence,0.0,0.0,6244.93,0
+Combined + NLI,TEST_246,Hinglish,Refuted,Uncertain,0.9668,0.633,6244.93,0
+Curated-Only + NLI,TEST_247,Hinglish,Refuted,Refuted,0.7612,0.4043,4440.38,0
+Live-Only + NLI,TEST_247,Hinglish,Refuted,No Relevant Evidence,0.0,0.0,4440.38,0
+Combined + NLI,TEST_247,Hinglish,Refuted,Refuted,0.7612,0.4043,4440.38,0
+Curated-Only + NLI,TEST_248,Hinglish,Supported,Uncertain,0.9243,0.6062,6674.91,0
+Live-Only + NLI,TEST_248,Hinglish,Supported,No Relevant Evidence,0.0,0.0,6674.91,0
+Combined + NLI,TEST_248,Hinglish,Supported,Uncertain,0.9243,0.6062,6674.91,0
+Curated-Only + NLI,TEST_251,Hinglish,Refuted,Refuted,0.8364,0.6778,5870.71,0
+Live-Only + NLI,TEST_251,Hinglish,Refuted,No Relevant Evidence,0.0,0.0,5870.71,0
+Combined + NLI,TEST_251,Hinglish,Refuted,Refuted,0.8364,0.6778,5870.71,0
+Curated-Only + NLI,TEST_252,Hinglish,Refuted,Uncertain,0.8701,0.7572,6980.08,0
+Live-Only + NLI,TEST_252,Hinglish,Refuted,No Relevant Evidence,0.0,0.0,6980.08,0
+Combined + NLI,TEST_252,Hinglish,Refuted,Uncertain,0.8701,0.7572,6980.08,0
+Curated-Only + NLI,TEST_253,Hinglish,Refuted,Uncertain,0.6904,0.4876,6130.01,0
+Live-Only + NLI,TEST_253,Hinglish,Refuted,No Relevant Evidence,0.0,0.0,6130.01,0
+Combined + NLI,TEST_253,Hinglish,Refuted,Uncertain,0.6904,0.4876,6130.01,0
+Curated-Only + NLI,TEST_254,Hinglish,Refuted,Uncertain,0.7598,0.5097,4600.04,0
+Live-Only + NLI,TEST_254,Hinglish,Refuted,No Relevant Evidence,0.0,0.0,4600.04,0
+Combined + NLI,TEST_254,Hinglish,Refuted,Uncertain,0.7598,0.5097,4600.04,0
+Curated-Only + NLI,TEST_256,Hinglish,Refuted,Refuted,0.7285,0.6562,6665.79,0
+Live-Only + NLI,TEST_256,Hinglish,Refuted,No Relevant Evidence,0.0,0.0,6665.79,0
+Combined + NLI,TEST_256,Hinglish,Refuted,Refuted,0.7285,0.6562,6665.79,0
+Curated-Only + NLI,TEST_258,Hinglish,Refuted,Uncertain,0.7139,0.643,8515.55,0
+Live-Only + NLI,TEST_258,Hinglish,Refuted,No Relevant Evidence,0.0,0.0,8515.55,0
+Combined + NLI,TEST_258,Hinglish,Refuted,Uncertain,0.7139,0.643,8515.55,0
+Curated-Only + NLI,TEST_263,Hinglish,Supported,Refuted,0.6138,0.719,7549.09,0
+Live-Only + NLI,TEST_263,Hinglish,Supported,No Relevant Evidence,0.0,0.0,7549.09,0
+Combined + NLI,TEST_263,Hinglish,Supported,Refuted,0.6138,0.719,7549.09,0
+Curated-Only + NLI,TEST_264,Hinglish,Refuted,Uncertain,0.5854,0.5071,6248.09,5
+Live-Only + NLI,TEST_264,Hinglish,Refuted,Supported,0.7412,0.6729,6248.09,5
+Combined + NLI,TEST_264,Hinglish,Refuted,Supported,0.7412,0.6729,6248.09,5
+Curated-Only + NLI,TEST_265,Hinglish,Refuted,Uncertain,0.9688,0.6728,12954.84,3
+Live-Only + NLI,TEST_265,Hinglish,Refuted,Supported,0.9722,0.6318,12954.84,3
+Combined + NLI,TEST_265,Hinglish,Refuted,Uncertain,0.9688,0.6728,12954.84,3
+Curated-Only + NLI,TEST_268,Hinglish,Uncertain,Uncertain,0.9746,0.6449,8250.0,0
+Live-Only + NLI,TEST_268,Hinglish,Uncertain,No Relevant Evidence,0.0,0.0,8250.0,0
+Combined + NLI,TEST_268,Hinglish,Uncertain,Uncertain,0.9746,0.6449,8250.0,0

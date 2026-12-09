@@ -1,0 +1,11 @@
+model,n,correct,incorrect,accuracy,balanced_accuracy,macro_precision,macro_recall,macro_f1,weighted_f1,acc_en,acc_hi,acc_hing,mean_latency_ms
+MiniLM (Original) + mDeBERTa NLI,149,36,113,0.2416,0.3674,0.3064,0.3674,0.2665,0.2011,0.375,0.1321,0.2292,3012.31
+MiniLM (Bridged) + mDeBERTa NLI,149,38,111,0.255,0.3751,0.3212,0.3751,0.2784,0.2211,0.375,0.1509,0.25,350.68
+BM25 + MiniLM RRF + mDeBERTa NLI,149,39,110,0.2617,0.3803,0.325,0.3803,0.2922,0.235,0.3958,0.1509,0.25,919.33
+E5-Small (Original) + mDeBERTa NLI,149,49,100,0.3289,0.3135,0.5311,0.3135,0.2971,0.3117,0.3542,0.283,0.3542,2268.12
+E5-Small (Bridged) + mDeBERTa NLI,149,47,102,0.3154,0.3059,0.5255,0.3059,0.287,0.2955,0.3542,0.3019,0.2917,328.55
+BM25 + E5-Small RRF + mDeBERTa NLI,149,44,105,0.2953,0.2881,0.508,0.2881,0.2739,0.2785,0.3542,0.2642,0.2708,732.42
+Gold Evidence + Rule Stance (validation),151,52,99,0.3444,0.6368,0.6788,0.6368,0.5807,0.3045,,,,
+Gold Evidence + mDeBERTa NLI (validation),151,57,94,0.3775,0.6374,0.6649,0.6374,0.612,0.3765,,,,
+Gold Evidence + Rule Stance (test),149,56,93,0.3758,0.5584,0.6194,0.5584,0.4931,0.3307,,,,
+Gold Evidence + mDeBERTa NLI (test),149,60,89,0.4027,0.5665,0.5782,0.5665,0.5253,0.3818,,,,

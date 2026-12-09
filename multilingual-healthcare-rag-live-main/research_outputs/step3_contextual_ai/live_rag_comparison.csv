@@ -1,0 +1,4 @@
+mode,n,accuracy,macro_f1
+Curated-Only + FT-NLI,30,0.4667,0.4751
+Live-Only + FT-NLI,30,0.3667,0.3276
+Combined + FT-NLI,30,0.5,0.5021

@@ -1,0 +1,43 @@
+task,model,class_label,precision,recall,f1,support
+Task C: 4-Class End-to-End,tfidf,Non-Health,0.3846,0.7143,0.5,7
+Task C: 4-Class End-to-End,tfidf,Refuted,0.5714,0.1231,0.2025,65
+Task C: 4-Class End-to-End,tfidf,Supported,0.3636,0.1951,0.254,41
+Task C: 4-Class End-to-End,tfidf,Uncertain,0.22,0.6111,0.3235,36
+Task A: Binary Domain,tfidf,Healthcare,0.9853,0.9437,0.964,142
+Task A: Binary Domain,tfidf,Non-Health,0.3846,0.7143,0.5,7
+Task B: 3-Class Stance (Healthcare Only),tfidf,Non-Health,0.0,0.0,0.0,0
+Task B: 3-Class Stance (Healthcare Only),tfidf,Refuted,0.5714,0.1231,0.2025,65
+Task B: 3-Class Stance (Healthcare Only),tfidf,Supported,0.3636,0.1951,0.254,41
+Task B: 3-Class Stance (Healthcare Only),tfidf,Uncertain,0.2245,0.6111,0.3284,36
+Task C: 4-Class End-to-End,bm25,No Relevant Evidence,0.0,0.0,0.0,0
+Task C: 4-Class End-to-End,bm25,Non-Health,0.3846,0.7143,0.5,7
+Task C: 4-Class End-to-End,bm25,Refuted,0.5,0.0923,0.1558,65
+Task C: 4-Class End-to-End,bm25,Supported,0.4091,0.2195,0.2857,41
+Task C: 4-Class End-to-End,bm25,Uncertain,0.2245,0.6111,0.3284,36
+Task A: Binary Domain,bm25,Healthcare,0.9853,0.9437,0.964,142
+Task A: Binary Domain,bm25,Non-Health,0.3846,0.7143,0.5,7
+Task B: 3-Class Stance (Healthcare Only),bm25,No Relevant Evidence,0.0,0.0,0.0,0
+Task B: 3-Class Stance (Healthcare Only),bm25,Non-Health,0.0,0.0,0.0,0
+Task B: 3-Class Stance (Healthcare Only),bm25,Refuted,0.5,0.0923,0.1558,65
+Task B: 3-Class Stance (Healthcare Only),bm25,Supported,0.4091,0.2195,0.2857,41
+Task B: 3-Class Stance (Healthcare Only),bm25,Uncertain,0.2292,0.6111,0.3333,36
+Task C: 4-Class End-to-End,minilm,Non-Health,0.3846,0.7143,0.5,7
+Task C: 4-Class End-to-End,minilm,Refuted,0.4706,0.1231,0.1951,65
+Task C: 4-Class End-to-End,minilm,Supported,0.375,0.2195,0.2769,41
+Task C: 4-Class End-to-End,minilm,Uncertain,0.2421,0.6389,0.3511,36
+Task A: Binary Domain,minilm,Healthcare,0.9853,0.9437,0.964,142
+Task A: Binary Domain,minilm,Non-Health,0.3846,0.7143,0.5,7
+Task B: 3-Class Stance (Healthcare Only),minilm,Non-Health,0.0,0.0,0.0,0
+Task B: 3-Class Stance (Healthcare Only),minilm,Refuted,0.4706,0.1231,0.1951,65
+Task B: 3-Class Stance (Healthcare Only),minilm,Supported,0.3913,0.2195,0.2812,41
+Task B: 3-Class Stance (Healthcare Only),minilm,Uncertain,0.2447,0.6389,0.3538,36
+Task C: 4-Class End-to-End,hybrid_rrf_fixed,Non-Health,0.3846,0.7143,0.5,7
+Task C: 4-Class End-to-End,hybrid_rrf_fixed,Refuted,0.5333,0.1231,0.2,65
+Task C: 4-Class End-to-End,hybrid_rrf_fixed,Supported,0.36,0.2195,0.2727,41
+Task C: 4-Class End-to-End,hybrid_rrf_fixed,Uncertain,0.2188,0.5833,0.3182,36
+Task A: Binary Domain,hybrid_rrf_fixed,Healthcare,0.9853,0.9437,0.964,142
+Task A: Binary Domain,hybrid_rrf_fixed,Non-Health,0.3846,0.7143,0.5,7
+Task B: 3-Class Stance (Healthcare Only),hybrid_rrf_fixed,Non-Health,0.0,0.0,0.0,0
+Task B: 3-Class Stance (Healthcare Only),hybrid_rrf_fixed,Refuted,0.5333,0.1231,0.2,65
+Task B: 3-Class Stance (Healthcare Only),hybrid_rrf_fixed,Supported,0.36,0.2195,0.2727,41
+Task B: 3-Class Stance (Healthcare Only),hybrid_rrf_fixed,Uncertain,0.2234,0.5833,0.3231,36
